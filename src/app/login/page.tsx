@@ -4,6 +4,7 @@ import { useState } from "react";
 import { brand } from "@/config/brand";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { track } from "@/lib/analytics";
 
 export default function LoginPage() {
   const [mode, setMode] = useState<"login" | "register">("login");
@@ -41,7 +42,11 @@ export default function LoginPage() {
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
             <button className="btn btn-primary" onClick={submit}>{mode === "login" ? "Sign in" : "Create account"}</button>
             <button className="btn btn-accent" onClick={demo}>Open demo workspace</button>
-            <button className="btn btn-ghost" onClick={() => setMode(mode === "login" ? "register" : "login")}>
+            <button className="btn btn-ghost" onClick={() => {
+              const next = mode === "login" ? "register" : "login";
+              if (next === "register") track("sign_up_started", { source_cta: "login_page" });
+              setMode(next);
+            }}>
               {mode === "login" ? "Need an account?" : "Have an account?"}
             </button>
           </div>

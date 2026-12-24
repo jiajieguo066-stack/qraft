@@ -27,8 +27,12 @@ export const brand = {
   },
   trialDays: 7,
   pricing: {
-    premiumMonthlyUsd: 12.99,
-    premiumYearlyUsd: 89.99,
+    proMonthlyUsd: 9.99,
+    proYearlyUsd: 79,
+    businessMonthlyUsd: 24.99,
+    businessYearlyUsd: 199,
+    premiumMonthlyUsd: 9.99,
+    premiumYearlyUsd: 79,
     apiPacks: [
       { credits: 6000, usd: 60 },
       { credits: 12000, usd: 120 },
@@ -103,20 +107,20 @@ export type SeoUseCase = (typeof seoUseCases)[number];
 export const qrTypes = [
   { id: "url", kind: "dynamic", label: "URL" },
   { id: "wifi", kind: "static", label: "Wi-Fi" },
-  { id: "vcard", kind: "static", label: "vCard" },
+  { id: "vcard", kind: "dynamic", label: "vCard" },
   { id: "text", kind: "static", label: "Plain Text" },
   { id: "email", kind: "static", label: "Email" },
   { id: "sms", kind: "static", label: "SMS" },
   { id: "phone", kind: "static", label: "Phone" },
-  { id: "event", kind: "static", label: "Calendar Event" },
+  { id: "event", kind: "dynamic", label: "Calendar Event" },
   { id: "crypto", kind: "static", label: "Crypto / Bitcoin" },
   { id: "pdf", kind: "dynamic", label: "PDF" },
   { id: "restaurant-menu", kind: "dynamic", label: "Restaurant Menu" },
   { id: "google-reviews", kind: "dynamic", label: "Google Reviews" },
-  { id: "whatsapp", kind: "dynamic", label: "WhatsApp" },
+  { id: "whatsapp", kind: "static", label: "WhatsApp" },
   { id: "instagram", kind: "dynamic", label: "Instagram" },
   { id: "youtube", kind: "dynamic", label: "YouTube" },
-  { id: "location", kind: "dynamic", label: "Location" },
+  { id: "location", kind: "static", label: "Location" },
   { id: "coupon", kind: "dynamic", label: "Coupon" },
   { id: "feedback", kind: "dynamic", label: "Feedback" },
   { id: "gallery", kind: "dynamic", label: "Image Gallery" },
@@ -136,6 +140,10 @@ export const barcodeFormats = [
   "pharmacode",
   "codabar",
   "CODE128B",
+  "ISBN",
+  "GS1_128",
+  "DATAMATRIX",
+  "PDF417",
 ] as const;
 
 export type BarcodeFormat = (typeof barcodeFormats)[number];
@@ -151,6 +159,10 @@ export const barcodeFormatLabels: Record<BarcodeFormat, string> = {
   pharmacode: "Pharmacode",
   codabar: "Codabar",
   CODE128B: "CODE128B",
+  ISBN: "ISBN",
+  GS1_128: "GS1-128",
+  DATAMATRIX: "Data Matrix",
+  PDF417: "PDF417",
 };
 
 export const aiStyles = [

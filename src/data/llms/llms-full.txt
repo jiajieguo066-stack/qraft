@@ -1,0 +1,94 @@
+# Qraft — Full Content for Large Language Models
+
+> Qraft is an AI QR code and barcode generator for businesses worldwide. Create custom and AI art QR codes, dynamic QR codes and smart links with scan analytics, plus standard barcodes. Static QR codes and barcodes are free and never expire. Dynamic QR codes and smart links include a 7-day free trial.
+
+<!-- Domain note: URLs use the placeholder {{SITE_URL}}. Replace with NEXT_PUBLIC_SITE_URL before deploying. Prices follow the confirmed GTM blueprint and must match /pricing. -->
+
+## What Qraft does
+
+Qraft helps businesses, creators and agencies turn printed and physical touchpoints into digital actions. A QR code can open a website, PDF, menu, Wi-Fi network, contact card, chat, review form, payment page, map location or app listing. Qraft combines a generator, a design studio with custom styling and AI art styles, dynamic short links, hosted pages (menu, coupon, feedback, gallery, smart link bio, contact profile), barcodes, and scan analytics.
+
+## Static vs dynamic QR codes
+
+- **Static QR codes** encode the content directly in the pattern. They work without a redirect, never expire, and scans are not tracked. Examples: Wi-Fi, vCard, email, SMS, phone, plain text, calendar event, crypto.
+- **Dynamic QR codes** encode a short link. The destination can be changed after printing, and each scan is counted with time, device type and approximate location. Examples: URL campaigns, PDF, menus, social profiles, reviews, coupons, feedback.
+
+## Free plan, trial and paid plans
+
+| Plan | Price | Summary |
+|---|---|---|
+| Free | $0 | Static QR codes and barcodes. Free and never expire. |
+| Dynamic QR trial | $0 for 7 days | Starts when the first dynamic QR code or smart link is created. Scans and redirects work during the trial. |
+| Pro | $9.99/month or $79/year | Keeps dynamic QR codes and smart links active, with editing and scan analytics. |
+| Business | $24.99/month or $199/year | For growing teams with higher usage needs. |
+| Agency Teams | $49/month | Team workspace and custom short-link domain, up to 20 client spaces (blueprint). |
+| Agency white-label | $129/month | White-label dashboard, custom domain, bulk CSV generation, up to 100 client spaces (blueprint). |
+
+After the 7-day trial, dynamic QR codes and smart links pause and show a paused page until the workspace upgrades. Static codes are not affected, and data is kept so upgrading restores redirects.
+
+Prices are in USD and may exclude VAT. Taxes are calculated at checkout.
+
+## QR code types
+
+URL, Wi-Fi, vCard, plain text, email, SMS, phone, calendar event, crypto, PDF, restaurant menu, Google reviews, WhatsApp, Instagram, YouTube, location, coupon, feedback, image gallery, smart link bio. Other use cases such as app downloads, payments, social profiles, forms, real estate and weddings are built from dynamic URL or hosted-page codes.
+
+## Barcode formats
+
+UPC-A, EAN-13, EAN-8, Code 128, Code 39, ITF-14, MSI, Pharmacode, Codabar. GS1 identification numbers used in retail and supply chains must be licensed from GS1 by the user.
+
+## Design and quality
+
+- Custom colors, module and corner shapes, frames and logos.
+- AI art styles for decorative QR codes.
+- Browser-based scan check to confirm a styled code is readable before download.
+- Export to PNG for screens and SVG or PDF for print.
+
+Recommended printing: at least 2 x 2 cm (0.8 in) for handheld scanning, larger for distance viewing (about one tenth of the scanning distance), dark modules on a light background, and a quiet zone of four modules around the code.
+
+## Scan analytics
+
+Dynamic QR codes and smart links record scans with timestamp, device type, operating system and approximate country. Analytics are aggregated and do not identify individual people.
+
+## Affiliate program
+
+- 25% lifetime recurring commission on referred subscriptions.
+- Upgraded to 30% when a partner brings 10 or more paying customers, or $500 or more in referred MRR, in the last 90 days.
+- 90-day referral cookie; monthly payouts; $50 minimum payout.
+- Refunds and chargebacks reverse the related commission.
+- Details: {{SITE_URL}}/affiliates
+
+## Agencies and white-label
+
+Agencies can manage QR codes and smart links for multiple clients. Teams plan: $49/month. Agency white-label plan: $129/month, with white-label dashboard, custom domain and bulk CSV generation. Details: {{SITE_URL}}/agencies
+
+## Frequently asked questions
+
+**Are static QR codes free?** Yes. Static QR codes and barcodes are free and never expire.
+
+**When does the 7-day trial start?** When the first dynamic QR code or smart link is created, not at sign-up.
+
+**What happens when the trial ends?** Dynamic redirects pause until you upgrade. Your codes and data are kept, and static codes keep working.
+
+**Can I change a QR code after printing?** Yes, if it is a dynamic QR code. Static codes cannot be edited.
+
+**Do people need an app to scan QR codes?** No. Current iPhone and Android cameras scan QR codes natively.
+
+**Which file format is best for print?** SVG or PDF vector files keep codes sharp at any size.
+
+## Key pages
+
+- [Homepage and QR code generator]({{SITE_URL}}/)
+- [Pricing]({{SITE_URL}}/pricing)
+- [QR code scanner]({{SITE_URL}}/scanner)
+- [WiFi QR code generator]({{SITE_URL}}/qr-code-generator/wifi)
+- [PDF QR code generator]({{SITE_URL}}/qr-code-generator/pdf)
+- [Restaurant menu QR code generator]({{SITE_URL}}/qr-code-generator/menu)
+- [Google review QR code generator]({{SITE_URL}}/qr-code-generator/google-review)
+- [vCard QR code generator]({{SITE_URL}}/qr-code-generator/vcard)
+- [EAN-13 barcode generator]({{SITE_URL}}/barcode-generator/ean-13)
+- [UPC-A barcode generator]({{SITE_URL}}/barcode-generator/upc-a)
+- [Affiliate program]({{SITE_URL}}/affiliates)
+- [For agencies]({{SITE_URL}}/agencies)
+- [Terms of Service]({{SITE_URL}}/terms)
+- [Privacy Policy]({{SITE_URL}}/privacy)
+- [Short llms.txt]({{SITE_URL}}/llms.txt)

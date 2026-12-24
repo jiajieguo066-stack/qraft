@@ -13,6 +13,7 @@ tsconfig.tsbuildinfo
 
 # Environment
 .env*
+!.env.example
 
 # Databases
 *.db

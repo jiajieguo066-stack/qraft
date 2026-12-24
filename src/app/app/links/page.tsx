@@ -5,7 +5,8 @@ import { useEffect, useState } from "react";
 export default function LinksPage() {
   const [items, setItems] = useState<any[]>([]);
   const [name, setName] = useState("Campaign link");
-  const [url, setUrl] = useState("https://qraft.app");
+  const [url, setUrl] = useState("");
+  useEffect(() => { setUrl(window.location.origin); }, []);
   const load = () => fetch("/api/links").then((r) => r.json()).then((d) => setItems(d.items || []));
   useEffect(() => { load(); }, []);
 

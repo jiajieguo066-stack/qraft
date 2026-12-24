@@ -1,4 +1,5 @@
 import QRCode from "qrcode";
+import { siteUrl } from "@/lib/site-url";
 
 export type EccLevel = "L" | "M" | "Q" | "H";
 
@@ -9,7 +10,7 @@ export type QrMatrix = {
 };
 
 export function createMatrix(text: string, ecc: EccLevel = "M"): QrMatrix {
-  const qr = QRCode.create(text || "https://qraft.app", { errorCorrectionLevel: ecc });
+  const qr = QRCode.create(text || siteUrl(), { errorCorrectionLevel: ecc });
   const size = qr.modules.size;
   const modules: boolean[][] = [];
   for (let y = 0; y < size; y++) {

@@ -31,7 +31,7 @@ export const de: Dictionary = {
   },
   pricing: {
     title: "Klare Pläne für jedes Studio", subtitle: "Kostenlos starten. Die 7-Tage-Testphase beginnt erst mit dem ersten dynamischen QR-Code oder Smart Link.",
-    free: "Kostenlos", trial: "7-Tage-Test", premium: "Premium", monthly: "Monatlich", yearly: "Jährlich", api: "API-Credit-Pakete",
+    free: "Kostenlos", trial: "7-Tage-Test", premium: "Premium", pro: "Pro", business: "Business", monthly: "Monatlich", yearly: "Jährlich", api: "API-Credit-Pakete",
     currency: "Währung", taxId: "USt-IdNr.", vat: "Checkout mit Stripe-Tax-Metadaten", checkout: "Weiter zur Kasse", demoUpgrade: "Demo-Upgrade",
   },
   footer: { privacy: "Datenschutz", terms: "AGB", rights: "Alle Rechte vorbehalten." },

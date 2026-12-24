@@ -1,133 +1,162 @@
-import crypto from "crypto";
-import { UAParser } from "ua-parser-js";
-import { getDb, newId, nowUtc } from "./db";
-import { dispatchWebhooks } from "./webhooks";
+export const ANALYTICS_EVENTS = [
+  "tool_started",
+  "tool_completed",
+  "tool_failed",
+  "tool_result_shared",
+  "tool_cta_clicked",
+  "demo_chat_message_sent",
+  "qr_generated",
+  "qr_scan_check_completed",
+  "qr_downloaded",
+  "sign_up_started",
+  "sign_up_completed",
+  "activation_completed",
+  "integration_connected",
+  "embed_installed",
+  "pricing_viewed",
+  "paywall_viewed",
+  "checkout_started",
+  "purchase_completed",
+  "subscription_cancelled",
+  "trial_started",
+  "trial_expiring_notice_shown",
+  "trial_expired",
+  "dynamic_qr_deactivated",
+  "widget_loaded",
+  "badge_impression",
+  "badge_clicked",
+  "branding_addon_viewed",
+  "branding_addon_purchased",
+  "whitelabel_plan_purchased",
+  "agency_calculator_used",
+  "affiliate_link_landed",
+  "trial_reminder_sent",
+] as const;
 
-const IP_SALT = process.env.QRAFT_IP_SALT || "qraft-anon-salt";
+export type AnalyticsEvent = (typeof ANALYTICS_EVENTS)[number];
 
-export function hashIp(ip: string | null) {
-  if (!ip) return null;
-  return crypto.createHmac("sha256", IP_SALT).update(ip).digest("hex").slice(0, 24);
+export type AnalyticsProps = Record<string, string | number | boolean | null | undefined>;
+
+const ANON_KEY = "qraft_anon_id";
+
+function isBrowser() {
+  return typeof window !== "undefined";
 }
 
-export function parseUa(ua: string | null) {
-  const parser = new UAParser(ua || "");
-  const device = parser.getDevice();
-  const os = parser.getOS();
-  const browser = parser.getBrowser();
-  const type = device.type === "mobile" || device.type === "tablet" ? device.type : "desktop";
-  return {
-    device_type: type,
-    os: os.name || "Unknown",
-    browser: browser.name || "Unknown",
-  };
+export function analyticsEnabled() {
+  return Boolean(process.env.NEXT_PUBLIC_GA4_ID || process.env.NEXT_PUBLIC_POSTHOG_KEY);
 }
 
-export function recordScan(opts: {
-  workspaceId: string;
-  assetType: "qr" | "link";
-  assetId: string;
-  slug: string;
-  ua: string | null;
-  referrer: string | null;
-  ip: string | null;
-  searchParams: URLSearchParams;
-}) {
-  const parsed = parseUa(opts.ua);
-  const id = newId("scn_");
-  getDb()
-    .prepare(
-      `INSERT INTO scan_events (
-        id, workspace_id, asset_type, asset_id, slug, occurred_at, device_type, os, browser, referrer,
-        utm_source, utm_medium, utm_campaign, utm_term, utm_content, ip_hash
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    )
-    .run(
-      id,
-      opts.workspaceId,
-      opts.assetType,
-      opts.assetId,
-      opts.slug,
-      nowUtc(),
-      parsed.device_type,
-      parsed.os,
-      parsed.browser,
-      opts.referrer,
-      opts.searchParams.get("utm_source"),
-      opts.searchParams.get("utm_medium"),
-      opts.searchParams.get("utm_campaign"),
-      opts.searchParams.get("utm_term"),
-      opts.searchParams.get("utm_content"),
-      hashIp(opts.ip),
-    );
-
-  void dispatchWebhooks(opts.workspaceId, opts.assetType === "qr" ? "qrcode.scanned" : "link.clicked", {
-    slug: opts.slug,
-    assetId: opts.assetId,
-    occurredAt: nowUtc(),
-    device: parsed,
-  });
-
+export function getAnonymousId(): string {
+  if (!isBrowser()) return "server";
+  const existing = localStorage.getItem(ANON_KEY);
+  if (existing) return existing;
+  const id = crypto.randomUUID();
+  localStorage.setItem(ANON_KEY, id);
   return id;
 }
 
-export function analyticsSummary(workspaceId: string, days = 30) {
-  const db = getDb();
-  const since = new Date(Date.now() - days * 86400000).toISOString();
-  const events = db
-    .prepare("SELECT * FROM scan_events WHERE workspace_id = ? AND occurred_at >= ? ORDER BY occurred_at ASC")
-    .all(workspaceId, since) as Record<string, string>[];
-
-  const byDay: Record<string, number> = {};
-  const byDevice: Record<string, number> = {};
-  const byOs: Record<string, number> = {};
-  const byBrowser: Record<string, number> = {};
-  const byAsset: Record<string, number> = {};
-  const byUtm: Record<string, number> = {};
-
-  for (const e of events) {
-    const day = e.occurred_at.slice(0, 10);
-    byDay[day] = (byDay[day] || 0) + 1;
-    byDevice[e.device_type || "unknown"] = (byDevice[e.device_type || "unknown"] || 0) + 1;
-    byOs[e.os || "Unknown"] = (byOs[e.os || "Unknown"] || 0) + 1;
-    byBrowser[e.browser || "Unknown"] = (byBrowser[e.browser || "Unknown"] || 0) + 1;
-    byAsset[e.slug] = (byAsset[e.slug] || 0) + 1;
-    const utm = e.utm_source || "(direct)";
-    byUtm[utm] = (byUtm[utm] || 0) + 1;
+function commonProps(extra: AnalyticsProps = {}): AnalyticsProps {
+  if (!isBrowser()) {
+    return { product: "qraft", ...extra };
   }
-
-  const series = [];
-  for (let i = days - 1; i >= 0; i--) {
-    const d = new Date(Date.now() - i * 86400000).toISOString().slice(0, 10);
-    series.push({ date: d, scans: byDay[d] || 0 });
-  }
-
-  const top = Object.entries(byAsset)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 8)
-    .map(([slug, scans]) => ({ slug, scans }));
-
+  const params = new URLSearchParams(window.location.search);
+  const path = window.location.pathname;
+  const locale = path.split("/").filter(Boolean)[0];
+  const knownLocales = ["es", "fr", "de", "ja", "zh"];
   return {
-    total: events.length,
-    series,
-    byDevice,
-    byOs,
-    byBrowser,
-    byUtm,
-    top,
-    recent: events.slice(-25).reverse(),
+    product: "qraft",
+    locale: knownLocales.includes(locale) ? locale : "en",
+    page_type: path.includes("/qr-code-generator/")
+      ? "pseo_qr"
+      : path.includes("/barcode-generator/")
+        ? "pseo_barcode"
+        : path.startsWith("/app")
+          ? "app"
+          : "marketing",
+    page_slug: path,
+    anonymous_id: getAnonymousId(),
+    affiliate_id: readCookie("qraft_ref") || undefined,
+    utm_source: params.get("utm_source") || undefined,
+    utm_medium: params.get("utm_medium") || undefined,
+    utm_campaign: params.get("utm_campaign") || undefined,
+    device_type: window.innerWidth < 768 ? "mobile" : "desktop",
+    ...extra,
   };
 }
 
-export function analyticsCsv(workspaceId: string) {
-  const rows = getDb()
-    .prepare("SELECT occurred_at, slug, asset_type, device_type, os, browser, referrer, utm_source, utm_medium, utm_campaign FROM scan_events WHERE workspace_id = ? ORDER BY occurred_at DESC")
-    .all(workspaceId) as Record<string, string>[];
-  const header = "occurred_at_utc,slug,asset_type,device_type,os,browser,referrer,utm_source,utm_medium,utm_campaign";
-  const lines = rows.map((r) =>
-    [r.occurred_at, r.slug, r.asset_type, r.device_type, r.os, r.browser, r.referrer, r.utm_source, r.utm_medium, r.utm_campaign]
-      .map((v) => `"${String(v ?? "").replace(/"/g, '""')}"`)
-      .join(","),
-  );
-  return [header, ...lines].join("\n");
+function readCookie(name: string) {
+  const match = document.cookie.split("; ").find((part) => part.startsWith(`${name}=`));
+  return match ? decodeURIComponent(match.split("=").slice(1).join("=")) : null;
+}
+
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+    dataLayer?: unknown[];
+    posthog?: {
+      capture: (event: string, props?: AnalyticsProps) => void;
+      identify: (id: string, props?: AnalyticsProps) => void;
+    };
+  }
+}
+
+export function track(event: AnalyticsEvent | string, props: AnalyticsProps = {}) {
+  if (!isBrowser()) return;
+  if (!analyticsEnabled()) return;
+  const payload = commonProps(props);
+  try {
+    if (process.env.NEXT_PUBLIC_GA4_ID && typeof window.gtag === "function") {
+      window.gtag("event", event, payload);
+    }
+    if (process.env.NEXT_PUBLIC_POSTHOG_KEY && window.posthog?.capture) {
+      window.posthog.capture(event, payload);
+    }
+  } catch {
+    // Analytics must never break the product UI.
+  }
+}
+
+export function identifyUser(userId: string, props: AnalyticsProps = {}) {
+  if (!isBrowser() || !analyticsEnabled()) return;
+  try {
+    if (process.env.NEXT_PUBLIC_GA4_ID && typeof window.gtag === "function") {
+      window.gtag("set", { user_id: userId });
+    }
+    window.posthog?.identify(userId, { anonymous_id: getAnonymousId(), ...props });
+  } catch {
+    // no-op
+  }
+}
+
+export function loadAnalyticsScripts() {
+  if (!isBrowser() || !analyticsEnabled()) return;
+  const gaId = process.env.NEXT_PUBLIC_GA4_ID;
+  if (gaId && !document.getElementById("qraft-ga4")) {
+    const script = document.createElement("script");
+    script.id = "qraft-ga4";
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+    document.head.appendChild(script);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag(...args: unknown[]) {
+      window.dataLayer!.push(args);
+    };
+    window.gtag("js", new Date());
+    window.gtag("config", gaId, { send_page_view: true });
+  }
+
+  const phKey = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+  const phHost = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
+  if (phKey && !document.getElementById("qraft-posthog")) {
+    const script = document.createElement("script");
+    script.id = "qraft-posthog";
+    script.async = true;
+    script.src = `${phHost.replace(/\/$/, "")}/static/array.js`;
+    script.onload = () => {
+      const posthog = (window as unknown as { posthog?: { init: (key: string, opts: Record<string, unknown>) => void } }).posthog;
+      posthog?.init(phKey, { api_host: phHost, capture_pageview: true });
+    };
+    document.head.appendChild(script);
+  }
 }

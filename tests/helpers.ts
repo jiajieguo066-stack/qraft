@@ -13,16 +13,18 @@ export async function startServer() {
   try {
     execSync(`fuser -k ${TEST_PORT}/tcp`, { stdio: "ignore" });
   } catch {
-    // Port was already free.
+    // Port was already free, or fuser is unavailable.
   }
-  const buildId = path.join(process.cwd(), ".next", "BUILD_ID");
-  if (!fs.existsSync(buildId)) {
-    execSync("npx next build", { cwd: process.cwd(), stdio: "inherit" });
+  try {
+    execSync(`pkill -f "next start --port ${TEST_PORT}"`, { stdio: "ignore" });
+  } catch {
+    // No leftover test server.
   }
+  execSync("npx next build", { cwd: process.cwd(), stdio: "inherit" });
   let logs = "";
   child = spawn("npx", ["next", "start", "--port", String(TEST_PORT)], {
     cwd: process.cwd(),
-    env: { ...process.env, QRAFT_DB_PATH: DB, NEXT_PUBLIC_SITE_URL: BASE },
+    env: { ...process.env, QRAFT_DB_PATH: DB, NEXT_PUBLIC_SITE_URL: BASE, CRON_SECRET: "test-cron-secret", DATABASE_URL: "" },
     stdio: "pipe",
   });
   child.stdout?.on("data", (chunk) => {

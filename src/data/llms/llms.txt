@@ -1,0 +1,72 @@
+# Qraft
+
+> Qraft is an AI QR code and barcode generator for businesses worldwide. Create custom and AI art QR codes, dynamic QR codes and smart links with scan analytics, plus standard barcodes. Static QR codes and barcodes are free and never expire. Dynamic QR codes and smart links include a 7-day free trial.
+
+<!-- Domain note: URLs below use the placeholder domain. Before deploying, replace it with the value of NEXT_PUBLIC_SITE_URL (the final production domain). Prices follow the confirmed GTM blueprint; keep this file in sync with /pricing. -->
+
+Key facts:
+- Free: static QR codes (URL, Wi-Fi, vCard, text, email, SMS, phone, calendar event, crypto) and barcodes. Static codes store their content in the pattern, never expire, and creating them does not start a trial.
+- Dynamic QR codes and smart links: destination can be changed after printing; scans are tracked by time, device and approximate location. A 7-day free trial starts when the first dynamic QR code or smart link is created.
+- After the trial: dynamic redirects pause until the workspace upgrades. Static codes are not affected. Data is kept.
+- Pro: $9.99/month or $79/year.
+- Business: $24.99/month or $199/year.
+- Agency: Teams $49/month (team workspace, custom short-link domain); Agency white-label $129/month (white-label dashboard, custom domain, bulk CSV generation).
+- Affiliate program: 25% lifetime recurring commission, upgraded to 30% for partners who bring 10+ paying customers or $500+ MRR in the last 90 days. 90-day cookie, monthly payouts, $50 minimum.
+- Export: PNG, SVG, PDF. Includes a browser-based scan and readability check.
+- Languages: English plus localized versions (Spanish, French, German, Japanese).
+
+## Generators
+- [QR code generator]({{SITE_URL}}/): create and style any QR code type
+- [URL QR code]({{SITE_URL}}/qr-code-generator/url): turn any link into a QR code
+- [PDF QR code]({{SITE_URL}}/qr-code-generator/pdf): link to a PDF file
+- [WiFi QR code]({{SITE_URL}}/qr-code-generator/wifi): share Wi-Fi access
+- [vCard QR code]({{SITE_URL}}/qr-code-generator/vcard): save contact details
+- [Restaurant menu QR code]({{SITE_URL}}/qr-code-generator/menu): digital menus
+- [Restaurant QR codes]({{SITE_URL}}/qr-code-generator/restaurant): menus, Wi-Fi, reviews
+- [WhatsApp QR code]({{SITE_URL}}/qr-code-generator/whatsapp): start a chat with a prefilled message
+- [Instagram QR code]({{SITE_URL}}/qr-code-generator/instagram): link a profile or post
+- [Google review QR code]({{SITE_URL}}/qr-code-generator/google-review): collect Google reviews
+- [Event QR code]({{SITE_URL}}/qr-code-generator/event): calendar events and event pages
+- [App Store QR code]({{SITE_URL}}/qr-code-generator/app-store): app download links
+- [YouTube QR code]({{SITE_URL}}/qr-code-generator/youtube): videos and channels
+- [Payment QR code]({{SITE_URL}}/qr-code-generator/payment): payment links
+- [Location QR code]({{SITE_URL}}/qr-code-generator/location): map directions
+- [Email QR code]({{SITE_URL}}/qr-code-generator/email): prefilled emails
+- [SMS QR code]({{SITE_URL}}/qr-code-generator/sms): prefilled text messages
+- [Business card QR code]({{SITE_URL}}/qr-code-generator/business-card): digital business cards
+- [Product packaging QR code]({{SITE_URL}}/qr-code-generator/product-packaging): packaging and labels
+- [Real estate QR code]({{SITE_URL}}/qr-code-generator/real-estate): listings and signs
+- [Wedding QR code]({{SITE_URL}}/qr-code-generator/wedding): RSVPs and photo sharing
+- [Facebook QR code]({{SITE_URL}}/qr-code-generator/facebook): Pages, groups and events
+- [TikTok QR code]({{SITE_URL}}/qr-code-generator/tiktok): profiles and videos
+- [LinkedIn QR code]({{SITE_URL}}/qr-code-generator/linkedin): profiles and company pages
+- [Coupon QR code]({{SITE_URL}}/qr-code-generator/coupon): discount offers
+- [Form QR code]({{SITE_URL}}/qr-code-generator/form): surveys and sign-ups
+- [Google Maps QR code]({{SITE_URL}}/qr-code-generator/google-maps): places and directions
+- [Spotify QR code]({{SITE_URL}}/qr-code-generator/spotify): music and podcasts
+- [Phone call QR code]({{SITE_URL}}/qr-code-generator/phone): tap to call
+- [Text QR code]({{SITE_URL}}/qr-code-generator/text): plain text
+- [Feedback QR code]({{SITE_URL}}/qr-code-generator/feedback): customer feedback
+
+## Barcodes
+- [UPC-A barcode]({{SITE_URL}}/barcode-generator/upc-a)
+- [EAN-13 barcode]({{SITE_URL}}/barcode-generator/ean-13)
+- [Code 128 barcode]({{SITE_URL}}/barcode-generator/code-128)
+- [Code 39 barcode]({{SITE_URL}}/barcode-generator/code-39)
+- [ISBN barcode]({{SITE_URL}}/barcode-generator/isbn)
+- [GS1-128 barcode]({{SITE_URL}}/barcode-generator/gs1-128)
+- [Data Matrix]({{SITE_URL}}/barcode-generator/data-matrix)
+- [PDF417 barcode]({{SITE_URL}}/barcode-generator/pdf417)
+- [ITF-14 barcode]({{SITE_URL}}/barcode-generator/itf-14)
+- [Codabar barcode]({{SITE_URL}}/barcode-generator/codabar)
+
+## Product
+- [Pricing]({{SITE_URL}}/pricing): plans, trial rules and billing
+- [QR code scanner]({{SITE_URL}}/scanner): scan codes and check readability in the browser
+- [Terms of Service]({{SITE_URL}}/terms)
+- [Privacy Policy]({{SITE_URL}}/privacy)
+
+## Optional
+- [Affiliate program]({{SITE_URL}}/affiliates): 25%–30% lifetime recurring commission
+- [For agencies]({{SITE_URL}}/agencies): white-label plans
+- [Full content]({{SITE_URL}}/llms-full.txt): detailed product, pricing and FAQ content

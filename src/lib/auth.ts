@@ -1,6 +1,6 @@
 import { cookies } from "next/headers";
 import bcrypt from "bcryptjs";
-import { getDb, newId, nowUtc } from "./db";
+import { execute, newId, nowUtc, queryOne } from "./db";
 
 export const SESSION_COOKIE = "qraft_session";
 
@@ -8,6 +8,8 @@ export type SessionUser = {
   id: string;
   email: string;
   name: string;
+  affiliate_id?: string | null;
+  plan?: string | null;
 };
 
 export function hashPassword(password: string) {
@@ -18,33 +20,31 @@ export function verifyPassword(password: string, hash: string) {
   return bcrypt.compareSync(password, hash);
 }
 
-export function createSession(userId: string) {
-  const db = getDb();
+export async function createSession(userId: string) {
   const token = crypto.randomUUID() + crypto.randomUUID();
   const expires = new Date(Date.now() + 1000 * 60 * 60 * 24 * 30).toISOString();
-  db.prepare("INSERT INTO sessions (token, user_id, expires_at) VALUES (?, ?, ?)").run(token, userId, expires);
+  await execute("INSERT INTO sessions (token, user_id, expires_at) VALUES (?, ?, ?)", [token, userId, expires]);
   return { token, expires };
 }
 
-export function destroySession(token: string) {
-  getDb().prepare("DELETE FROM sessions WHERE token = ?").run(token);
+export async function destroySession(token: string) {
+  await execute("DELETE FROM sessions WHERE token = ?", [token]);
 }
 
-export function userFromToken(token: string | undefined | null): SessionUser | null {
+export async function userFromToken(token: string | undefined | null): Promise<SessionUser | null> {
   if (!token) return null;
-  const row = getDb()
-    .prepare(
-      `SELECT u.id, u.email, u.name, s.expires_at
-       FROM sessions s JOIN users u ON u.id = s.user_id
-       WHERE s.token = ?`,
-    )
-    .get(token) as { id: string; email: string; name: string; expires_at: string } | undefined;
+  const row = await queryOne<{ id: string; email: string; name: string; expires_at: string; affiliate_id: string | null; plan: string | null }>(
+    `SELECT u.id, u.email, u.name, u.affiliate_id, u.plan, s.expires_at
+     FROM sessions s JOIN users u ON u.id = s.user_id
+     WHERE s.token = ?`,
+    [token],
+  );
   if (!row) return null;
   if (new Date(row.expires_at).getTime() < Date.now()) {
-    destroySession(token);
+    await destroySession(token);
     return null;
   }
-  return { id: row.id, email: row.email, name: row.name };
+  return { id: row.id, email: row.email, name: row.name, affiliate_id: row.affiliate_id, plan: row.plan };
 }
 
 export async function getSessionUser(): Promise<SessionUser | null> {
@@ -52,25 +52,53 @@ export async function getSessionUser(): Promise<SessionUser | null> {
   return userFromToken(jar.get(SESSION_COOKIE)?.value);
 }
 
-export function registerUser(email: string, password: string, name: string) {
-  const db = getDb();
-  const existing = db.prepare("SELECT id FROM users WHERE email = ?").get(email.toLowerCase());
+export async function registerUser(email: string, password: string, name: string, affiliateId?: string | null) {
+  const existing = await queryOne("SELECT id FROM users WHERE email = ?", [email.toLowerCase()]);
   if (existing) throw new Error("An account with that email already exists");
   const id = newId("usr_");
-  db.prepare("INSERT INTO users (id, email, password_hash, name, created_at) VALUES (?, ?, ?, ?, ?)").run(
-    id,
-    email.toLowerCase(),
-    hashPassword(password),
-    name,
-    nowUtc(),
+  const referred = affiliateId && affiliateId !== "widget" ? affiliateId : null;
+  await execute(
+    `INSERT INTO users (id, email, password_hash, name, created_at, affiliate_id, referred_at, plan, plan_status, trial_reminder_stage)
+     VALUES (?, ?, ?, ?, ?, ?, ?, 'free', 'inactive', 0)`,
+    [id, email.toLowerCase(), hashPassword(password), name, nowUtc(), referred, referred ? nowUtc() : null],
   );
   return id;
 }
 
-export function loginUser(email: string, password: string) {
-  const row = getDb()
-    .prepare("SELECT id, password_hash FROM users WHERE email = ?")
-    .get(email.toLowerCase()) as { id: string; password_hash: string } | undefined;
+export async function loginUser(email: string, password: string) {
+  const row = await queryOne<{ id: string; password_hash: string }>("SELECT id, password_hash FROM users WHERE email = ?", [
+    email.toLowerCase(),
+  ]);
   if (!row || !verifyPassword(password, row.password_hash)) throw new Error("Invalid email or password");
   return row.id;
+}
+
+export async function getUserById(id: string) {
+  return queryOne<{
+    id: string;
+    email: string;
+    name: string;
+    affiliate_id: string | null;
+    trial_started_at: string | null;
+    trial_reminder_stage: number;
+    stripe_customer_id: string | null;
+    stripe_subscription_id: string | null;
+    plan: string;
+    plan_interval: string | null;
+    plan_status: string;
+    flagged: number;
+  }>("SELECT * FROM users WHERE id = ?", [id]);
+}
+
+export async function getUserByStripeCustomer(customerId: string) {
+  return queryOne<{
+    id: string;
+    email: string;
+    affiliate_id: string | null;
+    plan: string;
+    plan_interval: string | null;
+    plan_status: string;
+    stripe_customer_id: string | null;
+    stripe_subscription_id: string | null;
+  }>("SELECT * FROM users WHERE stripe_customer_id = ?", [customerId]);
 }

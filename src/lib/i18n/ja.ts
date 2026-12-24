@@ -31,7 +31,7 @@ export const ja: Dictionary = {
   },
   pricing: {
     title: "スタジオ向けのシンプルな料金", subtitle: "無料で開始。7日間トライアルは最初の動的QRまたはスマートリンク作成時に始まります。",
-    free: "無料", trial: "7日間トライアル", premium: "Premium", monthly: "月額", yearly: "年額", api: "開発者APIクレジット",
+    free: "無料", trial: "7日間トライアル", premium: "Premium", pro: "Pro", business: "Business", monthly: "月額", yearly: "年額", api: "開発者APIクレジット",
     currency: "通貨", taxId: "税番号 / VAT", vat: "Stripe Tax対応のチェックアウト", checkout: "チェックアウトへ", demoUpgrade: "デモアップグレード",
   },
   footer: { privacy: "プライバシー", terms: "利用規約", rights: "無断転載を禁じます。" },

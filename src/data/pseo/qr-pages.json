@@ -1,0 +1,2258 @@
+{
+  "version": 1,
+  "locale": "en",
+  "pages": [
+    {
+      "slug": "pdf",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "PDF QR code generator",
+      "secondary_keywords": [
+        "qr code for pdf",
+        "pdf to qr code",
+        "qr code linked to pdf",
+        "dynamic pdf qr code"
+      ],
+      "title": "PDF QR Code Generator – Link Any PDF File",
+      "meta_description": "Create a PDF QR code that opens your brochure, menu or manual on any phone. Swap the PDF later without reprinting and track scans by day and device.",
+      "h1": "PDF QR Code Generator",
+      "intro_answer": "A PDF QR code is a scannable code that opens a PDF document, such as a brochure, user manual, price list or menu, in the phone's browser. In Qraft you link the PDF as a dynamic code, so the printed pattern points to a short link and you can replace the file or change the destination later without reprinting. Each scan is counted, which shows you whether the printed material is actually being used.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a PDF QR Code Generator",
+          "body": "1. Upload or host your PDF: Put the PDF on a public URL: your own website, cloud storage with link sharing, or a Qraft hosted page. Keep the file under a few megabytes so it opens quickly on mobile data.\n2. Paste the PDF link into the generator: Choose the PDF type in the Qraft studio and paste the file URL. Qraft creates a short dynamic link behind the code.\n3. Design and test the code: Pick colors, add your logo, and run the built-in scan check. Scan the preview with both an iPhone and an Android phone before you approve artwork.\n4. Download and print, then update anytime: Export SVG or PDF for print, or PNG for screens. If the document changes, replace the file at the same URL or edit the destination in your dashboard."
+        },
+        {
+          "heading": "Why use a dynamic QR code for a PDF",
+          "body": "Printed material has a long life, but PDFs change often: prices are updated, manuals get revised, and seasonal brochures rotate. A static code that encodes the file URL directly breaks as soon as that URL moves. A dynamic PDF QR code separates the printed pattern from the destination, so you can point it at a new file, a new language version, or even a web page if the PDF is retired. The printed code itself never needs to change."
+        },
+        {
+          "heading": "Best places to put a PDF QR code",
+          "body": "Product packaging and inserts are the most common use: a small code replaces a thick printed manual. Real estate flyers link to floor plans and specification sheets. Trade-show banners link to catalogs, schools share newsletters, and restaurants share allergen or wine lists. In every case, the code works best when it sits near a one-line instruction and is printed on a flat, non-reflective surface."
+        },
+        {
+          "heading": "Measuring PDF engagement",
+          "body": "Because dynamic codes route through a short link, Qraft can record each scan with time, device type and approximate country, without storing personal identifiers. Compare scans per placement to see which printed asset earns attention, and check spikes after a campaign launch. If scans are high but the PDF is rarely read to the end, consider a lighter mobile-friendly web page as the destination instead."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Export the PDF with selectable text rather than scanned images, so it stays small and readable when zoomed on a phone.\n- Print the code at least 2 x 2 cm (0.8 x 0.8 in) for handheld scanning, and larger when it sits on a poster viewed from a distance.\n- Keep a clear quiet zone of four modules around the code and use dark modules on a light background.\n- Add a short call to action next to the code, such as 'Scan to read the manual', so people know what they will get.\n- Create a separate dynamic code for each placement (packaging, flyer, trade-show booth) so scan analytics show which channel performs."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I change the PDF after the QR code is printed?",
+          "a": "Yes. With a dynamic PDF QR code you can replace the file or change the destination URL in your dashboard, and every printed code opens the new version."
+        },
+        {
+          "q": "Does the person scanning need an app?",
+          "a": "No. Modern iPhone and Android cameras read QR codes natively and open the PDF in the browser or the default PDF viewer."
+        },
+        {
+          "q": "How large should a PDF file be for mobile viewing?",
+          "a": "Aim for under 5 MB. Compress images, use standard fonts, and split very long documents so they open quickly on mobile connections."
+        },
+        {
+          "q": "What happens to my PDF QR code if the trial ends?",
+          "a": "Static codes never expire. Dynamic codes pause after the 7-day trial unless you upgrade to Pro; your code and data are kept, and upgrading restores the redirect."
+        }
+      ],
+      "related_slugs": [
+        "menu",
+        "product-packaging",
+        "real-estate",
+        "url",
+        "business-card"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "pdf",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://example.com/brochure.pdf"
+        }
+      }
+    },
+    {
+      "slug": "wifi",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "WiFi QR code generator",
+      "secondary_keywords": [
+        "wifi qr code",
+        "qr code for wifi password",
+        "share wifi with qr code",
+        "wlan qr code"
+      ],
+      "title": "WiFi QR Code Generator – Share Wi-Fi by Scan",
+      "meta_description": "Make a free WiFi QR code with your network name, password and security type. Guests scan once to join, with no typing. Static, offline and never expires.",
+      "h1": "WiFi QR Code Generator",
+      "intro_answer": "A WiFi QR code stores a network name (SSID), password and security type inside the pattern, so guests can join your Wi-Fi by scanning it with their phone camera. It is a static code: the credentials are encoded directly, no internet connection or redirect is involved, and it never expires. Qraft's WiFi QR code generator is free and lets you style the code to match your space.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a WiFi QR Code Generator",
+          "body": "1. Enter the network name: Type the SSID exactly as it appears in the Wi-Fi list, including capitalization and spaces.\n2. Add the password and security type: Enter the password and choose WPA/WPA2, WEP or no password for open networks. Tick 'hidden network' only if the SSID is not broadcast.\n3. Style the code and check readability: Choose colors, shapes and an optional logo, then run the scan check to confirm the styled code still decodes.\n4. Download and display it: Export PNG for screens or SVG/PDF for print, then place it where guests naturally look: reception, tables, rooms or the counter."
+        },
+        {
+          "heading": "How phones read a WiFi QR code",
+          "body": "iPhones running iOS 11 or later and most Android phones running Android 10 or later recognize the Wi-Fi format in the native camera app and show a 'Join network' prompt. Some older Android devices need a QR reader app or the Wi-Fi settings scanner. Because the credentials are stored in the code itself, joining works even when the phone has no mobile data, which is useful in basements, rural venues and conference halls."
+        },
+        {
+          "heading": "Where WiFi QR codes work best",
+          "body": "Cafés, restaurants and bars place them on table tents or receipts. Hotels print them on key-card sleeves and in-room guides. Offices put them in meeting rooms for visitors, coworking spaces display them at reception, and Airbnb hosts add them to welcome books. Event venues use them at registration desks. In each case the code removes the friction of dictating or typing long passwords."
+        },
+        {
+          "heading": "Security considerations",
+          "body": "Anyone who can see or photograph the code can read the password, so treat it like a printed password on the wall. Use it only for guest access, rotate the password periodically, and avoid encoding credentials for networks that reach payment systems, point-of-sale devices or internal file shares. For short-term events, a temporary guest network that you disable afterwards is the safest setup."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Create a separate guest network for the QR code so your main business network and devices stay isolated.\n- Avoid special characters that are awkward to escape, or test carefully if the password contains \\ ; , : or quotes.\n- Print at 3 x 3 cm (1.2 in) or larger for table tents, and use matte finishes so glare does not block scanning.\n- Label the code clearly, for example 'Scan to join guest Wi-Fi', and keep strong contrast between modules and background.\n- When you change the Wi-Fi password, generate and replace the code, because static codes cannot be edited after printing."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is a WiFi QR code free to create?",
+          "a": "Yes. WiFi QR codes are static, so you can generate, style and download them in Qraft for free, and they never expire."
+        },
+        {
+          "q": "Can I use a WiFi QR code for a hidden network?",
+          "a": "Yes. Mark the network as hidden in the generator so phones know to look for an SSID that is not broadcast."
+        },
+        {
+          "q": "Why won't my phone connect after scanning?",
+          "a": "Check that the SSID, password and security type match the router exactly, including uppercase letters. If the password changed recently, generate a new code."
+        },
+        {
+          "q": "Can I track how many people scanned my WiFi code?",
+          "a": "No. Static codes are read directly by the phone and never pass through a server, so scans are not counted. Use a dynamic code for content where tracking matters."
+        }
+      ],
+      "related_slugs": [
+        "restaurant",
+        "menu",
+        "event",
+        "text",
+        "location"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "wifi",
+        "barcode_format": null,
+        "default_fields": {
+          "ssid": "Guest-WiFi",
+          "password": "welcome123",
+          "encryption": "WPA",
+          "hidden": "false"
+        }
+      }
+    },
+    {
+      "slug": "vcard",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "vCard QR code generator",
+      "secondary_keywords": [
+        "contact qr code",
+        "vcard qr code",
+        "qr code business contact",
+        "save contact qr code"
+      ],
+      "title": "vCard QR Code Generator – Save Contacts Fast",
+      "meta_description": "Create a vCard QR code that saves your name, phone, email, company and website to a phone's contacts in one scan. Static and free, or a dynamic hosted profile.",
+      "h1": "vCard QR Code Generator",
+      "intro_answer": "A vCard QR code stores contact details such as name, phone number, email, company, job title and website in a standard vCard format, so a scan lets someone save you to their contacts without typing. Qraft can encode the vCard directly as a free static code, or use a dynamic hosted contact page with a one-tap .vcf download that you can update later and track.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a vCard QR Code Generator",
+          "body": "1. Fill in your contact details: Add first and last name, company, job title, phone, email, website and address. Include only the details you are comfortable sharing publicly.\n2. Choose static or hosted: Use a static vCard if details will not change. Choose the hosted contact page if you want to edit details later, add a photo, or see scan counts.\n3. Design the code: Apply brand colors, a logo or an AI art style, then run the scan check. Contact cards with many fields create denser codes, so keep details concise.\n4. Add it to your materials: Place the code on business cards, email signatures, name badges, slides or shop windows, and test it on a printed sample."
+        },
+        {
+          "heading": "Static vCard vs hosted contact page",
+          "body": "A static vCard QR code contains the contact data itself, so it works offline and never depends on a server. The trade-off is that the details are fixed once printed, and longer details produce denser codes. A hosted contact page puts a short link in the code and shows a mobile page with your details and a 'Save contact' button that downloads a .vcf file. You can edit the page anytime and see how often it is scanned, which suits sales teams and people who change roles."
+        },
+        {
+          "heading": "Where to use a vCard QR code",
+          "body": "Business cards are the classic placement, but vCard codes also work well on email signatures, conference badges, presentation closing slides, vehicle signage for tradespeople, and storefront windows for local services. Recruiters add them to portfolios, and real estate agents put them on yard signs and flyers. Anywhere someone might want your details but has no easy way to type them, a contact code saves time."
+        },
+        {
+          "heading": "Designing a code that still scans reliably",
+          "body": "Because vCards hold more data than a simple URL, the QR pattern has more modules and each module is smaller at the same print size. Use high contrast, avoid busy background images behind the code, keep the logo small, and prefer higher error correction only when you add a logo. Always scan the final printed piece with at least two different phones before ordering a large print run."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Keep the vCard lean: name, company, title, one phone, one email and a website. Every extra field makes the code denser and harder to scan when printed small.\n- Print contact QR codes at 2 x 2 cm (0.8 in) or larger, and test the printed card under normal indoor lighting.\n- Use international phone format with the country code, for example +44, so contacts dial correctly from abroad.\n- Choose the hosted dynamic option if your phone number, role or company may change, so printed cards stay valid.\n- Add a short prompt such as 'Scan to save my contact' so recipients know the code is for contacts and not a website."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between a vCard QR code and a business card QR code?",
+          "a": "A vCard QR code refers to the contact-card data format. A business card QR code usually means any QR code printed on a business card, which may contain a vCard, a profile link or a website."
+        },
+        {
+          "q": "Will a vCard QR code work on iPhone and Android?",
+          "a": "Yes. Both platforms recognize vCard data from the camera app and offer to create a new contact or add to an existing one."
+        },
+        {
+          "q": "Can I update my contact details after printing?",
+          "a": "Not with a static vCard. Use the dynamic hosted contact page if you want to change details later without reprinting."
+        },
+        {
+          "q": "How much contact information can a vCard QR code hold?",
+          "a": "Technically a lot, but more data means a denser code. For small prints, include only essential fields and link to a website for everything else."
+        }
+      ],
+      "related_slugs": [
+        "business-card",
+        "email",
+        "phone",
+        "linkedin",
+        "url"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "vcard",
+        "barcode_format": null,
+        "default_fields": {
+          "firstName": "Alex",
+          "lastName": "Morgan",
+          "org": "Example Studio",
+          "title": "Founder",
+          "phone": "+1 555 0100",
+          "email": "alex@example.com",
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "menu",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "QR code menu for restaurant",
+      "secondary_keywords": [
+        "restaurant menu qr code",
+        "digital menu qr code",
+        "qr code for menu",
+        "menu qr code generator"
+      ],
+      "title": "QR Code Menu for Restaurants – Free Generator",
+      "meta_description": "Build a QR code menu for your restaurant that opens a mobile menu or PDF. Update dishes and prices anytime without reprinting, and track scans per table.",
+      "h1": "QR Code Menu for Restaurants",
+      "intro_answer": "A restaurant menu QR code opens your menu on a customer's phone when they scan it with the camera, replacing or complementing printed menus. In Qraft the menu code is dynamic and can point to a mobile hosted menu page or a PDF, so you can change dishes, prices and specials without reprinting table tents or stickers. Scan counts show how busy each table, branch or time of day is.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a QR Code Menu for Restaurants",
+          "body": "1. Prepare your menu: Build the menu as a mobile hosted page in Qraft, or upload a PDF menu to a public URL. Add clear sections, prices and allergen notes.\n2. Generate the dynamic menu code: Choose the Restaurant Menu type, connect your menu, and Qraft creates a short link behind the code.\n3. Brand and test it: Match the code to your restaurant's colors, add your logo, and scan-test on iPhone and Android at the size you plan to print.\n4. Print, place and update: Print table tents, stickers or window decals. When the menu changes, edit the hosted page or swap the PDF; the printed codes keep working."
+        },
+        {
+          "heading": "Hosted menu page or PDF menu?",
+          "body": "A hosted menu page is built for phones: it loads fast, text reflows to the screen, and you can edit items directly. A PDF menu preserves an existing designed layout and is quick to publish, but guests often need to pinch and zoom. Many restaurants start with a PDF and move to a hosted page once they see how guests use it. Because the QR code is dynamic, switching between the two does not require new prints."
+        },
+        {
+          "heading": "Placement ideas for menu QR codes",
+          "body": "Table tents and stickers on the table are the most common. Others include the entrance window so passers-by can browse before entering, receipts and takeaway bags for reordering, bar counters, and outdoor signage. Hotels place codes in rooms for room service menus. Put a short instruction next to the code, such as 'Scan to view our menu', and make sure lighting is good in the evening."
+        },
+        {
+          "heading": "Using scan data to improve service",
+          "body": "Each scan of a dynamic menu code is logged with time and device type. Restaurants can see peak browsing times, compare locations, and measure whether a new table layout or signage increases menu views. Scan data is aggregated and does not identify individual guests. Pair it with feedback or review codes on the same table to connect menu interest with guest satisfaction."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Keep the menu mobile-first: large text, clear sections and compressed images. A PDF designed for A4 print is hard to read on a phone.\n- Print at least 2.5 x 2.5 cm (1 in) on table tents, and put the code where seated guests can scan it without moving plates.\n- Offer a few printed menus for guests who prefer paper or have low battery, especially in fine dining.\n- Use a separate code per branch or per area (terrace, bar, dining room) to compare scans in analytics.\n- If you serve international guests, link to a menu page with language options, and keep dish names consistent across languages."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I change menu prices without reprinting the QR code?",
+          "a": "Yes. Edit the hosted menu or replace the PDF, and the same printed QR codes show the updated menu."
+        },
+        {
+          "q": "Do customers need to download an app to open a QR menu?",
+          "a": "No. The built-in camera on current iPhones and Android phones opens the menu link directly."
+        },
+        {
+          "q": "Can I have different menus for lunch and dinner?",
+          "a": "Yes. You can change the destination manually, or use separate codes for each menu, which also lets you compare scans."
+        },
+        {
+          "q": "Are QR code menus free?",
+          "a": "You can design and test menu codes in Qraft. Dynamic menu codes include a 7-day trial; after that, Pro keeps dynamic redirects and analytics active."
+        }
+      ],
+      "related_slugs": [
+        "restaurant",
+        "wifi",
+        "google-review",
+        "pdf",
+        "feedback"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "restaurant-menu",
+        "barcode_format": null,
+        "default_fields": {}
+      }
+    },
+    {
+      "slug": "url",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "URL QR code generator",
+      "secondary_keywords": [
+        "link qr code generator",
+        "website qr code",
+        "qr code for website",
+        "qr code link"
+      ],
+      "title": "URL QR Code Generator – Free Link QR Codes",
+      "meta_description": "Turn any website link into a QR code. Create free static URL QR codes that never expire, or dynamic codes you can edit later and track by scans and device.",
+      "h1": "URL QR Code Generator",
+      "intro_answer": "A URL QR code turns a website address into a scannable pattern that opens the link on a phone when scanned with the camera. Qraft lets you create a free static URL QR code, which encodes the link directly and never expires, or a dynamic URL QR code that routes through an editable short link so you can change the destination later and see scan analytics.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a URL QR Code Generator",
+          "body": "1. Paste your link: Enter the full URL, including https://. Test the link in a browser first to make sure it loads on mobile.\n2. Choose static or dynamic: Pick static for a permanent link that never changes, or dynamic if you may update the destination or want scan tracking.\n3. Customize the design: Set colors, module shapes, corner styles and a logo, or try an AI art style. Run the scan check before downloading.\n4. Download and publish: Export PNG, SVG or PDF, then add the code to print, packaging, slides or social posts."
+        },
+        {
+          "heading": "Static vs dynamic URL QR codes",
+          "body": "A static URL QR code writes the web address directly into the pattern. It is free, permanent and works without any server, which makes it ideal for links that will never change, such as a homepage or a portfolio. A dynamic URL QR code stores only a short link, and the redirect decides where visitors go. That means you can fix typos, retarget seasonal campaigns, pause a promotion, or send scans to different pages over time, and you get scan statistics."
+        },
+        {
+          "heading": "Common uses for URL QR codes",
+          "body": "Businesses put URL codes on flyers, posters, product packaging, receipts, direct mail and trade-show booths to move people from print to a landing page. Teachers link to worksheets, event organizers link to registration pages, and creators link to portfolios or link-in-bio pages. On screens, URL codes appear in presentations, digital signage and TV ads, where viewers can scan without typing a long address."
+        },
+        {
+          "heading": "Tracking and improving QR campaigns",
+          "body": "Dynamic codes record scan time, device type, operating system and approximate location. Create one code per channel, such as poster, packaging and mailer, and compare results. Add UTM tags so Google Analytics or similar tools attribute visits and conversions to each printed asset. If a placement gets few scans, test a larger code, a clearer call to action, or a better position at eye level."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use dynamic codes for printed campaigns, because a static code cannot be changed if the page moves or the campaign ends.\n- Shorten long URLs with a dynamic short link; shorter content produces a simpler pattern that scans faster.\n- Keep the destination mobile-friendly and fast, since almost every scan comes from a phone.\n- Maintain strong contrast and a quiet zone of four modules, and avoid placing codes over detailed photos.\n- Use UTM parameters on the destination URL to separate QR traffic in your website analytics."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are URL QR codes free?",
+          "a": "Yes. Static URL QR codes are free to create and download in Qraft and never expire. Dynamic URL codes include a 7-day trial, then require Pro."
+        },
+        {
+          "q": "Can I change the link after printing a URL QR code?",
+          "a": "Only if it is a dynamic QR code. Static codes encode the link permanently, so changing it requires a new code."
+        },
+        {
+          "q": "Do URL QR codes expire?",
+          "a": "Static URL QR codes do not expire. Dynamic codes stay active while your plan or trial is active; if a trial ends, the redirect pauses and is restored when you upgrade."
+        },
+        {
+          "q": "Can I track scans of a URL QR code?",
+          "a": "Yes, with dynamic codes. Qraft records scan counts, time, device and approximate country for each dynamic code."
+        }
+      ],
+      "related_slugs": [
+        "pdf",
+        "product-packaging",
+        "app-store",
+        "location"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "whatsapp",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "WhatsApp QR code generator",
+      "secondary_keywords": [
+        "whatsapp qr code",
+        "qr code for whatsapp chat",
+        "wa.me qr code",
+        "whatsapp link qr code"
+      ],
+      "title": "WhatsApp QR Code Generator – Start a Chat",
+      "meta_description": "Create a WhatsApp QR code that opens a chat with your number and a prefilled message. Put it on packaging, storefronts and ads to start chats in one scan.",
+      "h1": "WhatsApp QR Code Generator",
+      "intro_answer": "A WhatsApp QR code opens a WhatsApp chat with a specific phone number when someone scans it, and it can include a prefilled message so the customer only has to tap send. Qraft builds the code from a wa.me click-to-chat link. You can use a static code for a permanent number, or a dynamic code if you want to change the number or message later and track how many people start a conversation.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a WhatsApp QR Code Generator",
+          "body": "1. Enter your WhatsApp number: Type the number with the country code and no leading zeros, spaces, plus sign or dashes, for example 15550100 for a US number.\n2. Write an optional starter message: Add a short prefilled message such as 'Hi, I'd like a quote for...' so customers can start quickly and you know where they came from.\n3. Style and test the code: Customize colors, optionally add your logo, and scan with a phone that has WhatsApp installed to confirm the chat opens with the right number.\n4. Place it where customers decide: Put the code on packaging, windows, flyers, receipts or ads, next to a clear prompt such as 'Scan to chat with us on WhatsApp'."
+        },
+        {
+          "heading": "How a WhatsApp QR code works",
+          "body": "The code contains a wa.me link in the format https://wa.me/<number>?text=<message>. When scanned, the phone opens WhatsApp, or the browser if WhatsApp is not installed, and shows a chat with your number and the prepared text. The customer does not need to save your number first. This removes the usual steps of writing down a phone number and typing an opening line, which is why click-to-chat codes convert well for sales and support."
+        },
+        {
+          "heading": "Best placements for WhatsApp QR codes",
+          "body": "Local shops and restaurants put them on doors and counters for orders and reservations. Service businesses such as repair shops, clinics and salons add them to business cards and invoices. E-commerce brands print them on packaging inserts for support and reorders. Real estate agents use them on signs, and B2B exhibitors place them on booth banners. In markets where WhatsApp is the main messaging app, a chat code often outperforms a contact form."
+        },
+        {
+          "heading": "WhatsApp QR code vs WhatsApp's own QR code",
+          "body": "WhatsApp itself can show a personal QR code inside the app for adding contacts. A generated WhatsApp QR code is different: it is a designed, printable code built from a click-to-chat link, can carry a prefilled message, can be branded, and in dynamic mode can be edited and tracked. Use the in-app code for quickly sharing your contact in person, and a generated code for printed and marketing materials."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Always include the country code; missing country codes are the most common reason a WhatsApp QR code opens the wrong chat or fails.\n- Use a different prefilled message per placement, such as 'Hi, I saw your window display', to learn which channel starts conversations.\n- Use a dynamic code if your support number may change or if several team members share leads, so you can redirect later.\n- Print at 2 x 2 cm (0.8 in) or larger and keep good contrast; WhatsApp links are short, so codes stay simple and scan easily.\n- Reply quickly during business hours and set an automatic greeting, because people who scan expect a fast response."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I prefill a message in a WhatsApp QR code?",
+          "a": "Yes. Add a starter message in the generator and it is included in the wa.me link, so the chat opens with the text ready to send."
+        },
+        {
+          "q": "Does a WhatsApp QR code work if the customer doesn't have WhatsApp?",
+          "a": "The link opens a web page that prompts the person to install or open WhatsApp. Without WhatsApp, they cannot start the chat."
+        },
+        {
+          "q": "Can I use a WhatsApp Business number?",
+          "a": "Yes. Any WhatsApp or WhatsApp Business number works as long as it is entered with the full country code."
+        },
+        {
+          "q": "Can I change the phone number after printing?",
+          "a": "Yes, if you created a dynamic code. Edit the destination in your dashboard and printed codes will open the new number."
+        }
+      ],
+      "related_slugs": [
+        "sms",
+        "phone",
+        "restaurant",
+        "product-packaging",
+        "feedback"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "whatsapp",
+        "barcode_format": null,
+        "default_fields": {
+          "phone": "15550100",
+          "message": "Hi! I'd like to know more."
+        }
+      }
+    },
+    {
+      "slug": "instagram",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Instagram QR code generator",
+      "secondary_keywords": [
+        "instagram qr code",
+        "qr code for instagram profile",
+        "instagram follow qr code",
+        "ig qr code"
+      ],
+      "title": "Instagram QR Code Generator – Grow Followers",
+      "meta_description": "Make an Instagram QR code for your profile, post or reel. Style it with your brand or AI art, print it on packaging and signage, and track scans by placement.",
+      "h1": "Instagram QR Code Generator",
+      "intro_answer": "An Instagram QR code opens an Instagram profile, post, reel or story link when scanned, so people can follow or view your content without searching for your handle. Qraft creates the code from your Instagram URL or username. A dynamic code lets you switch the destination later, for example from your profile to a new campaign post, and records how many scans each printed placement generates.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Instagram QR Code Generator",
+          "body": "1. Copy your Instagram link or username: Open your profile, post or reel, copy the link, or simply enter your username without the @ symbol.\n2. Generate the code: Choose the Instagram type and paste the link or handle. Qraft builds a dynamic short link behind the code.\n3. Match your brand: Use your brand colors, add your logo, or apply an AI art style so the code looks like part of your visual identity.\n4. Print, post and measure: Download SVG or PDF for print and PNG for digital use. Check scan analytics to see which placements bring followers."
+        },
+        {
+          "heading": "Why brands use Instagram QR codes",
+          "body": "Social handles are easy to forget and easy to mistype. A QR code removes that friction by taking someone straight to the profile in the Instagram app or browser. For physical businesses, it connects in-store visits, packaging and events with an ongoing online relationship. For creators, it turns merch, posters and business cards into follower growth opportunities."
+        },
+        {
+          "heading": "Creative design ideas",
+          "body": "Instagram audiences respond to visual design, so this is a good place for styled codes. Use brand colors, rounded modules, a centered logo, or an AI art style that fits a campaign theme. Keep the functional parts of the code intact: finder patterns in the corners, sufficient contrast and a clean quiet zone. Always test stylized codes on several phones, because heavy styling can reduce readability at small sizes."
+        },
+        {
+          "heading": "Measuring follower campaigns",
+          "body": "Dynamic Instagram codes record each scan with time, device and approximate country. If you print codes on packaging, you can see whether scans rise after a product launch or a seasonal promotion. Compare placements to decide where to print more codes. Combine scan data with Instagram's own insights on follower growth to estimate how many scans turn into follows."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Link to the profile if your goal is followers; link to a specific post, reel or guide if the printed piece promotes one product or campaign.\n- Put the code where people have a moment to scan, such as packaging inserts, checkout counters, mirrors in fitting rooms or event booths.\n- Add a clear incentive or prompt, such as 'Scan to follow us for new drops', rather than just showing the code.\n- Keep the logo small and run the scan check, especially with artistic styles, before sending files to the printer.\n- Use one dynamic code per placement so you can compare scans from packaging, signage and flyers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can an Instagram QR code link to a specific post or reel?",
+          "a": "Yes. Paste the URL of any public profile, post or reel, and the code opens that content."
+        },
+        {
+          "q": "Will the code open the Instagram app?",
+          "a": "On phones with Instagram installed, links usually open in the app. Otherwise they open in the mobile browser."
+        },
+        {
+          "q": "Can I change where my Instagram QR code points later?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard without reprinting."
+        },
+        {
+          "q": "Can I add my logo to an Instagram QR code?",
+          "a": "Yes. Qraft supports a center logo in custom, image and AI art modes, and the scan check helps confirm the code still reads."
+        }
+      ],
+      "related_slugs": [
+        "tiktok",
+        "facebook",
+        "youtube",
+        "product-packaging",
+        "business-card"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "instagram",
+        "barcode_format": null,
+        "default_fields": {
+          "handle": "yourbrand"
+        }
+      }
+    },
+    {
+      "slug": "google-review",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Google review QR code generator",
+      "secondary_keywords": [
+        "google review qr code",
+        "qr code for google reviews",
+        "review qr code",
+        "google rating qr code"
+      ],
+      "title": "Google Review QR Code Generator for Business",
+      "meta_description": "Create a Google review QR code that sends customers straight to your review form. Place it on receipts, tables and invoices to collect more genuine reviews.",
+      "h1": "Google Review QR Code Generator",
+      "intro_answer": "A Google review QR code opens your business's Google review form directly, so happy customers can leave a rating in a few taps instead of searching for your listing. Qraft creates a dynamic code that points to your Google review link, which lets you update the destination if the link changes and track how many customers scan it. More reviews, collected consistently, help local visibility and buyer trust.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Google Review QR Code Generator",
+          "body": "1. Get your Google review link: In your Google Business Profile, use 'Ask for reviews' or 'Get more reviews' to copy your short review link.\n2. Create the QR code: Choose the Google Reviews type and paste the link. Qraft builds a dynamic code that you can retarget later.\n3. Design a clear review prompt: Style the code to match your brand and add a short line such as 'Enjoyed your visit? Scan to leave a Google review.'\n4. Place it at the moment of satisfaction: Put the code on receipts, table tents, invoices, packaging inserts or at the counter, and track scans over time."
+        },
+        {
+          "heading": "How to find your Google review link",
+          "body": "Sign in to the Google account that manages your Business Profile, search for your business name, and open the customer reviews section. Choose the option to get more reviews and copy the short link provided. Test the link on a phone to confirm it opens the review form for the correct location. Businesses with several locations should use the review link for each specific location."
+        },
+        {
+          "heading": "Where review QR codes work best",
+          "body": "Restaurants place them on table tents, bill folders and receipts. Salons, clinics and repair shops add them to invoices and appointment cards. Retail stores use counter signs and bag inserts. Service businesses include them in follow-up emails and printed leave-behinds. The best placements appear when the customer has just had a good experience and has a phone in hand."
+        },
+        {
+          "heading": "Tracking review requests",
+          "body": "Dynamic codes record scan counts, which tells you how many customers engaged with the review prompt. Compare scans across placements and locations, and test different calls to action. Scans are not the same as submitted reviews, so compare scan trends with the number of new Google reviews to understand conversion. If scans are high but reviews are not, check that the link opens the review form directly."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Ask every customer, not only those you expect to be happy. Selectively asking for positive reviews ('review gating') goes against Google's policies.\n- Never offer discounts, gifts or rewards in exchange for reviews; incentivized reviews violate Google's review policies.\n- Place the code right after the positive moment: after a meal, at checkout, or when a service is completed.\n- Make the call to action specific and polite, and keep the code at least 2 x 2 cm (0.8 in) so it scans quickly.\n- Respond to reviews, including critical ones, to show that feedback is read and valued."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I get a QR code for Google reviews?",
+          "a": "Copy your review link from your Google Business Profile, paste it into the Google Reviews type in Qraft, and download the generated code."
+        },
+        {
+          "q": "Is it allowed to ask customers for Google reviews?",
+          "a": "Yes, asking customers for honest reviews is allowed. Offering incentives or asking only happy customers for reviews is not allowed under Google's policies."
+        },
+        {
+          "q": "Can I track how many people scan my review QR code?",
+          "a": "Yes. Dynamic review codes record anonymized scan analytics, including time and device type."
+        },
+        {
+          "q": "Can one review QR code work for multiple locations?",
+          "a": "Use a separate code and review link for each location so customers review the right place and you can compare results."
+        }
+      ],
+      "related_slugs": [
+        "feedback",
+        "restaurant",
+        "business-card",
+        "coupon",
+        "location"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "google-reviews",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID"
+        }
+      }
+    },
+    {
+      "slug": "event",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Event QR code generator",
+      "secondary_keywords": [
+        "qr code for events",
+        "calendar event qr code",
+        "event registration qr code",
+        "save the date qr code"
+      ],
+      "title": "Event QR Code Generator – Share Event Details",
+      "meta_description": "Create an event QR code that adds your event to a guest's calendar or opens registration and schedules. Update details anytime and track scans from posters.",
+      "h1": "Event QR Code Generator",
+      "intro_answer": "An event QR code lets guests save event details or open event information with one scan. It can encode a calendar entry with title, date, time and location, or link to a registration page, ticket page, schedule or venue map. Qraft supports calendar-event codes, and dynamic link codes for event pages that you can update if the time, venue or agenda changes, with scan tracking for posters, invitations and badges.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Event QR Code Generator",
+          "body": "1. Decide what the scan should do: Choose a calendar entry so guests save the date, or a link to registration, tickets, agenda or livestream.\n2. Enter the event details: For a calendar code, add title, start and end time, location and description. For a link code, paste the event page URL.\n3. Design for the format: Style the code for invitations, posters or badges, keep contrast high, and scan-test at the final print size.\n4. Distribute and track: Place the code on save-the-dates, posters, email invitations and signage. Use dynamic link codes to measure scans per channel."
+        },
+        {
+          "heading": "Calendar QR codes vs event page QR codes",
+          "body": "A calendar QR code stores the event details directly in the pattern using the iCalendar VEVENT format. When scanned, many phones offer to add the event to the calendar, and it works without a web page. An event page QR code links to a website with registration, tickets, speakers or schedules. Use a calendar code when the details are fixed and the goal is reminders; use a dynamic link when details might change or you need sign-ups and tracking."
+        },
+        {
+          "heading": "Event QR code ideas",
+          "body": "Conferences print codes on badges linking to agendas and speaker bios. Concerts and festivals use them on posters for tickets. Weddings use them on invitations for RSVPs and photo sharing. Schools and community groups share sign-up forms. Corporate events use codes on table cards for session feedback. Retail pop-ups link to maps and schedules. In each case the code connects printed promotion with an action on the guest's phone."
+        },
+        {
+          "heading": "Planning QR codes across the event lifecycle",
+          "body": "Before the event, codes drive awareness and registration. During the event, codes on signage guide attendees to schedules, maps and Wi-Fi. After the event, dynamic codes can point to recordings, photo galleries or surveys. Tracking scans by placement helps organizers learn which posters, emails or partners drove the most interest, which improves planning for the next event."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use a calendar code for save-the-date materials, and a dynamic link code for registration pages that may change before the event.\n- Include the time zone in the event description for online or international events, so guests save the correct time.\n- Print poster codes large enough to scan from a distance: roughly one tenth of the intended scanning distance.\n- Put a short label next to the code, such as 'Scan to add to calendar' or 'Scan to register', so guests know what to expect.\n- After the event, retarget dynamic codes to photos, recordings or a feedback survey instead of leaving a dead page."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a QR code add an event to my calendar?",
+          "a": "Yes. A calendar event QR code stores the event in iCalendar format, and many phones offer to save it when scanned."
+        },
+        {
+          "q": "Can I update event details after printing the QR code?",
+          "a": "A static calendar code cannot be changed. Use a dynamic link code that points to an event page you can edit."
+        },
+        {
+          "q": "Can I use an event QR code for tickets or registration?",
+          "a": "Yes. Link a dynamic URL code to your ticketing or registration page and track scans from each promotion channel."
+        },
+        {
+          "q": "What should an event QR code link to after the event?",
+          "a": "Point dynamic codes to photos, recordings, slides or a feedback form so the printed materials stay useful."
+        }
+      ],
+      "related_slugs": [
+        "wedding",
+        "location",
+        "google-maps",
+        "form",
+        "feedback"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "event",
+        "barcode_format": null,
+        "default_fields": {
+          "title": "Product Launch Night",
+          "location": "123 Market Street",
+          "start": "2027-03-12T18:00",
+          "end": "2027-03-12T21:00"
+        }
+      }
+    },
+    {
+      "slug": "app-store",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "App Store QR code generator",
+      "secondary_keywords": [
+        "app download qr code",
+        "qr code for app download",
+        "google play qr code",
+        "smart app banner qr code"
+      ],
+      "title": "App Store QR Code Generator – App Downloads",
+      "meta_description": "Create an app download QR code that sends users to the App Store or Google Play. Use one code with a smart link page, track scans, and update links anytime.",
+      "h1": "App Store QR Code Generator",
+      "intro_answer": "An App Store QR code sends people to your app's download page when they scan it, so they do not have to search the store by name. The best setup uses one dynamic code that detects the phone type and routes iPhone and iPad users to the App Store and Android users to Google Play. Qraft lets you build app download codes from links, style them for print and packaging, and track scans by device.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a App Store QR Code Generator",
+          "body": "1. Copy your store links: Get your app's App Store URL and, if available, its Google Play URL from the store listings or your developer console.\n2. Choose the routing approach: For one platform, link directly to that store. For both, use a hosted smart link page with buttons for each store, or device routing once available.\n3. Design and test on both platforms: Style the code, then scan it with an iPhone and an Android phone to confirm each lands on the correct store page.\n4. Add it to campaigns and measure: Place the code on packaging, posters, in-store displays and print ads, and compare scans by device and placement."
+        },
+        {
+          "heading": "One code for iPhone and Android",
+          "body": "iPhone users download from the App Store and Android users from Google Play, so a single store link leaves half of scanners on the wrong page. Common solutions are a smart link landing page with both store buttons, or device detection that redirects automatically. A hosted smart link page is reliable and transparent: the scanner sees both options and taps the right one. Whichever you choose, test on both platforms before printing."
+        },
+        {
+          "heading": "Where app download QR codes work",
+          "body": "App publishers print codes on product packaging, user manuals and inserts to encourage companion-app downloads. Retailers place them at checkout for loyalty apps. Restaurants add them to menus and receipts for ordering apps. Events show them on screens and badges. Outdoor ads and transit posters use large codes so passers-by can scan. Each placement can have its own dynamic code to measure performance."
+        },
+        {
+          "heading": "Measuring app download campaigns",
+          "body": "Scan analytics show how many people scanned, when, on which device type and from which approximate location. Compare scans with installs reported in App Store Connect or Google Play Console to estimate conversion. If many Android scans do not convert, check that Android users reach the Google Play listing. Use these insights to decide where to invest in print and in-store promotion."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Show both store badges near the code if you use a landing page, so users recognize where they will download.\n- Use a dynamic code so you can change store links, switch to a new app listing, or point to a campaign landing page later.\n- Add campaign parameters supported by your analytics or store console to attribute installs to printed placements.\n- Place codes where people have time to download, such as packaging inserts, waiting areas and checkout counters.\n- Keep the landing page light and fast, because downloads often happen on mobile data."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can one QR code link to both the App Store and Google Play?",
+          "a": "Yes. Use a hosted smart link page with buttons for both stores, or device-based routing that sends each phone to its store."
+        },
+        {
+          "q": "Do app download QR codes work without an app installed?",
+          "a": "Yes. The code opens the store listing in the browser or store app, where the user can install your app."
+        },
+        {
+          "q": "Can I track app downloads from a QR code?",
+          "a": "Qraft tracks scans of dynamic codes. For installs, use your store console analytics and campaign parameters."
+        },
+        {
+          "q": "Can I change the app link after printing?",
+          "a": "Yes, with a dynamic code. Update the destination in the dashboard and printed codes follow the change."
+        }
+      ],
+      "related_slugs": [
+        "url",
+        "product-packaging",
+        "youtube",
+        "coupon"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://apps.apple.com/app/id000000000"
+        }
+      }
+    },
+    {
+      "slug": "payment",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Payment QR code generator",
+      "secondary_keywords": [
+        "payment qr code",
+        "qr code for payment",
+        "paypal qr code",
+        "stripe payment link qr code"
+      ],
+      "title": "Payment QR Code Generator – Get Paid by Scan",
+      "meta_description": "Create a payment QR code that opens your PayPal, Stripe Payment Link or other checkout page. Accept payments at markets, counters and invoices, and track scans.",
+      "h1": "Payment QR Code Generator",
+      "intro_answer": "A payment QR code opens a payment page, such as a PayPal.me link, a Stripe Payment Link or another checkout URL, when a customer scans it, so they can pay from their phone without cash or card terminals. Qraft turns your payment link into a styled QR code. Use a static code for a permanent link, or a dynamic code to change the payment destination later and see how often customers scan it.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Payment QR Code Generator",
+          "body": "1. Create a payment link: In PayPal, Stripe or your payment provider, create a payment link or checkout page and copy its URL. Test that it opens and shows the correct amount.\n2. Paste the link into the generator: Choose the URL type and paste the payment link. Select dynamic if you may change providers or amounts later.\n3. Brand the code and verify it: Add your logo and colors, then scan-test to confirm the checkout page opens correctly on iPhone and Android.\n4. Display it at the point of payment: Place the code at the counter, on invoices, at market stalls or on table cards, with the accepted payment methods shown nearby."
+        },
+        {
+          "heading": "Which payment links work with a QR code",
+          "body": "Any payment page with a public URL can be turned into a QR code. Popular options include PayPal.me links, Stripe Payment Links, Square payment links, and checkout pages from e-commerce platforms. Some regions use local systems, such as Pix in Brazil, where the payment provider supplies its own QR payload or link. Qraft generates the QR pattern and design; the payment itself is processed by your chosen provider, so fees, currencies and payouts follow that provider's terms."
+        },
+        {
+          "heading": "Where payment QR codes help",
+          "body": "Market vendors and pop-up stalls use them to accept card and wallet payments without hardware. Cafés place them on tables for pay-at-table. Freelancers and tradespeople print them on invoices. Charities and churches use them for donations at events. Service businesses add them to appointment reminders. In each case, the code shortens the path from deciding to pay to completing payment."
+        },
+        {
+          "heading": "Security and trust at checkout",
+          "body": "Because QR codes hide the destination until scanned, criminals sometimes paste fake codes over genuine ones. Print payment codes on materials that are hard to replace unnoticed, inspect them daily, and encourage staff to check. Tell customers to verify the business name on the payment page before confirming. Using a dynamic code also lets you quickly redirect or pause a code if you suspect misuse."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Only link to payment pages on domains you control or official provider domains, and check the printed code regularly for tampering or stickers placed over it.\n- Show the business name and amount clearly on the payment page so customers can confirm they are paying the right person.\n- Use a dynamic code for printed payment signs, so you can switch providers or fix a broken link without reprinting.\n- Laminate or protect counter codes, keep them flat, and print at 3 x 3 cm (1.2 in) or larger for quick scanning in a queue.\n- For crypto payments, double-check the wallet address character by character before printing, since transactions cannot be reversed."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I create a PayPal QR code?",
+          "a": "Yes. Copy your PayPal.me or PayPal payment link, paste it into the URL type in Qraft, and download the QR code."
+        },
+        {
+          "q": "Does Qraft process payments?",
+          "a": "No. Qraft creates the QR code that links to your payment page. Payments are processed by your payment provider."
+        },
+        {
+          "q": "Can I set a fixed amount in a payment QR code?",
+          "a": "Yes, if your payment provider's link includes a fixed amount. Otherwise customers enter the amount on the payment page."
+        },
+        {
+          "q": "Can I change the payment link after printing?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard and the printed code opens the new payment page."
+        }
+      ],
+      "related_slugs": [
+        "url",
+        "coupon",
+        "restaurant",
+        "business-card",
+        "product-packaging"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://buy.stripe.com/example"
+        }
+      }
+    },
+    {
+      "slug": "location",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Location QR code generator",
+      "secondary_keywords": [
+        "location qr code",
+        "qr code for location",
+        "map qr code",
+        "gps qr code"
+      ],
+      "title": "Location QR Code Generator – Share Any Place",
+      "meta_description": "Create a location QR code that opens directions to your address or GPS coordinates in the phone's map app. Ideal for venues, stores, events and deliveries.",
+      "h1": "Location QR Code Generator",
+      "intro_answer": "A location QR code opens a place in the phone's map app, showing an address, a business listing or GPS coordinates, and lets the scanner start directions with one tap. Qraft can build a location code from a map link or an address search. Use a static code for a fixed place, or a dynamic code when the venue may change or when you want to know how many people requested directions.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Location QR Code Generator",
+          "body": "1. Find the place on a map: Search for your business or address in Google Maps or another map service, or copy the GPS coordinates for places without a street address.\n2. Enter the address or map link: Choose the Location type and paste the map link, or type the address or coordinates.\n3. Style and test the code: Customize the design, then scan on iPhone and Android to confirm the correct place opens and directions work.\n4. Place it where people need directions: Add the code to invitations, flyers, signage, parking instructions or packaging, next to 'Scan for directions'."
+        },
+        {
+          "heading": "Address, listing or coordinates?",
+          "body": "An address search works well for most businesses with a clear street address. A business listing link is better when you want visitors to see opening hours, photos and reviews. GPS coordinates are the most precise option for places without reliable addresses, such as trailheads, campsites, farm stands, construction sites and large event grounds. Test whichever you choose on both iPhone and Android, because phones may open different default map apps."
+        },
+        {
+          "heading": "Where location QR codes are useful",
+          "body": "Wedding invitations link guests to the venue. Real estate signs guide buyers to a property. Hotels add codes to confirmation emails for arrival directions. Delivery businesses print codes with drop-off points. Tourist attractions place them on brochures. Retail chains use them on flyers to direct shoppers to the nearest store. Anywhere someone needs to find a place, a location code saves typing and avoids mistakes."
+        },
+        {
+          "heading": "Combining location codes with other codes",
+          "body": "Many businesses pair a location code with other QR codes: a restaurant might show menu, Wi-Fi and directions codes together; an event might show schedule, venue map and location. Use clear labels for each code so people scan the right one. With dynamic codes, scan analytics show how many people looked for directions, which helps you judge whether signage and printed invitations are guiding visitors effectively."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use the exact business listing link when possible, so scanners see your name, hours and reviews instead of just a pin.\n- For rural sites, festival grounds or new buildings, use GPS coordinates in decimal format, such as 37.7749, -122.4194.\n- Use a dynamic code for events or pop-ups that may move, so printed materials can be redirected.\n- Print outdoor codes larger and on weather-resistant, matte material to reduce glare.\n- Add landmarks or parking notes on the destination page or listing to help visitors find entrances."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a QR code open directions in Google Maps?",
+          "a": "Yes. A location QR code opens the place in the phone's map app, where the user can tap directions."
+        },
+        {
+          "q": "Can I use GPS coordinates in a location QR code?",
+          "a": "Yes. Enter coordinates in decimal format, which is useful for places without a street address."
+        },
+        {
+          "q": "Will a location QR code work on iPhone and Android?",
+          "a": "Yes. Both open map links, although the default map app may differ by device and settings."
+        },
+        {
+          "q": "Can I change the location after printing?",
+          "a": "Yes, if the code is dynamic. Update the destination to a new address or map link without reprinting."
+        }
+      ],
+      "related_slugs": [
+        "google-maps",
+        "real-estate",
+        "event",
+        "wedding",
+        "business-card"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "location",
+        "barcode_format": null,
+        "default_fields": {
+          "query": "123 Market Street, San Francisco"
+        }
+      }
+    },
+    {
+      "slug": "email",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Email QR code generator",
+      "secondary_keywords": [
+        "email qr code",
+        "qr code for email",
+        "mailto qr code",
+        "send email qr code"
+      ],
+      "title": "Email QR Code Generator – Prefill Emails",
+      "meta_description": "Create a free email QR code that opens a new email to your address with the subject and message prefilled. Great for support, feedback, quotes and campaigns.",
+      "h1": "Email QR Code Generator",
+      "intro_answer": "An email QR code opens the phone's email app with the recipient address, and optionally the subject and body, already filled in, so the person only needs to write their message and tap send. It is a static code that stores a mailto link directly in the pattern, works without an internet redirect, and never expires. Qraft's email QR code generator is free and lets you style the code for print or screens.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Email QR Code Generator",
+          "body": "1. Enter the recipient address: Type the email address that should receive messages, and double-check the spelling.\n2. Prefill subject and body: Add an optional subject line, such as 'Support request' or 'Quote request', and a short message template.\n3. Style and test: Customize the design and scan with iPhone and Android to confirm the email app opens with the right fields.\n4. Publish the code: Download PNG, SVG or PDF and place it on business cards, packaging, manuals, posters or email signatures."
+        },
+        {
+          "heading": "How email QR codes work",
+          "body": "The code encodes a mailto link, for example mailto:hello@example.com?subject=Quote%20request. When scanned, the phone recognizes the mailto format and opens the default email app with the fields filled in. Nothing is sent automatically; the person reviews and sends the message. Because the data is stored in the code itself, it works offline until the person actually sends the email, which needs a connection."
+        },
+        {
+          "heading": "Useful scenarios for email QR codes",
+          "body": "Support teams print email codes on manuals and packaging so customers can report issues with the product model prefilled in the subject. B2B companies add them to brochures for quote requests. Event organizers collect speaker inquiries. Landlords and property managers share maintenance request addresses. Nonprofits invite questions from donors. Prefilling the subject saves the sender time and helps the recipient route messages correctly."
+        },
+        {
+          "heading": "Email QR code vs contact form QR code",
+          "body": "An email code opens the user's own mail app, which is familiar and works without loading a web page, but it depends on the device having email configured. A form code opens a web form, which works for everyone and can structure answers, but requires a hosted form. Choose email when you want direct replies in your inbox, and a form when you need standardized responses or file uploads."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use a clear subject line for each placement, such as 'Warranty claim' or 'Event inquiry', so incoming emails are easy to sort.\n- Keep the prefilled body short; long text makes the code denser and harder to scan at small sizes.\n- Remember that some people use webmail instead of a default mail app, so also print the email address as text.\n- Print at 2 x 2 cm (0.8 in) or larger and keep strong contrast between the code and background.\n- Use a dedicated address or alias for QR campaigns to measure responses separately from other channels."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does an email QR code send an email automatically?",
+          "a": "No. It opens a new email draft with the recipient, subject and body filled in. The person must tap send."
+        },
+        {
+          "q": "Is an email QR code free?",
+          "a": "Yes. Email QR codes are static, so they are free to create and download in Qraft and never expire."
+        },
+        {
+          "q": "Can I prefill the subject and message?",
+          "a": "Yes. Add a subject and body in the generator, and they appear in the email draft after scanning."
+        },
+        {
+          "q": "Can I track scans of an email QR code?",
+          "a": "No. Static codes are read directly by the phone without passing through a server, so scans are not counted."
+        }
+      ],
+      "related_slugs": [
+        "sms",
+        "phone",
+        "vcard",
+        "feedback",
+        "form"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "email",
+        "barcode_format": null,
+        "default_fields": {
+          "email": "hello@example.com",
+          "subject": "Quote request",
+          "body": "Hi, I would like a quote for..."
+        }
+      }
+    },
+    {
+      "slug": "sms",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "SMS QR code generator",
+      "secondary_keywords": [
+        "sms qr code",
+        "text message qr code",
+        "qr code for sms",
+        "prefilled text qr code"
+      ],
+      "title": "SMS QR Code Generator – Prefilled Text Messages",
+      "meta_description": "Create a free SMS QR code that opens a text message to your number with a prefilled message. Use it for RSVPs, opt-ins, support and promotions on any phone.",
+      "h1": "SMS QR Code Generator",
+      "intro_answer": "An SMS QR code opens the phone's messaging app with a phone number and an optional prefilled text already entered, so someone can send you a message by scanning and tapping send. It is a static code that stores the number and message directly, works across iPhone and Android, and never expires. Qraft's SMS QR code generator is free and supports custom styling.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a SMS QR Code Generator",
+          "body": "1. Enter the phone number: Type the number in international format with the country code, for example +15550100.\n2. Add a prefilled message: Enter a keyword or short message such as 'JOIN', 'RSVP' or 'INFO', which helps you identify and automate replies.\n3. Style and test the code: Customize the design, then scan on iPhone and Android to confirm the messaging app opens with the number and text.\n4. Publish and respond: Download the code, place it on posters, packaging or signs, and make sure someone or a system replies to incoming texts."
+        },
+        {
+          "heading": "How SMS QR codes work",
+          "body": "The code stores an SMS instruction containing the phone number and message. When scanned, the phone opens its default messaging app with these fields filled in. The user decides whether to send. Standard SMS charges from the sender's mobile carrier may apply. Because the message is prepared in advance, SMS codes are popular for campaigns where a specific keyword triggers an automated response, such as joining a list or requesting information."
+        },
+        {
+          "heading": "Popular uses for SMS QR codes",
+          "body": "Retailers use keywords to grow SMS marketing lists at checkout. Event organizers collect RSVPs by text. Real estate signs invite prospective buyers to text for details. Restaurants use them for waitlist notifications or feedback. Support teams offer text-based help. Nonprofits collect pledges. In each case, the prefilled keyword makes responses easy to categorize and automate."
+        },
+        {
+          "heading": "SMS vs WhatsApp QR codes",
+          "body": "SMS works on every phone without installing an app, which makes it the most universal messaging option. WhatsApp is preferred in many countries outside North America and supports richer conversations, but requires the app. If your audience is mixed or unknown, SMS is the safer default; if your customers already use WhatsApp heavily, a WhatsApp code may get more responses. Some businesses show both."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use a recognizable keyword as the prefilled message so you can track which campaign or placement generated each text.\n- Follow local SMS consent and marketing rules, and include opt-out instructions such as 'Reply STOP to unsubscribe' where required.\n- Keep the prefilled message short to keep the code simple and easy to scan.\n- Print the phone number and keyword as text next to the code for people who prefer to type.\n- Test with both iPhone and Android, since a few devices format SMS links differently."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does an SMS QR code send the text automatically?",
+          "a": "No. It opens the messaging app with the number and message filled in, and the person taps send."
+        },
+        {
+          "q": "Will an SMS QR code work on iPhone and Android?",
+          "a": "Yes. Both platforms open the default Messages app. A small number of older devices may format the link differently, so test before printing."
+        },
+        {
+          "q": "Is an SMS QR code free?",
+          "a": "Yes. SMS QR codes are static and free in Qraft. Standard carrier SMS charges may apply to the person sending the text."
+        },
+        {
+          "q": "Can I change the keyword after printing?",
+          "a": "No. Static codes cannot be edited, so generate a new code if the number or message changes."
+        }
+      ],
+      "related_slugs": [
+        "whatsapp",
+        "phone",
+        "email",
+        "event",
+        "coupon"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "sms",
+        "barcode_format": null,
+        "default_fields": {
+          "phone": "+15550100",
+          "message": "JOIN"
+        }
+      }
+    },
+    {
+      "slug": "business-card",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Business card QR code generator",
+      "secondary_keywords": [
+        "qr code for business card",
+        "business card with qr code",
+        "digital business card qr code",
+        "qr code business card"
+      ],
+      "title": "Business Card QR Code Generator – Digital Cards",
+      "meta_description": "Add a QR code to your business card that saves your contact or opens your portfolio or link-in-bio page. Match your card design and update dynamic links later.",
+      "h1": "Business Card QR Code Generator",
+      "intro_answer": "A business card QR code is a small code printed on a business card that lets someone save your contact details or open your website, portfolio or link-in-bio page with one scan. Qraft can create a static vCard code, which stores contact details directly, or a dynamic code that points to a hosted profile or website you can update later and track. Both can be styled to match your card design.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Business Card QR Code Generator",
+          "body": "1. Choose what the scan opens: Decide between saving a contact (vCard), opening a hosted profile, or opening your website or link-in-bio page.\n2. Enter your details or link: Fill in the contact fields, or paste the URL of your profile or site.\n3. Design for a small print: Keep the content concise, use brand colors with strong contrast, and run the scan check at business-card size.\n4. Export vector files for print: Download SVG or PDF, place the code on the card with a quiet zone, and order a proof before the full print run."
+        },
+        {
+          "heading": "vCard, profile page or link-in-bio?",
+          "body": "A static vCard is the simplest option: it saves your details directly and works offline, but the details are fixed. A hosted contact profile shows a mobile page with your photo, details and a save button, and can be edited later. A link-in-bio smart link page gathers several destinations, such as website, portfolio, LinkedIn, booking page and social profiles, behind one code. Choose based on whether you want a quick contact save or a richer introduction."
+        },
+        {
+          "heading": "Design tips for QR codes on business cards",
+          "body": "Business cards are small, so density matters. Reduce the encoded data by using a dynamic short link or a lean vCard. Use dark modules on a light background, and be careful with metallic, glossy or dark card stocks that reduce contrast. Place the code on the back of the card if the front is crowded. Ask your printer for a proof, and test it with several phones under office lighting."
+        },
+        {
+          "heading": "Measuring networking results",
+          "body": "Dynamic codes record scans, so you can see how often people engage with your card after meetings, conferences or mailings. If you attend several events, use a separate dynamic code or destination parameter for each event to compare results. Scan data can show which events and card designs generate the most follow-up interest."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Keep the code at least 1.5 to 2 cm (0.6 to 0.8 in) wide on a business card; smaller codes with dense data may fail to scan.\n- Use vector SVG or PDF exports for print so the code stays sharp at any size.\n- Leave a clear margin around the code, and avoid placing it over textures, foil glare or the card edge.\n- Prefer a dynamic hosted profile if your role, phone number or links may change, so existing cards stay current.\n- Add a short label such as 'Scan to save contact' so people understand the code's purpose."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What size should a QR code be on a business card?",
+          "a": "Aim for at least 1.5 to 2 cm (0.6 to 0.8 in) wide, and larger if the code contains a lot of contact data."
+        },
+        {
+          "q": "Should I use a vCard or a link on my business card?",
+          "a": "Use a vCard if you want people to save your contact directly. Use a link if you want to show a portfolio, booking page or several links."
+        },
+        {
+          "q": "Can I update my business card QR code after printing?",
+          "a": "Only dynamic codes can be updated. Static vCard codes are fixed once printed."
+        },
+        {
+          "q": "Which file format is best for printing business cards?",
+          "a": "SVG or PDF vector files keep the code crisp. PNG also works if exported at high resolution."
+        }
+      ],
+      "related_slugs": [
+        "vcard",
+        "linkedin",
+        "email",
+        "phone",
+        "real-estate"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "vcard",
+        "barcode_format": null,
+        "default_fields": {
+          "firstName": "Alex",
+          "lastName": "Morgan",
+          "org": "Example Studio",
+          "phone": "+15550100",
+          "email": "alex@example.com"
+        }
+      }
+    },
+    {
+      "slug": "product-packaging",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "QR code for product packaging",
+      "secondary_keywords": [
+        "packaging qr code",
+        "qr code on packaging",
+        "product qr code",
+        "qr code for labels"
+      ],
+      "title": "QR Code for Product Packaging – Generator",
+      "meta_description": "Create QR codes for product packaging and labels that link to instructions, ingredients, warranty or reorders. Update content after printing and track scans.",
+      "h1": "QR Code for Product Packaging",
+      "intro_answer": "A QR code on product packaging links a physical product to digital content such as instructions, ingredients, videos, warranty registration, authenticity checks or a reorder page. With Qraft, packaging codes can be dynamic, so the destination can be updated after the packaging is printed, and scans can be tracked by product, batch or market. Codes can be styled to fit the packaging design while staying easy to scan.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a QR Code for Product Packaging",
+          "body": "1. Choose the destination: Decide what customers should see: a product page, manual PDF, video, registration form, reorder page or authenticity check.\n2. Create a dynamic code per product: Generate a dynamic QR code for each product or SKU so you can update content and compare scans.\n3. Design for print production: Use brand colors with strong contrast, export vector SVG or PDF, and keep the minimum size and quiet zone required by your packaging.\n4. Proof, print and monitor: Print a proof on the actual material, scan-test it, then monitor scan analytics after launch to learn how customers use the code."
+        },
+        {
+          "heading": "What to link from packaging QR codes",
+          "body": "Common destinations include digital manuals and assembly videos, ingredient and allergen details, sourcing and sustainability information, warranty registration, loyalty programs, reorder pages, and customer support chats. Some brands link to authenticity verification pages that help customers confirm a product is genuine. Choose one clear purpose per code, because a scan that leads to a generic homepage often disappoints customers."
+        },
+        {
+          "heading": "Print and labeling considerations",
+          "body": "Packaging is printed in large runs and stays in circulation for months or years, so test thoroughly before production. Check the code on the final substrate, including flexible films, cardboard and labels. Consider lighting in stores and homes. Maintain the quiet zone, and if you place the code near a barcode, leave enough space so scanners and cameras do not confuse them. For very small labels, reduce encoded data by using a short dynamic link."
+        },
+        {
+          "heading": "Using scan data across products and markets",
+          "body": "Each dynamic code records scans with time, device and approximate country. Brands can compare products, packaging designs and markets, and see whether customers scan more after adding a better call to action. If you sell in several countries, link dynamic codes to localized pages or update destinations by market. Scan data is aggregated and helps product, marketing and support teams understand post-purchase engagement."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Print packaging QR codes at a minimum of about 1.5 to 2 cm (0.6 to 0.8 in) for handheld scanning, and larger for codes scanned on shelves.\n- Avoid printing codes on curved, glossy, reflective or heavily textured areas, and keep them away from folds and seals.\n- Use vector artwork and tell your printer not to resample or distort the code; keep modules square.\n- Add a clear call to action such as 'Scan for instructions' or 'Scan to register your warranty'.\n- Use dynamic codes so that regulatory updates, new manuals or discontinued pages can be handled without reprinting packaging."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the minimum size for a QR code on packaging?",
+          "a": "For handheld scanning, about 1.5 to 2 cm (0.6 to 0.8 in) is a practical minimum, depending on the amount of data encoded and print quality."
+        },
+        {
+          "q": "Can I change the content behind a packaging QR code after printing?",
+          "a": "Yes, if it is a dynamic QR code. Update the destination in your dashboard and packaging already in stores shows the new content."
+        },
+        {
+          "q": "Which file format should I send to my packaging printer?",
+          "a": "Send vector SVG or PDF files so the code remains sharp. Avoid low-resolution images."
+        },
+        {
+          "q": "Can I track how many customers scan codes on my packaging?",
+          "a": "Yes. Dynamic codes record anonymized scan analytics, including time, device type and approximate country."
+        }
+      ],
+      "related_slugs": [
+        "pdf",
+        "url",
+        "youtube",
+        "feedback"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://example.com/product"
+        }
+      }
+    },
+    {
+      "slug": "real-estate",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Real estate QR code generator",
+      "secondary_keywords": [
+        "qr code for real estate",
+        "real estate sign qr code",
+        "property listing qr code",
+        "open house qr code"
+      ],
+      "title": "Real Estate QR Code Generator – Listing Links",
+      "meta_description": "Create real estate QR codes for yard signs, flyers and brochures that open listings, virtual tours or agent contacts. Redirect after a sale and track scans.",
+      "h1": "Real Estate QR Code Generator",
+      "intro_answer": "A real estate QR code lets buyers open a property listing, photo gallery, virtual tour, floor plan or agent contact page by scanning a sign, flyer or brochure. Qraft creates dynamic codes, so when a property is sold or the listing changes, you can redirect the same printed code to another listing or your agency page. Scan analytics show which signs and flyers attract the most interest.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Real Estate QR Code Generator",
+          "body": "1. Pick the listing destination: Choose the property listing page, virtual tour, video walkthrough, brochure PDF or a contact page with a viewing request form.\n2. Generate a dynamic code: Create a dynamic URL or gallery code for the property so the destination can change later.\n3. Brand it for your agency: Apply agency colors and logo, run the scan check, and add a call to action such as 'Scan for photos and tour times'.\n4. Place it on signs and print: Add the code to yard signs, window cards, flyers and brochures, then track scans and redirect the code when the property sells."
+        },
+        {
+          "heading": "Best destinations for real estate QR codes",
+          "body": "A full listing page with photos, price, floor plans and contact options is the most useful destination. Virtual tours and video walkthroughs help buyers shortlist properties remotely. Brochure PDFs suit luxury listings. Some agents link to a viewing request form or a WhatsApp chat to capture leads quickly. Choose a destination that loads fast on mobile data, since many scans happen outdoors."
+        },
+        {
+          "heading": "Sizing QR codes for signs and flyers",
+          "body": "A common guideline is that a QR code should be about one tenth of the scanning distance. A buyer standing 1.5 meters (5 feet) from a yard sign needs a code roughly 15 cm (6 in) wide. Flyer codes viewed in the hand can be much smaller, around 2 to 3 cm. Keep high contrast and a clear quiet zone, and avoid placing codes over photos of the property."
+        },
+        {
+          "heading": "Tracking buyer interest",
+          "body": "Dynamic codes log scans by time, device and approximate location. Agents can see which listings get the most scans, whether weekend open houses increase interest, and which sign placements perform best. Pair scan data with inquiries to understand conversion. After a sale, retargeting the code keeps printed signs useful for promoting other properties."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Make yard sign codes large enough to scan from the sidewalk, typically at least 10 to 15 cm (4 to 6 in) wide depending on viewing distance.\n- Link to a mobile-friendly listing with photos, price, key features and a clear way to book a viewing.\n- Use one dynamic code per property and per sign location to compare interest across listings.\n- When a property sells, redirect the code to similar listings or your agency contact page instead of a dead link.\n- Use weather-resistant materials and matte finishes for outdoor signs to prevent glare and fading."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How big should a QR code be on a real estate sign?",
+          "a": "Make it large enough to scan from where buyers stand. For yard signs viewed from the sidewalk, about 10 to 15 cm (4 to 6 in) wide is a good starting point."
+        },
+        {
+          "q": "Can I reuse a real estate QR code for a new listing?",
+          "a": "Yes, with a dynamic code. Change the destination to the new listing without replacing the printed sign."
+        },
+        {
+          "q": "Can a real estate QR code link to a virtual tour?",
+          "a": "Yes. Paste the virtual tour or video link as the destination."
+        },
+        {
+          "q": "Can I see how many people scanned my property sign?",
+          "a": "Yes. Dynamic codes show scan counts, time, device type and approximate location."
+        }
+      ],
+      "related_slugs": [
+        "location",
+        "google-maps",
+        "pdf",
+        "vcard"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://example.com/listing/123"
+        }
+      }
+    },
+    {
+      "slug": "wedding",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Wedding QR code generator",
+      "secondary_keywords": [
+        "wedding qr code",
+        "qr code for wedding",
+        "wedding rsvp qr code",
+        "wedding photo sharing qr code"
+      ],
+      "title": "Wedding QR Code Generator – RSVP & Photos",
+      "meta_description": "Create wedding QR codes for invitations, RSVPs, seating charts, directions and guest photo sharing. Update details anytime and see how many guests scan.",
+      "h1": "Wedding QR Code Generator",
+      "intro_answer": "A wedding QR code links invitations, signage or table cards to digital wedding details such as an RSVP form, wedding website, seating chart, venue directions, gift registry or a shared photo album. Qraft creates dynamic codes, so you can update details as plans change without reprinting, and see how many guests scan. Codes can be styled in soft colors or artistic styles to match the wedding theme.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Wedding QR Code Generator",
+          "body": "1. Choose the wedding task: Decide whether the code should open an RSVP form, wedding website, registry, seating chart, map or shared photo album.\n2. Create a dynamic code: Paste the link or set up a hosted gallery, and generate a dynamic code that can be updated later.\n3. Style it to match your theme: Pick colors, shapes and optional artwork that fit your invitations, and run the scan check.\n4. Print and share: Add the code to invitations, save-the-dates, programs, table cards or welcome signs, and test printed proofs."
+        },
+        {
+          "heading": "Wedding QR code ideas",
+          "body": "On save-the-dates, a code can open the wedding website or add the date to a calendar. Invitations can link to RSVP forms, which reduces paper reply cards. Welcome signs can show schedules and venue maps. Table cards can display seating charts or menus. During the reception, codes on tables can invite guests to upload photos to a shared album. Thank-you cards can link to wedding photos afterward."
+        },
+        {
+          "heading": "Designing elegant codes that still scan",
+          "body": "Wedding stationery often uses light colors, script fonts and decorative backgrounds. QR codes need contrast to scan reliably, so keep the code itself dark on a light background, even if the surrounding design is pastel. Decorative frames are fine outside the quiet zone. If you use an artistic style or a monogram logo, run the scan check and test printed proofs with several phones."
+        },
+        {
+          "heading": "Keeping wedding details up to date",
+          "body": "Wedding plans change: venues, schedules and RSVP deadlines are often adjusted after invitations are printed. Dynamic codes let you update the linked page without reprinting. Scan counts also show whether guests are using the RSVP link, which helps you follow up with those who have not responded."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use separate codes for different tasks, such as RSVP, directions and photo uploads, and label each one clearly.\n- Print invitation codes at least 2 x 2 cm (0.8 in) and keep pastel colors dark enough to contrast with the background.\n- Test light or pastel designs carefully, because low contrast is a common reason decorative codes fail to scan.\n- For photo sharing, link to an album where guests can upload without creating an account if possible.\n- After the wedding, redirect dynamic codes to a thank-you page or photo gallery."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a wedding QR code collect RSVPs?",
+          "a": "Yes. Link the code to your RSVP form or wedding website's RSVP page."
+        },
+        {
+          "q": "How can guests share photos with a wedding QR code?",
+          "a": "Link the code to a shared album or a hosted gallery where guests can view and, depending on the service, upload photos."
+        },
+        {
+          "q": "Can I use light colors for a wedding QR code?",
+          "a": "Yes, as long as the modules are clearly darker than the background. Very light colors reduce scan reliability."
+        },
+        {
+          "q": "Can I change the wedding website link after printing invitations?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        }
+      ],
+      "related_slugs": [
+        "event",
+        "location",
+        "google-maps",
+        "form",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://example.com/our-wedding"
+        }
+      }
+    },
+    {
+      "slug": "restaurant",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "QR code for restaurants",
+      "secondary_keywords": [
+        "restaurant qr code",
+        "qr code for restaurant",
+        "qr codes for restaurants",
+        "restaurant qr codes"
+      ],
+      "title": "QR Code for Restaurants – Menus, Reviews & WiFi",
+      "meta_description": "Create QR codes for restaurants: digital menus, guest Wi-Fi, Google reviews, ordering, payments and feedback. Update content anytime and track scans by table.",
+      "h1": "QR Code for Restaurants",
+      "intro_answer": "QR codes for restaurants connect diners to digital menus, guest Wi-Fi, online ordering, payment pages, Google reviews and feedback forms by scanning with a phone camera. Qraft lets restaurants create each type of code, style it to match the brand, and use dynamic codes for menus, reviews and ordering so content can be updated without reprinting. Scan analytics show how guests interact with each code by table, branch or time of day.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a QR Code for Restaurants",
+          "body": "1. List the guest actions you want: Decide which codes you need: menu, Wi-Fi, reviews, ordering, payment, feedback or social profiles.\n2. Create each code: Use the matching type in Qraft for each action, such as Restaurant Menu, Wi-Fi or Google Reviews.\n3. Design a consistent look: Apply your brand colors and logo across all codes, add clear labels, and scan-test each one.\n4. Place, track and improve: Put codes on tables, counters, windows and receipts, then review scan analytics to see what guests use most."
+        },
+        {
+          "heading": "The most useful QR codes for restaurants",
+          "body": "Menu codes are the most common, letting diners browse dishes and prices on their phones. Wi-Fi codes help guests connect without asking staff. Review codes make it easy to leave a Google review. Ordering and payment codes support takeaway and pay-at-table. Feedback codes collect private comments. Social media codes grow followers. Many restaurants combine two or three of these on table tents or bill folders."
+        },
+        {
+          "heading": "Designing table materials with QR codes",
+          "body": "Table tents, stickers and bill folders have limited space, so give each code room and a short label. Keep codes at least 2.5 cm (1 in) wide on tables. Use materials that survive spills and cleaning. Avoid placing codes where plates, glasses or candles will cover them. Make sure lighting in the evening is sufficient for phone cameras to focus."
+        },
+        {
+          "heading": "Learning from scan analytics",
+          "body": "Dynamic codes record scans with time and device type. Restaurants can compare scans across branches, see busy periods, and measure the effect of new table layouts or promotions. If review codes get few scans, try moving them to bill folders. If menu scans drop, check that the menu loads quickly and is easy to read on mobile."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Label every code clearly, because guests need to know whether a scan opens the menu, Wi-Fi or a review form.\n- Keep some printed menus available for guests who prefer paper.\n- Use dynamic codes for menus and ordering links so prices and seasonal items can change without reprinting.\n- Place review codes where guests finish a good experience, such as bill folders or receipts, and ask all guests equally.\n- Use separate codes per branch to compare performance across locations."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What QR codes do restaurants use most?",
+          "a": "Menu, Wi-Fi, Google review, online ordering, payment and feedback QR codes are the most common."
+        },
+        {
+          "q": "Can I update my restaurant menu without reprinting QR codes?",
+          "a": "Yes. Dynamic menu codes point to content you can edit anytime."
+        },
+        {
+          "q": "Can I track QR code scans in my restaurant?",
+          "a": "Yes, for dynamic codes. Qraft records scan counts, time, device type and approximate location."
+        },
+        {
+          "q": "Are restaurant QR codes free?",
+          "a": "Static codes such as Wi-Fi are free. Dynamic codes such as menus include a 7-day trial, then require a paid plan to keep redirects active."
+        }
+      ],
+      "related_slugs": [
+        "menu",
+        "wifi",
+        "google-review",
+        "feedback",
+        "payment"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "restaurant-menu",
+        "barcode_format": null,
+        "default_fields": {}
+      }
+    },
+    {
+      "slug": "facebook",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Facebook QR code generator",
+      "secondary_keywords": [
+        "facebook qr code",
+        "qr code for facebook page",
+        "facebook page qr code"
+      ],
+      "title": "Facebook QR Code Generator – Link Your Page",
+      "meta_description": "Create a Facebook QR code that opens your Page, group, event or post. Style it with your brand, print it on signage and flyers, and track scans by placement.",
+      "h1": "Facebook QR Code Generator",
+      "intro_answer": "A Facebook QR code opens a Facebook Page, group, event or post when someone scans it with a phone camera, so customers can like, follow or join without searching for your name. Qraft builds the code from any Facebook URL. A dynamic code lets you change the destination later, for example from your Page to a seasonal event, and records scans by time, device and approximate location.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Facebook QR Code Generator",
+          "body": "1. Copy your Facebook link: Open your Page, group, event or post and copy its URL from the browser or the share menu.\n2. Paste it into the generator: Choose the URL type, paste the Facebook link, and keep the code dynamic if you may change the destination.\n3. Customize and check: Apply your brand colors or a logo, then scan-test to confirm the link opens the right Page in the Facebook app or browser.\n4. Print and track: Download SVG or PDF for print, place the code on signage and flyers, and review scan analytics."
+        },
+        {
+          "heading": "Why local businesses use Facebook QR codes",
+          "body": "Many local businesses, community groups and event organizers still rely on Facebook Pages and groups to share updates, hours and promotions. A QR code on a storefront, receipt or flyer lets customers reach that Page instantly. It is especially useful for businesses whose customers discover them in person and want to stay informed about events, opening hours or special offers."
+        },
+        {
+          "heading": "Placement ideas",
+          "body": "Storefront windows and doors let passers-by follow your Page outside opening hours. Receipts and shopping bags reach customers after purchase. Event posters can link to a Facebook event page for reminders and RSVPs. Community notice boards, market stalls and vehicle signage also work well. Place codes at eye level where people can stop and scan comfortably."
+        },
+        {
+          "heading": "Updating and measuring",
+          "body": "Because a dynamic code uses a short link, you can point it to a new event, a holiday promotion or a group without reprinting. Scan analytics show when and where scans happen. Compare scans before and after changing signage or calls to action to learn what encourages customers to engage."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use your Page's custom username URL, which is shorter and cleaner than numeric profile links.\n- Link to a specific event or offer when the printed piece promotes it, and to your Page when the goal is followers.\n- Add a short call to action such as 'Scan to follow us on Facebook' next to the code.\n- Keep high contrast and a quiet zone, especially on storefront windows where reflections can interfere.\n- Use separate dynamic codes for windows, flyers and receipts to compare which placements drive scans."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a Facebook QR code open a group or event?",
+          "a": "Yes. Paste the URL of any public Facebook Page, group, event or post."
+        },
+        {
+          "q": "Will the code open the Facebook app?",
+          "a": "If Facebook is installed, links usually open in the app. Otherwise they open in the mobile browser."
+        },
+        {
+          "q": "Can I change the Facebook link after printing?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        },
+        {
+          "q": "Is a Facebook QR code the same as Facebook's profile QR code?",
+          "a": "No. Facebook offers in-app profile codes for personal sharing. A generated code is designed for print and marketing, can be branded, and can be tracked when dynamic."
+        }
+      ],
+      "related_slugs": [
+        "instagram",
+        "tiktok",
+        "linkedin",
+        "google-review",
+        "event"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://facebook.com/yourpage"
+        }
+      }
+    },
+    {
+      "slug": "tiktok",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "TikTok QR code generator",
+      "secondary_keywords": [
+        "tiktok qr code",
+        "qr code for tiktok profile",
+        "tiktok follow qr code"
+      ],
+      "title": "TikTok QR Code Generator – Grow Your Profile",
+      "meta_description": "Create a TikTok QR code that opens your profile or a specific video. Brand it with your colors or AI art, print it on merch and packaging, and track scans.",
+      "h1": "TikTok QR Code Generator",
+      "intro_answer": "A TikTok QR code opens a TikTok profile or video when scanned, helping creators and brands turn offline attention into followers and views. Qraft creates the code from a TikTok profile or video link. With a dynamic code you can switch from your profile to a new campaign video at any time and track how many scans come from each piece of merch, packaging or signage.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a TikTok QR Code Generator",
+          "body": "1. Copy your TikTok link: Open your profile or video in TikTok, tap share, and copy the link.\n2. Generate the code: Paste the link into the URL type and choose a dynamic code for editing and tracking.\n3. Make it on-brand: Use bold colors, a logo or an AI art style that matches your content, and run the scan check.\n4. Publish and measure: Add the code to merch, packaging, posters or event booths, and review scan analytics."
+        },
+        {
+          "heading": "Turning offline moments into followers",
+          "body": "TikTok audiences discover brands through short videos, but many first encounters happen offline: at events, in stores, or through packaging and merch. A QR code bridges that gap by taking people straight to a profile or video. Creators use codes on merchandise and posters, while brands add them to product inserts and in-store displays."
+        },
+        {
+          "heading": "Designing codes for a visual audience",
+          "body": "TikTok is a highly visual platform, so styled codes can reinforce your brand. Rounded modules, brand colors, logos and AI art styles can make the code part of the design. The trade-off is readability: heavy styling or low contrast can cause scan failures. Use Qraft's scan check and test on several phones at the final print size before production."
+        },
+        {
+          "heading": "Measuring campaign performance",
+          "body": "Dynamic codes record scans with time, device type and approximate country. If you launch a campaign across packaging and event booths, compare scans per placement. Combine this with TikTok analytics on follower growth and video views to understand which offline channels bring engaged viewers."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Link to your profile to grow followers, or to a specific video when promoting a challenge, product demo or campaign.\n- Put codes where your audience spends time, such as merch, product packaging, stickers, event booths and pop-up shops.\n- Keep stylized designs readable: preserve the corner finder patterns, contrast and quiet zone.\n- Add a clear prompt such as 'Scan to follow us on TikTok'.\n- Use a separate dynamic code for each placement to see which one drives the most scans."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a TikTok QR code link to a specific video?",
+          "a": "Yes. Copy the video link from TikTok's share menu and paste it as the destination."
+        },
+        {
+          "q": "Will the QR code open the TikTok app?",
+          "a": "If TikTok is installed, links usually open in the app. Otherwise they open in the browser."
+        },
+        {
+          "q": "Can I change the TikTok link later?",
+          "a": "Yes, with a dynamic code. Update the destination without reprinting."
+        },
+        {
+          "q": "Can I make an artistic TikTok QR code?",
+          "a": "Yes. Qraft offers custom styling and AI art styles, and the scan check helps confirm readability."
+        }
+      ],
+      "related_slugs": [
+        "instagram",
+        "youtube",
+        "facebook",
+        "spotify",
+        "product-packaging"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://www.tiktok.com/@yourbrand"
+        }
+      }
+    },
+    {
+      "slug": "linkedin",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "LinkedIn QR code generator",
+      "secondary_keywords": [
+        "linkedin qr code",
+        "qr code for linkedin profile",
+        "linkedin profile qr code"
+      ],
+      "title": "LinkedIn QR Code Generator – Share Your Profile",
+      "meta_description": "Create a LinkedIn QR code for your profile, company page, event or job post. Add it to business cards, badges and slides so contacts can connect in one scan.",
+      "h1": "LinkedIn QR Code Generator",
+      "intro_answer": "A LinkedIn QR code opens a LinkedIn profile, company page, event or job posting when scanned, making it easy for contacts to connect with you after a meeting or conference. Qraft creates the code from a LinkedIn URL and can style it to match your personal or company brand. A dynamic code lets you update the destination later and track scans from business cards, badges and event materials.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a LinkedIn QR Code Generator",
+          "body": "1. Copy your LinkedIn URL: Open your profile or company page and copy the URL from the browser address bar.\n2. Generate the code: Paste the link into the URL type. Use a dynamic code if you may change the destination or want scan tracking.\n3. Style it professionally: Use clean colors and an optional logo, and run the scan check at business-card or badge size.\n4. Add it to your materials: Place the code on business cards, conference badges, email signatures, slides or booth banners."
+        },
+        {
+          "heading": "LinkedIn QR codes for networking",
+          "body": "At conferences, meetups and sales meetings, exchanging details quickly matters. A LinkedIn QR code lets someone open your profile and send a connection request without typing your name or spelling a URL. It also works on printed materials handed out at booths, where visitors can follow up later."
+        },
+        {
+          "heading": "Company pages, events and recruiting",
+          "body": "Companies use LinkedIn QR codes on booth banners to grow company page followers, on event materials to promote LinkedIn events, and on job fair materials to link to open roles. Recruiters add codes to flyers and posters so candidates can apply or learn more. Each use case benefits from a dynamic code that can be updated when the campaign changes."
+        },
+        {
+          "heading": "LinkedIn QR code vs in-app LinkedIn code",
+          "body": "The LinkedIn mobile app can display a personal QR code for connecting in person. A generated LinkedIn QR code is designed for print and digital materials, can be branded, can point to company pages, events or jobs, and in dynamic mode can be edited and tracked. Both are useful; generated codes are better for materials that are printed or shared widely."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use your public profile URL, and check that your profile visibility settings allow visitors to view it.\n- Keep business card codes at least 1.5 to 2 cm (0.6 to 0.8 in) wide and export vector files for print.\n- Add a label such as 'Scan to connect on LinkedIn'.\n- For recruiters, link directly to the job posting or careers page rather than the company homepage.\n- Use separate dynamic codes for conferences, cards and slides to compare networking results."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I put a LinkedIn QR code on my business card?",
+          "a": "Yes. Add the code to the back of your card with a short label, and keep it large enough to scan."
+        },
+        {
+          "q": "Can a LinkedIn QR code link to a company page or job post?",
+          "a": "Yes. Any public LinkedIn URL can be used, including profiles, company pages, events and jobs."
+        },
+        {
+          "q": "Can I track scans of my LinkedIn QR code?",
+          "a": "Yes, with a dynamic code. Qraft records anonymized scan analytics."
+        },
+        {
+          "q": "Can I change the LinkedIn link after printing?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        }
+      ],
+      "related_slugs": [
+        "business-card",
+        "vcard",
+        "event",
+        "email",
+        "facebook"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://www.linkedin.com/in/yourname"
+        }
+      }
+    },
+    {
+      "slug": "coupon",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Coupon QR code generator",
+      "secondary_keywords": [
+        "coupon qr code",
+        "qr code for coupons",
+        "discount qr code",
+        "promo code qr code"
+      ],
+      "title": "Coupon QR Code Generator – Discount Offers",
+      "meta_description": "Create a coupon QR code that opens a hosted offer page with your discount code, terms and expiry date. Update promotions anytime and track scans by placement.",
+      "h1": "Coupon QR Code Generator",
+      "intro_answer": "A coupon QR code opens a discount or promotional offer when scanned, usually a hosted coupon page showing the offer, a promo code, terms and an expiry date. Qraft creates dynamic coupon codes with an editable hosted page, so you can change the offer, extend the deadline or end a promotion without reprinting. Scan analytics show how many customers opened the coupon and from which placement.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Coupon QR Code Generator",
+          "body": "1. Set up the offer: Enter the offer title, discount, promo code, terms and expiry date on the hosted coupon page.\n2. Generate the coupon code: Create the dynamic coupon QR code linked to the hosted page.\n3. Design and test: Style the code to match the campaign, add a call to action such as 'Scan for 15% off', and scan-test it.\n4. Distribute and track: Print the code on flyers, receipts, packaging or direct mail, and monitor scans and update the offer as needed."
+        },
+        {
+          "heading": "How coupon QR codes work",
+          "body": "The printed code points to a short dynamic link that opens the hosted coupon page. Customers show the page or enter the promo code at checkout, online or in store. Because the page is hosted, you can edit the offer details at any time. When a promotion ends, you can replace it with a new offer or a message directing customers to current deals."
+        },
+        {
+          "heading": "Coupon QR code campaign ideas",
+          "body": "Retailers print coupons on receipts to encourage repeat visits. Restaurants add offers to takeaway bags. Direct mail campaigns use coupons to drive store visits. Packaging inserts reward first-time buyers. Events hand out coupons on flyers. Each placement can use its own dynamic code, which makes it easier to see which channel brings the most scans."
+        },
+        {
+          "heading": "Measuring coupon performance",
+          "body": "Scan analytics show how many times each coupon code was scanned, when, and on which devices. Compare scans with redemptions recorded at checkout or in your online store to estimate conversion. If scans are high but redemptions are low, review the offer, the terms or the redemption process."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Show the expiry date and key terms on the coupon page so customers and staff know how to redeem it.\n- Use unique promo codes or placements when you want to compare channels such as mailers, receipts and posters.\n- Use a dynamic code so expired promotions can be replaced with a new offer instead of a dead page.\n- Keep the coupon page mobile-friendly and make the promo code easy to copy or show at checkout.\n- Print codes at least 2 x 2 cm (0.8 in) and keep them away from folds and glossy areas."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I change a coupon offer after printing the QR code?",
+          "a": "Yes. The hosted coupon page is editable, so you can change the discount, code or expiry date without reprinting."
+        },
+        {
+          "q": "Can I set an expiry date for a coupon QR code?",
+          "a": "Yes. Add an expiry date to the hosted coupon page so customers know how long the offer is valid."
+        },
+        {
+          "q": "Can staff verify a coupon from a QR code?",
+          "a": "Staff can check the coupon page shown by the customer, including the promo code and terms."
+        },
+        {
+          "q": "Can I track how many people scanned my coupon?",
+          "a": "Yes. Dynamic coupon codes record anonymized scan analytics."
+        }
+      ],
+      "related_slugs": [
+        "restaurant",
+        "payment",
+        "product-packaging",
+        "feedback",
+        "url"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "coupon",
+        "barcode_format": null,
+        "default_fields": {}
+      }
+    },
+    {
+      "slug": "form",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Form QR code generator",
+      "secondary_keywords": [
+        "qr code for google forms",
+        "form qr code",
+        "survey qr code",
+        "registration form qr code"
+      ],
+      "title": "Form QR Code Generator – Surveys & Sign-ups",
+      "meta_description": "Create a form QR code that opens a Google Form, survey, registration or sign-up page on any phone. Update the form link later and track scans from posters.",
+      "h1": "Form QR Code Generator",
+      "intro_answer": "A form QR code opens an online form, such as a Google Form, survey, registration, sign-up or order form, when scanned with a phone camera. Qraft turns the form link into a dynamic QR code, so you can replace the form or point to results later without reprinting, and track how many people opened it. It is useful for events, classrooms, clinics, restaurants and research.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Form QR Code Generator",
+          "body": "1. Create and share your form: Build the form in Google Forms or another form tool, and copy its public share link. Make sure respondents can open it without requesting access.\n2. Generate the QR code: Paste the form link into the URL type and create a dynamic code.\n3. Design and test: Style the code, add a call to action such as 'Scan to register', and test it on iPhone and Android.\n4. Distribute and monitor: Place the code on posters, tables, slides or printed forms, and review scans alongside form responses."
+        },
+        {
+          "heading": "Common uses for form QR codes",
+          "body": "Event organizers collect registrations and check-in details. Teachers share quizzes and assignments. Clinics and salons use intake forms. Restaurants and hotels collect guest surveys. Researchers gather responses in the field. HR teams collect feedback after training. In each case, the QR code removes the need to type a long form URL."
+        },
+        {
+          "heading": "Google Forms and other form tools",
+          "body": "Any form with a public link works, including Google Forms, Microsoft Forms, Typeform and forms built into website builders. For Google Forms, use the 'Send' option to copy the link, and shorten it if you like. Test the link on a phone to confirm it loads the form directly rather than a sign-in page."
+        },
+        {
+          "heading": "Improving response rates",
+          "body": "A clear call to action, a short form and a convenient placement all increase responses. Offering a clear reason to respond, such as improving service or entering a prize draw where permitted, can help. Dynamic scan tracking shows how many people opened the form, and comparing that with submissions highlights drop-off."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Check the form's sharing settings so anyone with the link can respond.\n- Keep forms short on mobile, with clear questions and large tap targets.\n- Use a dynamic code so you can swap forms between events or link to results after closing.\n- Place codes where people have time to fill in a form, such as waiting areas, tables or exits.\n- Compare scans with submissions to see how many people who opened the form completed it."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I create a QR code for a Google Form?",
+          "a": "Yes. Copy the form's share link, paste it into the URL type in Qraft, and download the code."
+        },
+        {
+          "q": "Can I change the form after printing the QR code?",
+          "a": "Yes, with a dynamic code. Update the destination to a new form or page."
+        },
+        {
+          "q": "Do people need to sign in to fill in the form?",
+          "a": "That depends on the form settings. Set the form to accept responses from anyone with the link if appropriate."
+        },
+        {
+          "q": "Can I track how many people opened my form QR code?",
+          "a": "Yes. Dynamic codes record scan analytics. Form submissions are tracked in your form tool."
+        }
+      ],
+      "related_slugs": [
+        "feedback",
+        "event",
+        "google-review",
+        "email",
+        "wedding"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://forms.gle/example"
+        }
+      }
+    },
+    {
+      "slug": "google-maps",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Google Maps QR code generator",
+      "secondary_keywords": [
+        "google maps qr code",
+        "qr code for google maps",
+        "google map location qr code"
+      ],
+      "title": "Google Maps QR Code Generator – Share Places",
+      "meta_description": "Create a Google Maps QR code that opens a place, business listing or directions in Google Maps. Great for storefronts, invitations and flyers. Track scans too.",
+      "h1": "Google Maps QR Code Generator",
+      "intro_answer": "A Google Maps QR code opens a specific place, business listing or set of directions in Google Maps when scanned, so people can find you without typing an address. Qraft creates the code from a Google Maps share link, address or coordinates. Use a static code for a fixed place, or a dynamic code to update the destination later and track how many people opened directions.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Google Maps QR Code Generator",
+          "body": "1. Find the place in Google Maps: Search for your business or location, tap Share, and copy the link.\n2. Paste the link or address: Choose the Location type and paste the Google Maps link, or enter the address or coordinates.\n3. Style and test: Customize the design and scan on iPhone and Android to confirm the right place opens.\n4. Place and track: Add the code to invitations, flyers, storefronts or packaging, and review scan analytics for dynamic codes."
+        },
+        {
+          "heading": "Google Maps QR code vs location QR code",
+          "body": "A Google Maps QR code specifically opens Google Maps, which is familiar to many users and shows business details and reviews. A general location QR code may open the phone's default map app. If your audience uses Google Maps heavily, linking directly to a Google Maps listing is a good choice. Test on both iPhone and Android, because devices may open links in the app or browser depending on settings."
+        },
+        {
+          "heading": "Where to use Google Maps QR codes",
+          "body": "Shops place codes on flyers and business cards to help customers find them. Wedding and event invitations link to venues. Real estate agents add codes to signs. Tourism businesses link to attractions and walking routes. Delivery and pickup instructions use codes for entrances or parking areas. Anywhere people need directions, a map code saves time."
+        },
+        {
+          "heading": "Helping local visibility",
+          "body": "Linking to your Google Business Profile can also bring visitors to your reviews and photos, which helps them decide to visit. Pair a map code with a review code to encourage happy visitors to share feedback. Dynamic scan data shows how many people looked for directions from each printed piece."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use the share link from your Google Business Profile listing so visitors see reviews, hours and photos.\n- For places without clear addresses, use coordinates copied from Google Maps.\n- Add a label such as 'Scan for directions' next to the code.\n- Use a dynamic code for temporary locations such as pop-ups, markets or events.\n- Print outdoor codes larger and on matte, weather-resistant materials."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I make a QR code for a Google Maps location?",
+          "a": "Copy the share link from Google Maps, paste it into the Location type in Qraft, and download the code."
+        },
+        {
+          "q": "Will a Google Maps QR code open the Google Maps app?",
+          "a": "If the app is installed, links often open in the app. Otherwise they open Google Maps in the browser."
+        },
+        {
+          "q": "Can I link to directions instead of a place?",
+          "a": "Yes. Use a Google Maps directions link as the destination."
+        },
+        {
+          "q": "Can I change the location after printing?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        }
+      ],
+      "related_slugs": [
+        "location",
+        "real-estate",
+        "google-review",
+        "event",
+        "wedding"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "location",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://maps.app.goo.gl/example"
+        }
+      }
+    },
+    {
+      "slug": "spotify",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Spotify QR code generator",
+      "secondary_keywords": [
+        "spotify qr code",
+        "qr code for spotify playlist",
+        "spotify song qr code"
+      ],
+      "title": "Spotify QR Code Generator – Share Music & Podcasts",
+      "meta_description": "Create a Spotify QR code that opens a song, album, playlist, artist or podcast. Print it on posters, merch and packaging, and track scans from every placement.",
+      "h1": "Spotify QR Code Generator",
+      "intro_answer": "A Spotify QR code opens a song, album, playlist, artist profile or podcast on Spotify when scanned, making it easy to share music and audio from printed materials. Qraft creates the code from a Spotify share link. A dynamic code lets you update the destination, for example to a new release or seasonal playlist, without reprinting, and track scans by placement.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Spotify QR Code Generator",
+          "body": "1. Copy the Spotify link: In Spotify, open the song, album, playlist, artist or podcast, tap share, and copy the link.\n2. Generate the code: Paste the link into the URL type and choose a dynamic code for editing and tracking.\n3. Design it: Match the code to your artwork or brand, add a logo if desired, and run the scan check.\n4. Share and measure: Print the code on posters, album inserts, merch or flyers, and review scan analytics."
+        },
+        {
+          "heading": "Spotify QR codes vs Spotify Codes",
+          "body": "Spotify has its own in-app 'Spotify Codes', which are bar-like images scanned inside the Spotify app. A standard QR code is different: it can be scanned with the phone's regular camera and opens the Spotify link in the app or web player. Standard QR codes are easier for general audiences, because people do not need to open Spotify first."
+        },
+        {
+          "heading": "Creative uses for Spotify QR codes",
+          "body": "Musicians print codes on posters, flyers and album packaging to promote releases. Podcast hosts add codes to merch and event materials. Wedding couples share playlists on invitations or table cards. Cafés and shops link to their playlists. Fitness studios share workout playlists. Each use turns a physical item into a listening experience."
+        },
+        {
+          "heading": "Keeping links current",
+          "body": "Artists and brands often want to promote the latest release. A dynamic code lets you change the destination from an older song to a new album or playlist without reprinting posters or packaging. Scan analytics show which placements drive the most listens."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use Spotify share links, which open in the app when installed or in the web player otherwise.\n- Link to a playlist for ongoing engagement, and update dynamic codes when you release new music.\n- Add a prompt such as 'Scan to listen' so people know the code opens audio.\n- Keep contrast strong even when matching dark album artwork.\n- Use separate dynamic codes for posters, merch and inserts to compare scans."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a Spotify QR code open a playlist?",
+          "a": "Yes. Any Spotify share link works, including songs, albums, playlists, artists and podcasts."
+        },
+        {
+          "q": "Do people need the Spotify app to use the code?",
+          "a": "No. If the app is not installed, the link opens Spotify in the web browser."
+        },
+        {
+          "q": "Can I change the song or playlist later?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        },
+        {
+          "q": "Is a Spotify QR code the same as a Spotify Code?",
+          "a": "No. Spotify Codes are scanned inside the Spotify app, while QR codes can be scanned with the phone camera."
+        }
+      ],
+      "related_slugs": [
+        "youtube",
+        "tiktok",
+        "instagram",
+        "event",
+        "wedding"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "url",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://open.spotify.com/playlist/example"
+        }
+      }
+    },
+    {
+      "slug": "phone",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Phone call QR code generator",
+      "secondary_keywords": [
+        "phone number qr code",
+        "qr code for phone call",
+        "call qr code",
+        "tel qr code"
+      ],
+      "title": "Phone Call QR Code Generator – Tap to Call",
+      "meta_description": "Create a free phone call QR code that dials your number when scanned. Ideal for signs, business cards, service vehicles and support materials. Never expires.",
+      "h1": "Phone Call QR Code Generator",
+      "intro_answer": "A phone call QR code stores a phone number in the pattern, so scanning it opens the phone's dialer with the number filled in and the person just taps call. It is a static code that works offline, needs no redirect, and never expires. Qraft's phone call QR code generator is free and lets you style the code for business cards, signs, vehicles and printed support materials.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Phone Call QR Code Generator",
+          "body": "1. Enter the phone number: Type the number in international format with the country code, for example +15550100.\n2. Generate the code: Qraft encodes the number as a tel: link in a static QR code.\n3. Style and test: Customize the design and scan on iPhone and Android to confirm the dialer opens with the correct number.\n4. Print and display: Download PNG, SVG or PDF and place the code where people may want to call you."
+        },
+        {
+          "heading": "How phone call QR codes work",
+          "body": "The code encodes a tel: link, such as tel:+15550100. When scanned, the phone recognizes the link and opens the dialer with the number entered. The call is not placed automatically; the person confirms by tapping call. Because the number is stored in the code itself, it works without internet access."
+        },
+        {
+          "heading": "Where phone call QR codes help",
+          "body": "Tradespeople and contractors put them on vehicles and yard signs. Real estate agents add them to property signs. Clinics, salons and repair shops use them on appointment cards. Customer support teams print them on manuals and packaging. Emergency contacts and community services use them on notices. Anywhere a quick phone call matters, a call code removes dialing errors."
+        },
+        {
+          "heading": "Phone call vs SMS vs WhatsApp codes",
+          "body": "A phone call code starts a voice call, which suits urgent questions and bookings. An SMS code opens a text message, which is convenient when the person cannot talk. A WhatsApp code starts a chat in WhatsApp. Choose based on how your customers prefer to reach you, and consider showing more than one option on business cards or signs."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use international format with the country code so calls work for visitors from other countries.\n- Print the phone number as text next to the code for people who prefer to dial manually.\n- Add a label such as 'Scan to call us' and include business hours if relevant.\n- Keep the code at least 2 x 2 cm (0.8 in) on cards and larger on signs viewed from a distance.\n- If your number changes, generate a new code, because static codes cannot be edited."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does a phone call QR code call the number automatically?",
+          "a": "No. It opens the dialer with the number filled in, and the person taps call to confirm."
+        },
+        {
+          "q": "Is a phone call QR code free?",
+          "a": "Yes. Phone call QR codes are static, free in Qraft and never expire."
+        },
+        {
+          "q": "Will it work on iPhone and Android?",
+          "a": "Yes. Both open the dialer when scanning a tel: link."
+        },
+        {
+          "q": "Can I track scans of a phone call QR code?",
+          "a": "No. Static codes are read directly by the phone and do not pass through a server."
+        }
+      ],
+      "related_slugs": [
+        "sms",
+        "whatsapp",
+        "vcard",
+        "business-card",
+        "real-estate"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "phone",
+        "barcode_format": null,
+        "default_fields": {
+          "phone": "+15550100"
+        }
+      }
+    },
+    {
+      "slug": "text",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Text QR code generator",
+      "secondary_keywords": [
+        "text qr code",
+        "plain text qr code",
+        "qr code for text",
+        "message qr code"
+      ],
+      "title": "Text QR Code Generator – Free Plain Text Codes",
+      "meta_description": "Create a free plain text QR code that shows a message, instructions, serial number or note when scanned. Works offline, never expires, and can match your brand.",
+      "h1": "Text QR Code Generator",
+      "intro_answer": "A text QR code stores plain text directly in the pattern, so scanning it displays the message on the phone without opening a website or needing an internet connection. It is a static code that never expires. Qraft's text QR code generator is free and supports custom colors, logos and styles, making it useful for instructions, notes, serial numbers, product details and offline information.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Text QR Code Generator",
+          "body": "1. Enter your text: Type or paste the message, instructions or information you want to show.\n2. Generate the code: Qraft encodes the text directly into a static QR code.\n3. Style and test: Customize the design and scan-test to confirm the full text displays correctly.\n4. Download and use: Export PNG, SVG or PDF and add the code to labels, signs, cards or documents."
+        },
+        {
+          "heading": "What plain text QR codes are used for",
+          "body": "Text codes are useful when the information itself is the content: assembly or care instructions, Wi-Fi-free notes, product serial or batch numbers, inventory labels, classroom prompts, museum exhibit descriptions, and event instructions. Because no website is involved, they work in places without connectivity, such as warehouses, basements and remote sites."
+        },
+        {
+          "heading": "Text QR codes vs URL QR codes",
+          "body": "A text code displays text on the phone. A URL code opens a web page, which can include images, videos and updates. If your content may change or you want to measure scans, use a dynamic URL code that points to a web page. If the content is fixed and should work offline, a text code is simpler and free forever."
+        },
+        {
+          "heading": "Capacity and readability",
+          "body": "QR codes can store thousands of characters, but the more data encoded, the more modules the pattern contains. At small print sizes, dense codes become harder for cameras to read. Keep messages short, use strong contrast, and test printed samples. If you need to share a long document, link to a PDF with a PDF QR code instead."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Keep text concise, because longer text creates denser codes that are harder to scan when printed small.\n- Use a URL code instead if you want to link to a web page or track scans.\n- Check special characters and line breaks by scanning the final code.\n- Print at 2 x 2 cm (0.8 in) or larger, increasing size for longer text.\n- Remember that anyone who scans the code can read the text, so do not store sensitive information."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does a text QR code need internet to work?",
+          "a": "No. The text is stored in the code, so it displays offline."
+        },
+        {
+          "q": "How much text can a QR code hold?",
+          "a": "A QR code can hold up to a few thousand characters, but shorter text scans more reliably at small sizes."
+        },
+        {
+          "q": "Is a text QR code free?",
+          "a": "Yes. Text QR codes are static, free in Qraft and never expire."
+        },
+        {
+          "q": "Can I edit the text after printing?",
+          "a": "No. Static codes are fixed, so generate a new code if the text changes."
+        }
+      ],
+      "related_slugs": [
+        "url",
+        "wifi",
+        "pdf",
+        "email",
+        "sms"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "text",
+        "barcode_format": null,
+        "default_fields": {
+          "text": "Hello from Qraft"
+        }
+      }
+    },
+    {
+      "slug": "feedback",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "Feedback QR code generator",
+      "secondary_keywords": [
+        "feedback qr code",
+        "qr code for feedback",
+        "customer feedback qr code",
+        "survey qr code for feedback"
+      ],
+      "title": "Feedback QR Code Generator – Customer Surveys",
+      "meta_description": "Create a feedback QR code that opens a hosted feedback form or survey. Collect private customer comments at tables, counters and on receipts, and track scans.",
+      "h1": "Feedback QR Code Generator",
+      "intro_answer": "A feedback QR code opens a feedback form or survey when scanned, letting customers share comments, ratings or suggestions privately from their phone. Qraft offers a dynamic hosted feedback page, or you can link to an external survey. Because the code is dynamic, you can update questions or change the destination later, and scan analytics show how many customers engaged with the feedback prompt.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Feedback QR Code Generator",
+          "body": "1. Set up your feedback form: Use the hosted feedback page in Qraft, or create a survey in your preferred tool and copy its link.\n2. Generate the feedback code: Create a dynamic feedback QR code linked to the form.\n3. Design and label it: Style the code and add a prompt such as 'Scan to tell us how we did'.\n4. Place, collect and improve: Put the code on tables, receipts, counters or packaging, review responses, and track scans."
+        },
+        {
+          "heading": "Why collect feedback with QR codes",
+          "body": "Printed comment cards are easy to ignore and hard to analyze. A QR code lets customers respond on their own phone in a minute, and responses arrive digitally. Businesses use feedback codes to spot service issues quickly, learn what customers value, and improve products. Private feedback also gives unhappy customers a way to share concerns directly."
+        },
+        {
+          "heading": "Where to place feedback QR codes",
+          "body": "Restaurants place them on table tents and bill folders. Hotels put them in rooms and at checkout. Clinics and salons add them to appointment cards. Retailers print them on receipts and bags. Software and hardware companies include them in packaging and manuals. Events place them near exits. Choose placements where customers have a moment to reflect."
+        },
+        {
+          "heading": "Feedback vs review QR codes",
+          "body": "A feedback code collects private comments for your team. A review code sends customers to a public review site such as Google. Many businesses use both: feedback to improve operations, and reviews to build public reputation. Ask all customers for honest reviews rather than sending only happy customers to review sites."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Keep feedback forms short, ideally three to five questions, to increase completion on mobile.\n- Place codes where customers finish their experience, such as bill folders, receipts, exits or packaging.\n- Offer a private feedback channel alongside public review requests, and respond to issues when customers leave contact details.\n- Use dynamic codes so you can change questions or survey tools without reprinting.\n- Compare scans with submitted responses to understand engagement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I create a feedback form with a QR code?",
+          "a": "Yes. Use Qraft's hosted feedback page or link a dynamic code to an external survey."
+        },
+        {
+          "q": "Can I change the feedback form after printing?",
+          "a": "Yes, with a dynamic code. Update the hosted page or destination link."
+        },
+        {
+          "q": "What is the difference between feedback and review QR codes?",
+          "a": "Feedback codes collect private comments, while review codes lead to public review sites."
+        },
+        {
+          "q": "Can I track feedback QR code scans?",
+          "a": "Yes. Dynamic codes record anonymized scan analytics."
+        }
+      ],
+      "related_slugs": [
+        "google-review",
+        "form",
+        "restaurant",
+        "product-packaging",
+        "coupon"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "feedback",
+        "barcode_format": null,
+        "default_fields": {}
+      }
+    },
+    {
+      "slug": "youtube",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "YouTube QR code generator",
+      "secondary_keywords": [
+        "youtube qr code",
+        "qr code for youtube video",
+        "youtube channel qr code"
+      ],
+      "title": "YouTube QR Code Generator – Link Videos Fast",
+      "meta_description": "Create a YouTube QR code that opens a video, channel, playlist or Short. Add it to packaging, manuals and posters, update the link anytime, and track scans.",
+      "h1": "YouTube QR Code Generator",
+      "intro_answer": "A YouTube QR code opens a YouTube video, channel, playlist or Short when scanned, so viewers can watch without typing a long link or searching by title. Qraft creates the code from any YouTube URL. A dynamic code lets you replace the video later, for example when a tutorial is updated, and records scans by time, device and approximate location.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a YouTube QR Code Generator",
+          "body": "1. Copy the YouTube link: Open the video, channel, playlist or Short and copy the link from the address bar or the share button.\n2. Generate the code: Choose the YouTube type and paste the link. Qraft creates a dynamic short link behind the code.\n3. Style and test: Apply brand colors or a logo, run the scan check, and confirm the video opens on iPhone and Android.\n4. Publish and track: Download the code, add it to packaging, manuals, posters or slides, and review scan analytics."
+        },
+        {
+          "heading": "Where YouTube QR codes are useful",
+          "body": "Product packaging and manuals link to assembly, setup or troubleshooting videos, which reduces support requests. Real estate listings link to video tours. Educators link worksheets to lessons. Event posters link to trailers. Fitness equipment links to workout videos. Creators add codes to merch to grow their channels. Video explains more than text in limited print space, which makes these codes valuable."
+        },
+        {
+          "heading": "Video tutorials on packaging and manuals",
+          "body": "Printed instructions can be hard to follow, especially for assembly or setup. A QR code that opens a short video helps customers get started quickly. Because products stay on shelves and in homes for a long time, use a dynamic code so you can replace a video if the product changes or a clearer tutorial is produced. Keep the landing video short and captioned for viewers watching without sound."
+        },
+        {
+          "heading": "Measuring video engagement from print",
+          "body": "Dynamic scan analytics show how many people scanned each code, when, and on which devices. Compare scans with YouTube analytics on views and watch time to understand engagement. If scans are high but watch time is low, consider a shorter or clearer video. Placement-level data helps decide where to print codes."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Link to a specific video for tutorials and demos, and to your channel when the goal is subscribers.\n- Use a dynamic code for printed manuals and packaging so updated videos replace outdated ones without reprinting.\n- Add a call to action such as 'Scan to watch the assembly video'.\n- Make sure the video is public or unlisted, not private, so scanners can watch it.\n- Use separate dynamic codes for packaging, manuals and posters to compare engagement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a YouTube QR code link to a channel or playlist?",
+          "a": "Yes. Any YouTube URL works, including videos, channels, playlists and Shorts."
+        },
+        {
+          "q": "Will the code open the YouTube app?",
+          "a": "If the YouTube app is installed, links usually open in the app. Otherwise they open in the browser."
+        },
+        {
+          "q": "Can I change the video after printing the QR code?",
+          "a": "Yes, with a dynamic code. Update the destination in your dashboard."
+        },
+        {
+          "q": "Can I link to an unlisted YouTube video?",
+          "a": "Yes. Unlisted videos can be watched by anyone with the link. Private videos cannot."
+        }
+      ],
+      "related_slugs": [
+        "tiktok",
+        "instagram",
+        "pdf",
+        "product-packaging",
+        "spotify"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": "youtube",
+        "barcode_format": null,
+        "default_fields": {
+          "url": "https://www.youtube.com/watch?v=example"
+        }
+      }
+    }
+  ]
+}

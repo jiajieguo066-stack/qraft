@@ -1,179 +1,153 @@
 import fs from "fs";
-import path from "path";
-import Database from "better-sqlite3";
 import { brand } from "@/config/brand";
 import { seedIfEmpty } from "./seed";
+import {
+  addColumnSql,
+  schemaStatements,
+  USER_COLUMNS,
+  userColumnDefinitions,
+  WORKSPACE_COLUMNS,
+  workspaceColumnDefinitions,
+  type SqlDialect,
+} from "./db/schema";
+import { isPostgresUrl } from "./db/sql";
+import { openPostgres } from "./db/postgres";
+import { openSqlite, resolveSqlitePath } from "./db/sqlite";
+import type { DbClient, SqlParam } from "./db/types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
-const DB_PATH = process.env.QRAFT_DB_PATH || path.join(DATA_DIR, "qraft.sqlite");
+export type { DbClient, SqlParam };
 
-let db: Database.Database | null = null;
+let client: DbClient | null = null;
+let initPromise: Promise<DbClient> | null = null;
 
-export function getDb(): Database.Database {
-  if (db) return db;
-  fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
-  db = new Database(DB_PATH);
-  db.pragma("journal_mode = WAL");
-  db.pragma("foreign_keys = ON");
-  migrate(db);
-  seedIfEmpty(db);
-  return db;
+export function usingPostgres() {
+  return isPostgresUrl(process.env.DATABASE_URL);
 }
 
-export function resetDbForTests(filePath: string) {
-  if (db) {
-    db.close();
-    db = null;
+export function currentDialect(): SqlDialect {
+  return usingPostgres() ? "postgres" : "sqlite";
+}
+
+async function migrate(db: DbClient) {
+  for (const statement of schemaStatements(db.dialect, brand.starterApiCredits)) {
+    await db.exec(statement);
+  }
+  await ensureColumns(db);
+}
+
+async function existingColumns(db: DbClient, table: string): Promise<Set<string>> {
+  if (db.dialect === "sqlite") {
+    const rows = await db.query<{ name: string }>(`PRAGMA table_info(${table})`);
+    return new Set(rows.map((row) => row.name));
+  }
+  const rows = await db.query<{ column_name: string }>(
+    `SELECT column_name FROM information_schema.columns WHERE table_name = ?`,
+    [table],
+  );
+  return new Set(rows.map((row) => row.column_name));
+}
+
+async function ensureColumns(db: DbClient) {
+  const userCols = await existingColumns(db, "users");
+  const userDefs = userColumnDefinitions(db.dialect);
+  for (const column of USER_COLUMNS) {
+    if (!userCols.has(column)) {
+      try {
+        await db.exec(addColumnSql(db.dialect, "users", column, userDefs[column]));
+      } catch {
+        // Column already exists on concurrent init.
+      }
+    }
+  }
+  const workspaceCols = await existingColumns(db, "workspaces");
+  const workspaceDefs = workspaceColumnDefinitions(db.dialect);
+  for (const column of WORKSPACE_COLUMNS) {
+    if (!workspaceCols.has(column)) {
+      try {
+        await db.exec(addColumnSql(db.dialect, "workspaces", column, workspaceDefs[column]));
+      } catch {
+        // Column already exists on concurrent init.
+      }
+    }
+  }
+}
+
+async function init(): Promise<DbClient> {
+  if (client) return client;
+  if (usingPostgres()) {
+    const opened = openPostgres(process.env.DATABASE_URL!.trim());
+    client = opened.client;
+  } else {
+    const opened = openSqlite(resolveSqlitePath());
+    client = opened.client;
+  }
+  await migrate(client);
+  await seedIfEmpty(client);
+  return client;
+}
+
+export async function getDb(): Promise<DbClient> {
+  if (client) return client;
+  if (!initPromise) {
+    initPromise = init().catch((error) => {
+      initPromise = null;
+      client = null;
+      throw error;
+    });
+  }
+  return initPromise;
+}
+
+export async function queryAll<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T[]> {
+  const db = await getDb();
+  return db.query<T>(sql, params);
+}
+
+export async function queryOne<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T | undefined> {
+  const db = await getDb();
+  return db.queryOne<T>(sql, params);
+}
+
+export async function execute(sql: string, params: SqlParam[] = []): Promise<{ changes: number }> {
+  const db = await getDb();
+  return db.execute(sql, params);
+}
+
+export async function withTransaction<T>(fn: (db: DbClient) => Promise<T>): Promise<T> {
+  const db = await getDb();
+  await db.exec("BEGIN");
+  try {
+    const result = await fn(db);
+    await db.exec("COMMIT");
+    return result;
+  } catch (error) {
+    try {
+      await db.exec("ROLLBACK");
+    } catch {
+      // Ignore rollback failures after a broken connection.
+    }
+    throw error;
+  }
+}
+
+export async function resetDbForTests(filePath: string) {
+  if (client) {
+    await client.close();
+    client = null;
+    initPromise = null;
   }
   process.env.QRAFT_DB_PATH = filePath;
+  delete process.env.DATABASE_URL;
   if (fs.existsSync(filePath)) fs.unlinkSync(filePath);
   return getDb();
 }
 
-function migrate(database: Database.Database) {
-  database.exec(`
-    CREATE TABLE IF NOT EXISTS users (
-      id TEXT PRIMARY KEY,
-      email TEXT UNIQUE NOT NULL,
-      password_hash TEXT NOT NULL,
-      name TEXT NOT NULL,
-      created_at TEXT NOT NULL
-    );
-
-    CREATE TABLE IF NOT EXISTS sessions (
-      token TEXT PRIMARY KEY,
-      user_id TEXT NOT NULL,
-      expires_at TEXT NOT NULL,
-      FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS workspaces (
-      id TEXT PRIMARY KEY,
-      owner_id TEXT NOT NULL,
-      name TEXT NOT NULL,
-      kind TEXT NOT NULL DEFAULT 'personal',
-      plan TEXT NOT NULL DEFAULT 'free',
-      billing_interval TEXT,
-      trial_started_at TEXT,
-      trial_ends_at TEXT,
-      api_credits INTEGER NOT NULL DEFAULT ${brand.starterApiCredits},
-      api_key TEXT UNIQUE NOT NULL,
-      custom_domain TEXT,
-      custom_domain_verified INTEGER NOT NULL DEFAULT 0,
-      timezone TEXT NOT NULL DEFAULT 'UTC',
-      currency TEXT NOT NULL DEFAULT 'USD',
-      tax_id TEXT,
-      locale TEXT NOT NULL DEFAULT 'en',
-      created_at TEXT NOT NULL,
-      FOREIGN KEY (owner_id) REFERENCES users(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS workspace_members (
-      workspace_id TEXT NOT NULL,
-      user_id TEXT NOT NULL,
-      role TEXT NOT NULL DEFAULT 'owner',
-      PRIMARY KEY (workspace_id, user_id)
-    );
-
-    CREATE TABLE IF NOT EXISTS qr_codes (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      name TEXT NOT NULL,
-      mode TEXT NOT NULL,
-      qr_type TEXT NOT NULL,
-      kind TEXT NOT NULL,
-      payload TEXT NOT NULL,
-      destination_url TEXT,
-      slug TEXT UNIQUE,
-      style_json TEXT NOT NULL,
-      hosted_json TEXT,
-      archived INTEGER NOT NULL DEFAULT 0,
-      created_at TEXT NOT NULL,
-      updated_at TEXT NOT NULL,
-      FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS smart_links (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      name TEXT NOT NULL,
-      slug TEXT UNIQUE NOT NULL,
-      destination_url TEXT NOT NULL,
-      created_at TEXT NOT NULL,
-      FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS barcodes (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      name TEXT NOT NULL,
-      format TEXT NOT NULL,
-      value TEXT NOT NULL,
-      created_at TEXT NOT NULL,
-      FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS scan_events (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      asset_type TEXT NOT NULL,
-      asset_id TEXT NOT NULL,
-      slug TEXT NOT NULL,
-      occurred_at TEXT NOT NULL,
-      device_type TEXT,
-      os TEXT,
-      browser TEXT,
-      referrer TEXT,
-      utm_source TEXT,
-      utm_medium TEXT,
-      utm_campaign TEXT,
-      utm_term TEXT,
-      utm_content TEXT,
-      ip_hash TEXT,
-      FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS webhooks (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      url TEXT NOT NULL,
-      secret TEXT NOT NULL,
-      events TEXT NOT NULL,
-      created_at TEXT NOT NULL,
-      FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS webhook_deliveries (
-      id TEXT PRIMARY KEY,
-      webhook_id TEXT NOT NULL,
-      event TEXT NOT NULL,
-      status TEXT NOT NULL,
-      response_code INTEGER,
-      payload TEXT NOT NULL,
-      created_at TEXT NOT NULL,
-      FOREIGN KEY (webhook_id) REFERENCES webhooks(id) ON DELETE CASCADE
-    );
-
-    CREATE TABLE IF NOT EXISTS feedback (
-      id TEXT PRIMARY KEY,
-      qr_id TEXT NOT NULL,
-      rating INTEGER,
-      message TEXT,
-      created_at TEXT NOT NULL
-    );
-
-    CREATE TABLE IF NOT EXISTS api_usage (
-      id TEXT PRIMARY KEY,
-      workspace_id TEXT NOT NULL,
-      mode TEXT NOT NULL,
-      credits INTEGER NOT NULL,
-      created_at TEXT NOT NULL
-    );
-
-    CREATE INDEX IF NOT EXISTS idx_scan_ws_time ON scan_events(workspace_id, occurred_at);
-    CREATE INDEX IF NOT EXISTS idx_qr_ws ON qr_codes(workspace_id);
-    CREATE INDEX IF NOT EXISTS idx_qr_slug ON qr_codes(slug);
-  `);
+export async function closeDb() {
+  if (client) {
+    await client.close();
+    client = null;
+    initPromise = null;
+  }
 }
 
 export function nowUtc(): string {
@@ -195,3 +169,7 @@ export function newSlug(length = 7): string {
 export function newApiKey(): string {
   return `qk_live_${crypto.randomUUID().replace(/-/g, "")}`;
 }
+
+export { schemaStatements } from "./db/schema";
+export { toPostgresPlaceholders, isPostgresUrl } from "./db/sql";
+export { resolveSqlitePath } from "./db/sqlite";

@@ -72,6 +72,8 @@ export type Dictionary = {
     free: string;
     trial: string;
     premium: string;
+    pro: string;
+    business: string;
     monthly: string;
     yearly: string;
     api: string;

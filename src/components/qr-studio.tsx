@@ -10,11 +10,13 @@ import { drawQrToCanvas, type CanvasStyle } from "@/lib/qr/canvas";
 import { destinationFromFields, encodeStaticPayload, isDynamicType } from "@/lib/qr/payload";
 import { renderSvg } from "@/lib/qr/render";
 import { artTemplates, defaultStyle, logoPresets, type DotStyle, type EyeStyle, type QrStyle } from "@/lib/qr/style";
+import { track } from "@/lib/analytics";
+import { siteUrl } from "@/lib/site-url";
 
 type Mode = "custom" | "ai" | "image";
 
 const defaultFields: Record<string, string> = {
-  url: "https://qraft.app",
+  url: siteUrl(),
   text: "Crafted with Qraft",
   ssid: "HarborGuest",
   password: "rye-and-salt",
@@ -30,16 +32,18 @@ const defaultFields: Record<string, string> = {
 
 export function QrStudio({
   initialType = "url",
+  initialFields,
   compact = false,
 }: {
   initialType?: QrTypeId | string;
+  initialFields?: Record<string, string>;
   compact?: boolean;
 }) {
   const { t } = useI18n();
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [mode, setMode] = useState<Mode>("custom");
   const [type, setType] = useState<string>(initialType);
-  const [fields, setFields] = useState<Record<string, string>>(defaultFields);
+  const [fields, setFields] = useState<Record<string, string>>({ ...defaultFields, ...(initialFields || {}) });
   const [style, setStyle] = useState<QrStyle>({ ...defaultStyle });
   const [prompt, setPrompt] = useState("bright citrus market, coral and lemon paper shapes");
   const [aiStyle, setAiStyle] = useState<AiStyleId>("watercolor");
@@ -50,15 +54,16 @@ export function QrStudio({
 
   const payload = useMemo(() => {
     if (isDynamicType(type)) {
-      const origin = typeof window !== "undefined" ? window.location.origin : "https://qraft.app";
+      const origin = typeof window !== "undefined" ? window.location.origin : siteUrl();
       return destinationFromFields(type, fields, origin, "preview");
     }
-    return encodeStaticPayload(type, fields) || fields.url || "https://qraft.app";
+    return encodeStaticPayload(type, fields) || fields.url || siteUrl();
   }, [type, fields]);
 
   useEffect(() => {
     setType(initialType);
-  }, [initialType]);
+    if (initialFields) setFields((prev) => ({ ...prev, ...initialFields }));
+  }, [initialType, initialFields]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -85,7 +90,10 @@ export function QrStudio({
       expected: payload,
     });
     setScan({ ...check, decoded });
-  }, [payload, style, mode, aiStyle, prompt, logoImage, bgImage, compact]);
+    track("qr_generated", { code_type: type, is_dynamic: isDynamicType(type), style: mode });
+    track("qr_scan_check_completed", { readable: check.scannable, score: check.contrast });
+    track("tool_completed", { tool_name: "qr_generator", duration_ms: 0, result_score: check.contrast });
+  }, [payload, style, mode, aiStyle, prompt, logoImage, bgImage, compact, type]);
 
   const updateField = (key: string, value: string) => setFields((prev) => ({ ...prev, [key]: value }));
 
@@ -131,6 +139,7 @@ export function QrStudio({
   const download = async (format: "png" | "svg" | "webp" | "pdf") => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+    track("qr_downloaded", { format, is_logged_in: document.cookie.includes("qraft_session") });
     if (format === "svg") {
       const svg = renderSvg(payload, { ...style, aiStyle: mode === "ai" ? aiStyle : undefined }, 1024);
       triggerDownload(svg, "qraft-code.svg", "image/svg+xml");

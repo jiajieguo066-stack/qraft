@@ -31,7 +31,7 @@ export const zh: Dictionary = {
   },
   pricing: {
     title: "适合每个工作室的清晰方案", subtitle: "免费开始。7 天试用仅在创建第一个动态二维码或智能链接时启动。",
-    free: "免费", trial: "7 天试用", premium: "高级版", monthly: "月付", yearly: "年付", api: "开发者 API 积分包",
+    free: "免费", trial: "7 天试用", premium: "高级版", pro: "Pro", business: "Business", monthly: "月付", yearly: "年付", api: "开发者 API 积分包",
     currency: "货币", taxId: "增值税号 / 税号", vat: "支持 Stripe Tax 元数据的结账", checkout: "继续结账", demoUpgrade: "演示升级",
   },
   footer: { privacy: "隐私", terms: "条款", rights: "保留所有权利。" },

@@ -5,13 +5,13 @@ export type QrFields = Record<string, string>;
 export function isDynamicType(type: QrTypeId | string): boolean {
   return ![
     "wifi",
-    "vcard",
     "text",
     "email",
     "sms",
     "phone",
-    "event",
     "crypto",
+    "whatsapp",
+    "location",
   ].includes(type);
 }
 
@@ -67,6 +67,13 @@ export function encodeStaticPayload(type: string, fields: QrFields): string {
       const amount = fields.amount ? `?amount=${encodeURIComponent(fields.amount)}` : "";
       return `${coin}:${address}${amount}`;
     }
+    case "whatsapp": {
+      const phone = (fields.phone || "").replace(/[^\d]/g, "");
+      const text = fields.message ? `?text=${encodeURIComponent(fields.message)}` : "";
+      return `https://wa.me/${phone}${text}`;
+    }
+    case "location":
+      return fields.url || `https://maps.google.com/?q=${encodeURIComponent(fields.query || fields.address || fields.location || "")}`;
     case "text":
     default:
       return fields.text || fields.url || "";
@@ -98,14 +105,15 @@ export function destinationFromFields(type: string, fields: QrFields, origin: st
     case "gallery":
     case "smart-link":
     case "vcard":
-      return `${origin}/p/${slug}`;
+    case "event":
+      return fields.url || `${origin}/p/${slug}`;
     default:
       return fields.url || `${origin}/r/${slug}`;
   }
 }
 
 export function hostedTypes(): string[] {
-  return ["restaurant-menu", "coupon", "feedback", "gallery", "smart-link", "vcard"];
+  return ["restaurant-menu", "coupon", "feedback", "gallery", "smart-link", "vcard", "event"];
 }
 
 function escapeWifi(value: string) {

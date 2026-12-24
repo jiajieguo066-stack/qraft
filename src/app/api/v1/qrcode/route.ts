@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { brand } from "@/config/brand";
-import { getDb, newId, nowUtc } from "@/lib/db";
+import { execute, newId, nowUtc } from "@/lib/db";
 import { renderQr } from "@/lib/qr/render";
 import { defaultStyle } from "@/lib/qr/style";
 import { getWorkspaceByApiKey } from "@/lib/workspace";
@@ -8,7 +8,7 @@ import { getWorkspaceByApiKey } from "@/lib/workspace";
 export async function POST(req: Request) {
   const key = req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") || req.headers.get("x-api-key");
   if (!key) return NextResponse.json({ error: "Missing API key" }, { status: 401 });
-  const ws = getWorkspaceByApiKey(key);
+  const ws = await getWorkspaceByApiKey(key);
   if (!ws) return NextResponse.json({ error: "Invalid API key" }, { status: 401 });
 
   const body = await req.json();
@@ -27,10 +27,14 @@ export async function POST(req: Request) {
     caption: body.caption || "",
   }, 640);
 
-  getDb().prepare("UPDATE workspaces SET api_credits = api_credits - ? WHERE id = ?").run(cost, ws.id);
-  getDb()
-    .prepare("INSERT INTO api_usage (id, workspace_id, mode, credits, created_at) VALUES (?, ?, ?, ?, ?)")
-    .run(newId("api_"), ws.id, mode, cost, nowUtc());
+  await execute("UPDATE workspaces SET api_credits = api_credits - ? WHERE id = ?", [cost, ws.id]);
+  await execute("INSERT INTO api_usage (id, workspace_id, mode, credits, created_at) VALUES (?, ?, ?, ?, ?)", [
+    newId("api_"),
+    ws.id,
+    mode,
+    cost,
+    nowUtc(),
+  ]);
 
   const format = body.format === "svg" ? "svg" : "png";
   return NextResponse.json({

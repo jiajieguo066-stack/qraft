@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireWorkspace } from "@/lib/api-auth";
-import { getDb } from "@/lib/db";
+import { execute } from "@/lib/db";
 
 export async function POST() {
   const auth = await requireWorkspace();
@@ -8,6 +8,6 @@ export async function POST() {
   if (auth.workspace.kind === "personal") {
     return NextResponse.json({ error: "Personal workspace cannot be deleted. Delete the account instead." }, { status: 400 });
   }
-  getDb().prepare("DELETE FROM workspaces WHERE id = ?").run(auth.workspace.id);
+  await execute("DELETE FROM workspaces WHERE id = ?", [auth.workspace.id]);
   return NextResponse.json({ ok: true });
 }

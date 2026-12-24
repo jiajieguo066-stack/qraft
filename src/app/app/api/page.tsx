@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 export default function ApiPage() {
   const [key, setKey] = useState("");
   const [credits, setCredits] = useState<number | null>(null);
-  const [data, setData] = useState("https://qraft.app");
+  const [data, setData] = useState(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000");
   const [mode, setMode] = useState("custom");
   const [result, setResult] = useState<any>(null);
 
@@ -50,7 +50,7 @@ export default function ApiPage() {
         <pre style={{ whiteSpace: "pre-wrap" }}>{`curl -X POST /api/v1/qrcode \\
   -H "Authorization: Bearer ${key || "qk_live_..."}" \\
   -H "Content-Type: application/json" \\
-  -d '{"data":"https://qraft.app","mode":"custom","format":"png"}'`}</pre>
+  -d '{"data":"${data}","mode":"custom","format":"png"}'`}</pre>
       </div>
     </div>
   );

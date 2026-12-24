@@ -5,11 +5,13 @@ import { countAssets, listWorkspaces, trialState } from "@/lib/workspace";
 export async function GET() {
   const user = await getSessionUser();
   if (!user) return NextResponse.json({ user: null });
-  const workspaces = listWorkspaces(user.id).map((ws) => ({
-    ...ws,
-    api_key: ws.api_key,
-    counts: countAssets(ws.id),
-    trial: trialState(ws),
-  }));
+  const workspaces = await Promise.all(
+    (await listWorkspaces(user.id)).map(async (ws) => ({
+      ...ws,
+      api_key: ws.api_key,
+      counts: await countAssets(ws.id),
+      trial: trialState(ws),
+    })),
+  );
   return NextResponse.json({ user, workspaces });
 }

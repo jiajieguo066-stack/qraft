@@ -15,7 +15,7 @@ export default function CodesPage() {
     const res = await fetch("/api/qr", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ name, qr_type: "url", fields: { url: "https://qraft.app" }, mode: "custom" }),
+      body: JSON.stringify({ name, qr_type: "url", fields: { url: window.location.origin }, mode: "custom" }),
     });
     const data = await res.json();
     setMessage(data.error || `Saved ${data.slug ? `/r/${data.slug}` : "static code"}`);
