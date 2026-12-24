@@ -3,64 +3,77 @@
   "locale": "en",
   "pages": [
     {
-      "slug": "code128",
+      "slug": "upc-a",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "code 128 barcode",
+      "primary_keyword": "UPC-A barcode generator",
       "secondary_keywords": [
-        "code128 generator",
-        "shipping barcode"
+        "upc barcode generator",
+        "upc-a barcode",
+        "upc code generator",
+        "generate upc barcode"
       ],
-      "title": "CODE 128 Barcode Generator – Free Download | Qraft",
-      "meta_description": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols.",
-      "h1": "CODE 128 Barcode Generator",
-      "intro_answer": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols. Qraft generates a scan-ready CODE128 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "title": "UPC-A Barcode Generator – Free UPC Codes",
+      "meta_description": "Generate UPC-A barcodes for retail products sold in the US and Canada. Learn the 12-digit structure, check digit rules, print size and quiet zone guidance.",
+      "h1": "UPC-A Barcode Generator",
+      "intro_answer": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada. It encodes 11 data digits plus one check digit, using only numbers, and is scanned at point of sale to look up the product and price. Qraft generates UPC-A barcodes from your number and exports them as SVG for labels and packaging. For products sold through retailers, the number itself must come from a GS1 company prefix licensed to your business.",
       "unique_sections": [
         {
-          "heading": "What CODE128 is used for",
-          "body": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols. Choose this format when scanners, retailers, or warehouse systems already expect CODE128. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a UPC-A Barcode Generator",
+          "body": "1. Get your UPC number: Obtain a GS1 company prefix and assign a unique item number for each product and variant. Do not reuse numbers from other brands.\n2. Enter 11 or 12 digits: Type the 11 data digits and let the generator calculate the check digit, or enter all 12 digits including the check digit.\n3. Preview and verify: Check the human-readable digits under the bars and scan the preview with a barcode scanner app to confirm it decodes correctly.\n4. Download and print: Export SVG for print, place it on the packaging with the required quiet zones, and print a proof to test with a retail scanner."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the CODE128 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "How UPC-A numbers are structured",
+          "body": "A UPC-A barcode has 12 digits. The first digit is the number system character, which indicates the type of product or use, such as regular products, weighed items or coupons. The next digits identify the manufacturer through a GS1 company prefix and the specific item. The final digit is the check digit, calculated from the previous 11 digits, which lets scanners detect reading errors. The digits are printed below the bars so cashiers can key them in if the barcode cannot be scanned."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "UPC-A vs EAN-13",
+          "body": "EAN-13 is the international version used in most countries outside North America, with 13 digits. A UPC-A code is equivalent to an EAN-13 code with a leading zero. Most modern retail scanners read both formats, so products sold internationally often use EAN-13, while products sold mainly in the US and Canada commonly use UPC-A. If you sell in both markets, check your retailer's requirements."
+        },
+        {
+          "heading": "Printing UPC-A barcodes that scan reliably",
+          "body": "Print quality matters as much as the number. Use vector SVG output so bars stay sharp, keep the magnification within accepted ranges, and leave the quiet zones clear of text and graphics. Avoid placing barcodes on curves, seams or glossy areas where distortion and glare interfere with scanning. Test printed samples with the type of scanner used at checkout, and check contrast if you print on colored packaging."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use numbers licensed from GS1 for products sold through retailers and marketplaces; generated images do not grant ownership of a number.\n- Follow GS1 size guidance: the nominal UPC-A symbol is about 1.469 in wide by 1.02 in high, and magnification between 80% and 200% is generally allowed.\n- Keep quiet zones clear: at least 9 modules on the left and right of a UPC-A symbol.\n- Print dark bars on a light background; black on white is safest, and red bars are not read by laser scanners.\n- Keep bars tall enough to scan from different angles, and avoid truncating the height unless space is very limited."
         }
       ],
       "faq": [
         {
-          "q": "Is the CODE128 generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "How many digits are in a UPC-A barcode?",
+          "a": "UPC-A has 12 digits: 11 data digits and 1 check digit."
         },
         {
-          "q": "What values does CODE128 accept?",
-          "a": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols."
+          "q": "Can I create my own UPC numbers for free?",
+          "a": "You can generate a barcode image for any valid number, but retailers and marketplaces generally require numbers licensed from GS1 to your company."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "How is the UPC-A check digit calculated?",
+          "a": "Add the digits in odd positions from the left and multiply by 3, add the even-position digits, and choose the check digit that makes the total a multiple of 10."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "What is the difference between UPC-A and UPC-E?",
+          "a": "UPC-E is a compressed 8-digit version of certain UPC-A numbers, used on small packages where space is limited."
         }
       ],
       "related_slugs": [
         "ean-13",
-        "upc-a",
-        "code39"
+        "itf-14",
+        "code-128",
+        "gs1-128",
+        "isbn"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
-        "barcode_format": "CODE128",
+        "qr_type": null,
+        "barcode_format": "UPC",
         "default_fields": {
-          "value": "HARBOR-CRATE-08"
+          "bwip_bcid": "upca"
         }
       }
     },
@@ -68,247 +81,522 @@
       "slug": "ean-13",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "ean 13 barcode",
+      "primary_keyword": "EAN-13 barcode generator",
       "secondary_keywords": [
-        "ean13 generator",
-        "retail barcode"
+        "ean barcode generator",
+        "ean-13 barcode",
+        "ean 13 generator",
+        "jan barcode"
       ],
-      "title": "EAN-13 Barcode Generator – Free Download | Qraft",
-      "meta_description": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit.",
+      "title": "EAN-13 Barcode Generator – Free EAN Codes",
+      "meta_description": "Generate EAN-13 barcodes for retail products worldwide. Learn the 13-digit structure, GS1 prefix, check digit calculation, print size and quiet zone guidance.",
       "h1": "EAN-13 Barcode Generator",
-      "intro_answer": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit. Qraft generates a scan-ready EAN-13 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "intro_answer": "EAN-13 is the 13-digit retail barcode used on products worldwide, known as JAN in Japan. It encodes 12 data digits plus one check digit and is scanned at point of sale to identify products. Qraft generates EAN-13 barcodes from your number and exports SVG for packaging and labels. For retail sale, the number must be based on a GS1 company prefix licensed to your business.",
       "unique_sections": [
         {
-          "heading": "What EAN-13 is used for",
-          "body": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit. Choose this format when scanners, retailers, or warehouse systems already expect EAN-13. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a EAN-13 Barcode Generator",
+          "body": "1. Get your EAN number: License a GS1 company prefix and assign a unique GTIN-13 to each product and variant.\n2. Enter 12 or 13 digits: Type 12 data digits to have the check digit calculated, or enter all 13 digits.\n3. Preview and verify: Check the digits printed beneath the bars and scan the preview to confirm it decodes.\n4. Download and print: Export SVG, place the symbol with correct quiet zones on the packaging, and test a printed proof."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the EAN-13 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "How EAN-13 numbers are structured",
+          "body": "An EAN-13 number begins with a GS1 prefix, which usually indicates the GS1 member organization that issued the company prefix, not necessarily the country of manufacture. The following digits identify the company and the specific item. The last digit is the check digit. The first digit is printed to the left of the bars, and the remaining digits appear below them. Prefixes 978 and 979 are used for books, where the EAN-13 encodes an ISBN."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "EAN-13, GTIN and ISBN",
+          "body": "GTIN-13 is the identifier, and EAN-13 is the barcode symbology that carries it. ISBN-13 for books is a GTIN-13 that starts with 978 or 979 and is printed as an EAN-13 barcode. Understanding this helps when selling across channels: the same product identifier may appear in listings, shipping labels and point-of-sale barcodes, so keep numbers consistent across systems."
+        },
+        {
+          "heading": "Printing EAN-13 barcodes",
+          "body": "Use vector output for packaging, keep the symbol within recommended magnification, and protect quiet zones. Barcodes on curved surfaces such as bottles and cans should be oriented so the bars run along the curve where possible, reducing distortion. Test printed samples with retail scanners, and check that the human-readable digits are legible."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use GS1-licensed numbers for retail and marketplace listings; some marketplaces check that numbers match GS1 records.\n- The nominal EAN-13 symbol is about 37.29 mm wide and 25.93 mm high including text; magnification from 80% to 200% is generally accepted.\n- Keep quiet zones of at least 11 modules on the left and 7 modules on the right.\n- Use dark bars on a light background and avoid red bars.\n- Print at 300 DPI or higher for labels, and use vector files for packaging artwork."
         }
       ],
       "faq": [
         {
-          "q": "Is the EAN-13 generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "How many digits are in an EAN-13 barcode?",
+          "a": "EAN-13 has 13 digits: 12 data digits and 1 check digit."
         },
         {
-          "q": "What values does EAN-13 accept?",
-          "a": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit."
+          "q": "Is EAN-13 the same as JAN?",
+          "a": "Yes. JAN is the name used in Japan for EAN-13 barcodes."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "Can EAN-13 encode letters?",
+          "a": "No. EAN-13 is numeric only."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "Do I need a GS1 number to use an EAN-13 barcode?",
+          "a": "For products sold through retailers and many marketplaces, yes. The barcode image can be generated from any valid number, but the number must be licensed for commercial retail use."
         }
       ],
       "related_slugs": [
-        "code128",
         "upc-a",
-        "code39"
+        "isbn",
+        "itf-14",
+        "gs1-128",
+        "code-128"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
+        "qr_type": null,
         "barcode_format": "EAN13",
         "default_fields": {
-          "value": "5901234123457"
+          "bwip_bcid": "ean13"
         }
       }
     },
     {
-      "slug": "ean-8",
+      "slug": "code-128",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "ean 8 barcode",
+      "primary_keyword": "Code 128 barcode generator",
       "secondary_keywords": [
-        "ean8 generator",
-        "small product barcode"
+        "code 128 barcode",
+        "code128 generator",
+        "code 128 barcode generator",
+        "gs1-128"
       ],
-      "title": "EAN-8 Barcode Generator – Free Download | Qraft",
-      "meta_description": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit.",
-      "h1": "EAN-8 Barcode Generator",
-      "intro_answer": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit. Qraft generates a scan-ready EAN-8 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "title": "Code 128 Barcode Generator – Free Generator",
+      "meta_description": "Generate Code 128 barcodes for shipping, inventory and logistics labels. Learn its character sets, check symbol, density advantages, print DPI and quiet zones.",
+      "h1": "Code 128 Barcode Generator",
+      "intro_answer": "Code 128 is a high-density linear barcode that encodes all 128 ASCII characters, including letters, numbers and symbols, making it a standard choice for shipping labels, inventory, warehouse and logistics applications. It includes a built-in modulo 103 check symbol. Qraft generates Code 128 barcodes from your text and exports SVG. Code 128 is also the basis of GS1-128, which adds GS1 Application Identifiers for supply chain data.",
       "unique_sections": [
         {
-          "heading": "What EAN-8 is used for",
-          "body": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit. Choose this format when scanners, retailers, or warehouse systems already expect EAN-8. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a Code 128 Barcode Generator",
+          "body": "1. Enter your data: Type the letters, numbers or symbols you want to encode, such as an order ID, SKU or asset tag.\n2. Choose Code 128: Select Code 128 in the barcode generator. Encoding automatically switches subsets for efficiency.\n3. Preview and verify: Check the human-readable text and scan the preview with a scanner or app.\n4. Download and print: Export SVG and print on labels at suitable resolution with clear quiet zones."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the EAN-8 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "Why Code 128 is widely used",
+          "body": "Code 128 packs a lot of data into a small space compared with older symbologies such as Code 39, and it supports lowercase letters and symbols. This makes it efficient for shipping labels and inventory systems where space is limited and identifiers can be alphanumeric. It is used by carriers, warehouses, manufacturers and healthcare providers."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "Code 128 subsets explained",
+          "body": "Code 128 has three subsets. Subset A includes uppercase letters, digits, punctuation and control characters. Subset B includes uppercase and lowercase letters, digits and symbols. Subset C encodes pairs of digits, so numeric data takes roughly half the space. Encoders switch between subsets automatically to produce the shortest symbol. GS1-128 is Code 128 with a special FNC1 character that signals GS1 Application Identifiers."
+        },
+        {
+          "heading": "Printing Code 128 labels",
+          "body": "Thermal transfer and direct thermal printers are common for Code 128 labels. Use sufficient resolution, keep bars vertical where possible for handheld scanners, and maintain quiet zones. For long data strings, check that the printed label is wide enough for scanning. Always verify printed labels with the scanners used in your workflow."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use Code 128 subset C data patterns, or numeric-only data, for compact labels when encoding long numbers.\n- Keep quiet zones of at least 10 modules on each side.\n- Print at 300 DPI or higher for small labels so narrow bars remain distinct.\n- Set the minimum bar width (X-dimension) to suit your scanner; many logistics labels use around 0.25 mm or larger.\n- Test labels on the actual label stock, including thermal labels, to check contrast and sharpness."
         }
       ],
       "faq": [
         {
-          "q": "Is the EAN-8 generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "What characters can Code 128 encode?",
+          "a": "All 128 ASCII characters, including uppercase and lowercase letters, digits, symbols and control characters."
         },
         {
-          "q": "What values does EAN-8 accept?",
-          "a": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit."
+          "q": "Does Code 128 have a check digit?",
+          "a": "Yes. It includes a mandatory modulo 103 check symbol, which is calculated automatically."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "What is the difference between Code 128 and GS1-128?",
+          "a": "GS1-128 is Code 128 with an FNC1 character and GS1 Application Identifiers that define the meaning of each data field."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "Is Code 128 better than Code 39?",
+          "a": "Code 128 is denser and supports more characters, which is why it is preferred for shipping and logistics. Code 39 remains common in some industrial and government uses."
         }
       ],
       "related_slugs": [
-        "code128",
-        "ean-13",
-        "upc-a"
+        "gs1-128",
+        "code-39",
+        "itf-14",
+        "upc-a",
+        "codabar"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
-        "barcode_format": "EAN8",
+        "qr_type": null,
+        "barcode_format": "CODE128",
         "default_fields": {
-          "value": "96385074"
+          "bwip_bcid": "code128"
         }
       }
     },
     {
-      "slug": "upc-a",
+      "slug": "code-39",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "upc barcode",
+      "primary_keyword": "Code 39 barcode generator",
       "secondary_keywords": [
-        "upc-a generator",
-        "us retail barcode"
-      ],
-      "title": "UPC-A Barcode Generator – Free Download | Qraft",
-      "meta_description": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada.",
-      "h1": "UPC-A Barcode Generator",
-      "intro_answer": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada. Qraft generates a scan-ready UPC-A barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
-      "unique_sections": [
-        {
-          "heading": "What UPC-A is used for",
-          "body": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada. Choose this format when scanners, retailers, or warehouse systems already expect UPC-A. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
-        },
-        {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the UPC-A rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
-        },
-        {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Is the UPC-A generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
-        },
-        {
-          "q": "What values does UPC-A accept?",
-          "a": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada."
-        },
-        {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
-        },
-        {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
-        }
-      ],
-      "related_slugs": [
-        "code128",
-        "ean-13",
-        "code39"
-      ],
-      "quality_status": "indexable",
-      "translation_status": {
-        "en": "indexable"
-      },
-      "updated_at": "2026-12-24",
-      "generator": {
-        "barcode_format": "UPC",
-        "default_fields": {
-          "value": "042100005264"
-        }
-      }
-    },
-    {
-      "slug": "code39",
-      "locale": "en",
-      "page_type": "barcode_format",
-      "primary_keyword": "code 39 barcode",
-      "secondary_keywords": [
+        "code 39 barcode",
         "code39 generator",
-        "logistics barcode"
+        "code 3 of 9 barcode"
       ],
-      "title": "CODE39 Barcode Generator – Free Download | Qraft",
-      "meta_description": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels.",
-      "h1": "CODE39 Barcode Generator",
-      "intro_answer": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels. Qraft generates a scan-ready CODE39 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "title": "Code 39 Barcode Generator – Free Generator",
+      "meta_description": "Generate Code 39 barcodes for inventory, asset tags, ID badges and industrial labels. Learn its character set, start and stop characters and check digit rules.",
+      "h1": "Code 39 Barcode Generator",
+      "intro_answer": "Code 39, also called Code 3 of 9, is a linear barcode that encodes uppercase letters A–Z, digits 0–9, and the symbols - . $ / + % and space. It is widely used for inventory, asset tags, identification badges, automotive and defense applications. Each symbol starts and stops with an asterisk character, and an optional modulo 43 check digit can be added. Qraft generates Code 39 barcodes and exports SVG.",
       "unique_sections": [
         {
-          "heading": "What CODE39 is used for",
-          "body": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels. Choose this format when scanners, retailers, or warehouse systems already expect CODE39. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a Code 39 Barcode Generator",
+          "body": "1. Enter your data: Type uppercase letters, digits or supported symbols. Convert lowercase letters to uppercase.\n2. Choose Code 39: Select Code 39 in the barcode generator.\n3. Preview and verify: Check that the text matches your data and scan the preview.\n4. Download and print: Export SVG and print on labels, badges or tags with clear quiet zones."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the CODE39 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "Why Code 39 is still used",
+          "body": "Code 39 was one of the first alphanumeric barcodes and remains common in industries that standardized on it, including automotive, defense, healthcare and asset management. It is self-checking and simple to implement. Although it is less compact than Code 128, its long history means many existing scanners and systems expect it."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "Character set and encoding",
+          "body": "Each Code 39 character is represented by nine elements: five bars and four spaces, three of which are wide, which gives the name Code 3 of 9. The asterisk is reserved as the start and stop character. Extended Code 39, also called Full ASCII Code 39, uses combinations of characters to represent lowercase letters and other symbols, but requires scanner support."
+        },
+        {
+          "heading": "Printing Code 39 labels",
+          "body": "Because Code 39 symbols are relatively long, plan label size carefully. Keep contrast high, maintain quiet zones, and avoid distortion. For asset tags exposed to wear, consider durable label materials and test scanning after exposure to handling."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use only supported characters; lowercase letters and symbols such as @ or # are not part of standard Code 39.\n- Enable the optional modulo 43 check digit when your scanning system requires it.\n- Keep quiet zones of at least 10 times the narrow bar width on each side.\n- Expect longer symbols than Code 128 for the same data, and allow enough label width.\n- Print at 300 DPI or higher and test with your scanners."
         }
       ],
       "faq": [
         {
-          "q": "Is the CODE39 generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "What characters does Code 39 support?",
+          "a": "Uppercase letters A–Z, digits 0–9, and - . $ / + % and space."
         },
         {
-          "q": "What values does CODE39 accept?",
-          "a": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels."
+          "q": "Does Code 39 require a check digit?",
+          "a": "No. A modulo 43 check digit is optional and used when required by the application."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "Why does my Code 39 barcode show asterisks?",
+          "a": "Asterisks are start and stop characters. Some displays show them, but they are not part of the encoded data."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "Can Code 39 encode lowercase letters?",
+          "a": "Standard Code 39 cannot. Extended Code 39 can, if scanners support it."
         }
       ],
       "related_slugs": [
-        "code128",
-        "ean-13",
+        "code-128",
+        "codabar",
+        "itf-14",
+        "gs1-128",
         "upc-a"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
+        "qr_type": null,
         "barcode_format": "CODE39",
         "default_fields": {
-          "value": "QRAFT-39"
+          "bwip_bcid": "code39"
+        }
+      }
+    },
+    {
+      "slug": "isbn",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "ISBN barcode generator",
+      "secondary_keywords": [
+        "isbn barcode",
+        "isbn 13 barcode generator",
+        "book barcode generator",
+        "bookland ean"
+      ],
+      "title": "ISBN Barcode Generator – Book Barcodes",
+      "meta_description": "Generate ISBN barcodes for books. Learn how ISBN-13 is encoded as an EAN-13 barcode with the 978 or 979 prefix, check digit rules, price add-ons and print tips.",
+      "h1": "ISBN Barcode Generator",
+      "intro_answer": "An ISBN barcode is an EAN-13 barcode that encodes a book's 13-digit ISBN, which starts with 978 or 979. It is printed on the back cover so retailers and libraries can scan and identify the book. Qraft can render the barcode image from a valid ISBN-13. ISBNs themselves are issued by the national ISBN agency or an authorized provider, and the barcode does not replace registration.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a ISBN Barcode Generator",
+          "body": "1. Get an ISBN: Obtain an ISBN-13 from your national ISBN agency or an authorized provider for each edition and format.\n2. Enter the ISBN-13: Remove hyphens and enter the 13 digits, which start with 978 or 979.\n3. Preview and verify: Check the digits and scan the preview to confirm it decodes to the ISBN.\n4. Download and place on the cover: Export SVG, place the barcode on the back cover near the lower right, and proof before printing."
+        },
+        {
+          "heading": "From ISBN-10 to ISBN-13",
+          "body": "ISBNs issued before 2007 had 10 digits. Since 2007, ISBNs have 13 digits and start with 978 or 979, which makes them compatible with EAN-13 retail barcodes. An older ISBN-10 can be converted to ISBN-13 by adding the 978 prefix and recalculating the check digit. The barcode itself always encodes the 13-digit form."
+        },
+        {
+          "heading": "Price add-ons on book barcodes",
+          "body": "In North America, many book barcodes include a 5-digit add-on to the right of the main barcode. The first digit indicates the currency, such as 5 for US dollars, and the remaining digits show the price. A value such as 90000 can indicate no price encoded. Other regions often print the ISBN barcode without an add-on. Check your distributor's requirements."
+        },
+        {
+          "heading": "Printing ISBN barcodes on book covers",
+          "body": "Keep the barcode at a readable size, generally close to the nominal EAN-13 size, and avoid shrinking it too much. Use dark bars on a light background, and place a white box behind the barcode if the cover art is busy. Proof printed covers and scan them to confirm readability."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use a separate ISBN for each format and edition, such as paperback, hardcover and audiobook.\n- Remove hyphens and spaces before encoding.\n- Place the barcode on the outside back cover, usually in the lower right area, with quiet zones clear.\n- Print the ISBN in human-readable form above the barcode as is customary for books.\n- Use vector files in cover artwork and test printed proofs with retail scanners."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is an ISBN barcode the same as an EAN-13 barcode?",
+          "a": "Yes. An ISBN barcode is an EAN-13 barcode encoding an ISBN-13 that starts with 978 or 979."
+        },
+        {
+          "q": "Can I use an ISBN-10 to create a barcode?",
+          "a": "Convert it to ISBN-13 first by adding the 978 prefix and recalculating the check digit."
+        },
+        {
+          "q": "Where can I get an ISBN?",
+          "a": "From your national ISBN agency or an authorized ISBN provider. Rules and costs vary by country."
+        },
+        {
+          "q": "What is the extra small barcode next to some ISBN barcodes?",
+          "a": "It is an EAN add-on, often 5 digits, used mainly in North America to encode price information."
+        }
+      ],
+      "related_slugs": [
+        "ean-13",
+        "upc-a",
+        "code-128",
+        "itf-14",
+        "data-matrix"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": null,
+        "barcode_format": "EAN13",
+        "default_fields": {
+          "bwip_bcid": "isbn or ean13"
+        }
+      }
+    },
+    {
+      "slug": "gs1-128",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "GS1-128 barcode generator",
+      "secondary_keywords": [
+        "gs1 128 barcode",
+        "ucc-128 barcode",
+        "gs1-128 generator",
+        "application identifier barcode"
+      ],
+      "title": "GS1-128 Barcode Generator – Logistics Labels",
+      "meta_description": "Generate GS1-128 barcodes for logistics labels with Application Identifiers such as SSCC, batch and expiry. Learn FNC1, data structure and quiet zone rules.",
+      "h1": "GS1-128 Barcode Generator",
+      "intro_answer": "GS1-128, formerly called UCC/EAN-128, is a Code 128 barcode that uses GS1 Application Identifiers (AIs) to encode supply chain data such as the product identifier (GTIN), batch or lot number, expiry date, weight and the Serial Shipping Container Code (SSCC). A special FNC1 character after the start code marks the symbol as GS1-128. It is widely used on logistics labels for cases, pallets and shipments.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a GS1-128 Barcode Generator",
+          "body": "1. Identify the data and AIs: Decide which Application Identifiers you need, such as (00) for SSCC, (01) for GTIN, (10) for batch, (17) for expiry date or (310n) for net weight.\n2. Get GS1 identifiers: Use identifiers based on your GS1 company prefix, such as GTINs and SSCCs, as required by your trading partners.\n3. Enter the data in AI format: Enter the data with AIs in parentheses, for example (01)09501101530003(17)271231(10)ABC123, and generate the symbol.\n4. Download, print and verify: Export SVG, place it on the logistics label according to the GS1 Logistic Label guideline, and verify with a scanner or verifier."
+        },
+        {
+          "heading": "Application Identifiers explained",
+          "body": "Application Identifiers are two to four digit prefixes that define the meaning and format of the data that follows. For example, (00) indicates an 18-digit SSCC, (01) a 14-digit GTIN, (10) a variable-length batch or lot number, (17) an expiry date in YYMMDD format, and (3103) a net weight in kilograms with three decimal places. This structure lets trading partners exchange detailed data in one scan."
+        },
+        {
+          "heading": "GS1-128 on logistics labels",
+          "body": "The GS1 Logistic Label is used on cartons and pallets in retail and manufacturing supply chains. It typically includes the SSCC in GS1-128, along with other data such as GTIN, quantities and dates, plus human-readable information. Scanning the label updates warehouse and transport systems. Accurate data and good print quality are essential to avoid delays."
+        },
+        {
+          "heading": "GS1-128 vs Code 128",
+          "body": "Code 128 encodes arbitrary text. GS1-128 uses the same bars but adds FNC1 and standardized AIs so that scanners and software know how to interpret each field. Use Code 128 for internal labels with your own identifiers, and GS1-128 when trading partners require GS1-compliant logistics data."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Always include the FNC1 character; without it the symbol is plain Code 128 and scanners may not interpret the AIs.\n- Write AIs in parentheses in the human-readable text below the symbol, but do not encode the parentheses.\n- Place FNC1 separators after variable-length fields unless the field is the last one.\n- Follow GS1 guidance on X-dimension and height for logistics labels; symbols are often larger than retail barcodes to allow scanning at a distance.\n- Verify printed labels, because trading partners may check barcode quality grades."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between GS1-128 and Code 128?",
+          "a": "GS1-128 is Code 128 with an FNC1 character and GS1 Application Identifiers that define the meaning of the data."
+        },
+        {
+          "q": "What is an SSCC?",
+          "a": "The Serial Shipping Container Code is an 18-digit identifier for a logistics unit such as a pallet or carton, encoded with AI (00)."
+        },
+        {
+          "q": "How do I write an expiry date in GS1-128?",
+          "a": "Use AI (17) followed by the date in YYMMDD format, for example (17)271231."
+        },
+        {
+          "q": "Do I need a GS1 company prefix for GS1-128?",
+          "a": "Yes, for identifiers such as GTINs and SSCCs used with trading partners, you need a GS1 company prefix."
+        }
+      ],
+      "related_slugs": [
+        "code-128",
+        "itf-14",
+        "ean-13",
+        "data-matrix",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": null,
+        "barcode_format": "gs1-128",
+        "default_fields": {
+          "bwip_bcid": "gs1-128"
+        }
+      }
+    },
+    {
+      "slug": "data-matrix",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "Data Matrix generator",
+      "secondary_keywords": [
+        "data matrix code generator",
+        "datamatrix generator",
+        "data matrix barcode",
+        "gs1 data matrix"
+      ],
+      "title": "Data Matrix Generator – Compact 2D Codes",
+      "meta_description": "Generate Data Matrix codes for small parts, electronics, medical devices and packaging. Learn capacity, ECC 200 error correction and GS1 DataMatrix basics.",
+      "h1": "Data Matrix Generator",
+      "intro_answer": "Data Matrix is a compact two-dimensional barcode made of black and white square modules arranged in a square or rectangular grid, with a solid L-shaped finder pattern on two sides. It can store up to 2,335 alphanumeric characters or 3,116 digits and uses ECC 200 error correction, so it can still be read when partially damaged. It is widely used to mark small items such as electronic components, medical devices and surgical instruments.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a Data Matrix Generator",
+          "body": "1. Enter your data: Type the text, identifier or GS1 data to encode, such as a serial number, UDI or part number.\n2. Choose Data Matrix: Select Data Matrix, and choose GS1 DataMatrix if you need GS1 Application Identifiers.\n3. Preview and verify: Check the preview and scan it with a 2D imager or app, since laser scanners cannot read matrix codes.\n4. Download and mark: Export SVG or PNG and print or directly mark the code on the product or label."
+        },
+        {
+          "heading": "Why Data Matrix is used on small items",
+          "body": "Data Matrix can encode a lot of data in a very small area, and its error correction allows reading even when part of the symbol is damaged. This makes it ideal for tiny components and products where space is limited. It can be printed on labels or directly marked on parts using laser, dot peen or inkjet methods."
+        },
+        {
+          "heading": "GS1 DataMatrix",
+          "body": "GS1 DataMatrix uses the Data Matrix symbology with GS1 Application Identifiers and an FNC1 character, similar to GS1-128. It is common in healthcare for pharmaceutical and medical device identification, where it can encode GTIN, batch, expiry and serial number in a small space. Regulatory requirements vary by country and product type."
+        },
+        {
+          "heading": "Data Matrix vs QR codes",
+          "body": "Both are 2D codes, but Data Matrix is generally more compact for small amounts of data and is preferred for industrial marking. QR codes are more familiar to consumers and can be scanned with phone cameras more commonly. Choose based on your audience and scanning equipment."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use 2D imaging scanners; traditional laser scanners cannot read Data Matrix.\n- Keep a quiet zone of at least one module on all sides.\n- For direct part marking, make sure contrast is sufficient on metal or plastic surfaces.\n- Follow industry requirements for regulated uses such as medical device UDI and pharmaceutical serialization.\n- Test marked samples under real conditions, including wear and lighting."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much data can a Data Matrix code hold?",
+          "a": "Up to 2,335 alphanumeric characters or 3,116 numeric digits."
+        },
+        {
+          "q": "Can a phone scan a Data Matrix code?",
+          "a": "Some phone apps and cameras can read Data Matrix, but support varies. Industrial 2D imagers are commonly used."
+        },
+        {
+          "q": "What is ECC 200?",
+          "a": "ECC 200 is the current Data Matrix standard that uses Reed–Solomon error correction."
+        },
+        {
+          "q": "What is the difference between Data Matrix and GS1 DataMatrix?",
+          "a": "GS1 DataMatrix adds GS1 Application Identifiers and an FNC1 character to encode standardized supply chain data."
+        }
+      ],
+      "related_slugs": [
+        "pdf417",
+        "gs1-128",
+        "code-128",
+        "isbn",
+        "itf-14"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": null,
+        "barcode_format": "datamatrix",
+        "default_fields": {
+          "bwip_bcid": "datamatrix"
+        }
+      }
+    },
+    {
+      "slug": "pdf417",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "PDF417 barcode generator",
+      "secondary_keywords": [
+        "pdf417 barcode",
+        "pdf 417 generator",
+        "pdf417 code"
+      ],
+      "title": "PDF417 Barcode Generator – ID & Boarding Passes",
+      "meta_description": "Generate PDF417 stacked barcodes for ID cards, driver's licenses, boarding passes and logistics. Learn capacity, error correction levels and print guidance.",
+      "h1": "PDF417 Barcode Generator",
+      "intro_answer": "PDF417 is a stacked two-dimensional barcode made of rows of linear patterns, which looks like several barcodes stacked on top of each other. It can encode large amounts of text or binary data, up to about 1,850 alphanumeric characters, and offers nine error correction levels. It is widely used on driver's licenses and ID cards, airline boarding passes, and logistics documents.",
+      "unique_sections": [
+        {
+          "heading": "How to Create a PDF417 Barcode Generator",
+          "body": "1. Enter your data: Type or paste the text or data to encode.\n2. Choose PDF417 and settings: Select PDF417 and, if available, set the error correction level and number of columns.\n3. Preview and verify: Check the preview and scan it with a 2D imager or app.\n4. Download and print: Export SVG or PNG and print at a size that keeps rows and modules readable."
+        },
+        {
+          "heading": "Why PDF417 is used for IDs and boarding passes",
+          "body": "PDF417 stores much more data than linear barcodes, including names, dates and document details, and can be read quickly with 2D scanners. Driver's licenses in North America commonly include a PDF417 barcode on the back. Airline boarding passes use it to encode passenger and flight information, including mobile boarding passes."
+        },
+        {
+          "heading": "Error correction in PDF417",
+          "body": "PDF417 uses Reed–Solomon error correction with levels from 0 to 8. Higher levels add more redundancy, making the symbol larger but more resistant to damage. Choose the level based on expected wear and print quality."
+        },
+        {
+          "heading": "PDF417 vs Data Matrix and QR codes",
+          "body": "PDF417 is stacked and often wider than it is tall, which suits cards and documents. Data Matrix is compact and common for small items. QR codes are common for consumer scanning with phones. Consider your scanning equipment and available space when choosing."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Choose a higher error correction level for cards and documents that may get worn.\n- Keep quiet zones of at least 2 modules around the symbol.\n- Use 2D imaging scanners; laser scanners designed for linear barcodes may not read PDF417.\n- Avoid excessive compression or scaling that distorts row heights.\n- Follow relevant standards for regulated documents such as ID cards and boarding passes."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is PDF417 used for?",
+          "a": "Driver's licenses, ID cards, boarding passes, logistics and inventory documents."
+        },
+        {
+          "q": "How much data can PDF417 hold?",
+          "a": "Up to about 1,850 alphanumeric characters, depending on error correction."
+        },
+        {
+          "q": "Does PDF stand for Portable Document Format in PDF417?",
+          "a": "No. In PDF417, PDF stands for Portable Data File."
+        },
+        {
+          "q": "Can phones read PDF417?",
+          "a": "Some scanning apps can read PDF417, but support varies by app."
+        }
+      ],
+      "related_slugs": [
+        "data-matrix",
+        "code-128",
+        "gs1-128",
+        "codabar",
+        "itf-14"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-23",
+      "generator": {
+        "qr_type": null,
+        "barcode_format": "pdf417",
+        "default_fields": {
+          "bwip_bcid": "pdf417"
         }
       }
     },
@@ -316,185 +604,74 @@
       "slug": "itf-14",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "itf 14 barcode",
+      "primary_keyword": "ITF-14 barcode generator",
       "secondary_keywords": [
-        "itf14 generator",
-        "carton barcode"
+        "itf 14 barcode",
+        "itf-14 generator",
+        "carton barcode",
+        "gtin-14 barcode"
       ],
-      "title": "ITF-14 Barcode Generator – Free Download | Qraft",
-      "meta_description": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging.",
+      "title": "ITF-14 Barcode Generator – Carton Barcodes",
+      "meta_description": "Generate ITF-14 barcodes for cartons and shipping cases. Learn the 14-digit GTIN-14 structure, indicator digit, check digit, bearer bars and corrugate tips.",
       "h1": "ITF-14 Barcode Generator",
-      "intro_answer": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging. Qraft generates a scan-ready ITF-14 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "intro_answer": "ITF-14 is a linear barcode used to identify cartons and shipping cases containing multiple retail units. It encodes a 14-digit GTIN-14 using Interleaved 2 of 5, and is designed to print reliably on corrugated cardboard. The symbol is often surrounded by a thick border called bearer bars. Qraft generates ITF-14 barcodes and exports SVG for case labels and cartons.",
       "unique_sections": [
         {
-          "heading": "What ITF-14 is used for",
-          "body": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging. Choose this format when scanners, retailers, or warehouse systems already expect ITF-14. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a ITF-14 Barcode Generator",
+          "body": "1. Determine the GTIN-14: Start with the GTIN of the contained retail item, add a packaging indicator digit from 1 to 8, and calculate the check digit.\n2. Enter 13 or 14 digits: Enter 13 digits to calculate the check digit automatically, or all 14 digits.\n3. Preview and verify: Check the digits and scan the preview.\n4. Download and print: Export SVG, print on the carton or case label with bearer bars, and test with warehouse scanners."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the ITF-14 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "GTIN-14 and the indicator digit",
+          "body": "A GTIN-14 identifies a packaging level, such as a case of 12 units. The first digit, the indicator, ranges from 1 to 8 and distinguishes packaging configurations. The following digits come from the GTIN of the contained item, and the last digit is the check digit. This structure lets supply chain systems link cases to the retail units inside."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "Why ITF-14 is used on corrugated board",
+          "body": "Corrugated cardboard has an uneven surface, and direct printing can cause bars to spread. ITF-14 uses Interleaved 2 of 5, which is tolerant of print variation, and bearer bars help keep print pressure even and protect the symbol edges. GS1-128 is an alternative for case labels when more data, such as batch and expiry, must be encoded."
+        },
+        {
+          "heading": "ITF-14 vs GS1-128 for cases",
+          "body": "ITF-14 encodes only the GTIN-14, which is enough when the case just needs to be identified. GS1-128 can add batch numbers, expiry dates and serial numbers using Application Identifiers, which is useful for traceability. Choose based on trading partner requirements."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Use an indicator digit that reflects the packaging level, and keep GTINs consistent with your retail item numbers.\n- Print bearer bars around the symbol when printing directly on corrugated board to reduce print gain and damage.\n- ITF-14 symbols are larger than retail barcodes; follow GS1 size guidance for distribution scanning.\n- Keep quiet zones clear, at least 10 modules on each side, outside the bearer bars.\n- Test on the actual corrugated material, since ink spread can affect bar widths."
         }
       ],
       "faq": [
         {
-          "q": "Is the ITF-14 generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "How many digits are in an ITF-14 barcode?",
+          "a": "14 digits: an indicator digit, 12 digits from the item identification, and a check digit."
         },
         {
-          "q": "What values does ITF-14 accept?",
-          "a": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging."
+          "q": "What are bearer bars?",
+          "a": "Thick bars around the ITF-14 symbol that protect it and help equalize printing pressure, especially on corrugated board."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "What is the indicator digit in GTIN-14?",
+          "a": "A digit from 1 to 8 that identifies the packaging level or configuration."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "Can ITF-14 encode letters?",
+          "a": "No. ITF-14 is numeric only."
         }
       ],
       "related_slugs": [
-        "code128",
+        "gs1-128",
         "ean-13",
-        "upc-a"
+        "upc-a",
+        "code-128",
+        "data-matrix"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
+        "qr_type": null,
         "barcode_format": "ITF14",
         "default_fields": {
-          "value": "10012345000017"
-        }
-      }
-    },
-    {
-      "slug": "msi",
-      "locale": "en",
-      "page_type": "barcode_format",
-      "primary_keyword": "msi barcode",
-      "secondary_keywords": [
-        "msi plessey",
-        "inventory msi"
-      ],
-      "title": "MSI Barcode Generator – Free Download | Qraft",
-      "meta_description": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control.",
-      "h1": "MSI Barcode Generator",
-      "intro_answer": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control. Qraft generates a scan-ready MSI barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
-      "unique_sections": [
-        {
-          "heading": "What MSI is used for",
-          "body": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control. Choose this format when scanners, retailers, or warehouse systems already expect MSI. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
-        },
-        {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the MSI rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
-        },
-        {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Is the MSI generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
-        },
-        {
-          "q": "What values does MSI accept?",
-          "a": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control."
-        },
-        {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
-        },
-        {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
-        }
-      ],
-      "related_slugs": [
-        "code128",
-        "ean-13",
-        "upc-a"
-      ],
-      "quality_status": "indexable",
-      "translation_status": {
-        "en": "indexable"
-      },
-      "updated_at": "2026-12-24",
-      "generator": {
-        "barcode_format": "MSI",
-        "default_fields": {
-          "value": "123456"
-        }
-      }
-    },
-    {
-      "slug": "pharmacode",
-      "locale": "en",
-      "page_type": "barcode_format",
-      "primary_keyword": "pharmacode barcode",
-      "secondary_keywords": [
-        "pharma barcode",
-        "pharmaceutical code"
-      ],
-      "title": "Pharmacode Barcode Generator – Free Download | Qraft",
-      "meta_description": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines.",
-      "h1": "Pharmacode Barcode Generator",
-      "intro_answer": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines. Qraft generates a scan-ready Pharmacode barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
-      "unique_sections": [
-        {
-          "heading": "What Pharmacode is used for",
-          "body": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines. Choose this format when scanners, retailers, or warehouse systems already expect Pharmacode. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
-        },
-        {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the Pharmacode rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
-        },
-        {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Is the Pharmacode generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
-        },
-        {
-          "q": "What values does Pharmacode accept?",
-          "a": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines."
-        },
-        {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
-        },
-        {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
-        }
-      ],
-      "related_slugs": [
-        "code128",
-        "ean-13",
-        "upc-a"
-      ],
-      "quality_status": "indexable",
-      "translation_status": {
-        "en": "indexable"
-      },
-      "updated_at": "2026-12-24",
-      "generator": {
-        "barcode_format": "pharmacode",
-        "default_fields": {
-          "value": "1234"
+          "bwip_bcid": "itf14"
         }
       }
     },
@@ -502,123 +679,74 @@
       "slug": "codabar",
       "locale": "en",
       "page_type": "barcode_format",
-      "primary_keyword": "codabar barcode",
+      "primary_keyword": "Codabar barcode generator",
       "secondary_keywords": [
+        "codabar barcode",
         "codabar generator",
-        "library barcode"
+        "nw-7 barcode",
+        "codabar barcode generator"
       ],
-      "title": "Codabar Barcode Generator – Free Download | Qraft",
-      "meta_description": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan.",
+      "title": "Codabar Barcode Generator – Free Generator",
+      "meta_description": "Generate Codabar barcodes for blood banks, libraries, delivery services and labs. Learn its character set, A-D start and stop characters and printing tips.",
       "h1": "Codabar Barcode Generator",
-      "intro_answer": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan. Qraft generates a scan-ready Codabar barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "intro_answer": "Codabar is a linear barcode that encodes digits 0–9 and the symbols - $ : / . +, and uses the letters A, B, C or D as start and stop characters. It is also known as NW-7 in Japan. Codabar is self-checking and easy to print, and has been widely used in blood banks, libraries, delivery services and photo labs. Qraft generates Codabar barcodes and exports SVG.",
       "unique_sections": [
         {
-          "heading": "What Codabar is used for",
-          "body": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan. Choose this format when scanners, retailers, or warehouse systems already expect Codabar. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+          "heading": "How to Create a Codabar Barcode Generator",
+          "body": "1. Enter your data: Type the digits and supported symbols you want to encode.\n2. Add start and stop characters if needed: Include A, B, C or D at the start and end if your system requires them.\n3. Preview and verify: Check the preview and scan it with your barcode scanner.\n4. Download and print: Export SVG and print on labels with clear quiet zones."
         },
         {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the Codabar rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+          "heading": "Where Codabar is used",
+          "body": "Codabar became popular in blood banks because it is reliable and simple to print, and it remains in use in libraries, delivery services, photo labs and laboratories. In Japan, where it is called NW-7, it is used in delivery and logistics. Although newer symbologies offer higher density, Codabar persists where systems were built around it."
         },
         {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+          "heading": "Start and stop characters",
+          "body": "Each Codabar symbol begins and ends with one of the letters A, B, C or D. These characters are not part of the encoded data but tell the scanner where the symbol starts and ends and in which direction it is read. Some applications use specific start and stop letters to indicate the type of label."
+        },
+        {
+          "heading": "Codabar compared with other linear barcodes",
+          "body": "Codabar encodes a limited character set and is less dense than Code 128. Code 39 supports uppercase letters and is common in industrial uses. Choose Codabar when your existing systems or industry standards require it."
+        },
+        {
+          "heading": "Best Practices for Scanning and Print Quality",
+          "body": "- Confirm which start and stop characters your scanning system expects.\n- Use only supported characters; letters other than A–D are not part of Codabar data.\n- Keep quiet zones of at least 10 times the narrow bar width on each side.\n- Print at 300 DPI or higher for small labels.\n- Test printed labels with the scanners used in your workflow."
         }
       ],
       "faq": [
         {
-          "q": "Is the Codabar generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+          "q": "What characters can Codabar encode?",
+          "a": "Digits 0–9 and the symbols - $ : / . +, with A, B, C or D as start and stop characters."
         },
         {
-          "q": "What values does Codabar accept?",
-          "a": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan."
+          "q": "What is NW-7?",
+          "a": "NW-7 is another name for Codabar, commonly used in Japan."
         },
         {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+          "q": "Does Codabar have a check digit?",
+          "a": "Codabar is self-checking and does not require a check digit, though some applications add one."
         },
         {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+          "q": "Why are there letters at the ends of my Codabar barcode?",
+          "a": "They are start and stop characters A, B, C or D."
         }
       ],
       "related_slugs": [
-        "code128",
-        "ean-13",
+        "code-39",
+        "code-128",
+        "itf-14",
+        "pdf417",
         "upc-a"
       ],
       "quality_status": "indexable",
       "translation_status": {
         "en": "indexable"
       },
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-23",
       "generator": {
+        "qr_type": null,
         "barcode_format": "codabar",
         "default_fields": {
-          "value": "A123456A"
-        }
-      }
-    },
-    {
-      "slug": "code128b",
-      "locale": "en",
-      "page_type": "barcode_format",
-      "primary_keyword": "code 128b barcode",
-      "secondary_keywords": [
-        "code128 subset b",
-        "ascii barcode"
-      ],
-      "title": "CODE128B Barcode Generator – Free Download | Qraft",
-      "meta_description": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation.",
-      "h1": "CODE128B Barcode Generator",
-      "intro_answer": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation. Qraft generates a scan-ready CODE128B barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
-      "unique_sections": [
-        {
-          "heading": "What CODE128B is used for",
-          "body": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation. Choose this format when scanners, retailers, or warehouse systems already expect CODE128B. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
-        },
-        {
-          "heading": "How to generate and validate the barcode",
-          "body": "Enter a value that matches the CODE128B rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
-        },
-        {
-          "heading": "Print quality checklist",
-          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Is the CODE128B generator free?",
-          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
-        },
-        {
-          "q": "What values does CODE128B accept?",
-          "a": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation."
-        },
-        {
-          "q": "Can I download an SVG for print?",
-          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
-        },
-        {
-          "q": "Do generated barcodes expire?",
-          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
-        }
-      ],
-      "related_slugs": [
-        "code128",
-        "ean-13",
-        "upc-a"
-      ],
-      "quality_status": "indexable",
-      "translation_status": {
-        "en": "indexable"
-      },
-      "updated_at": "2026-12-24",
-      "generator": {
-        "barcode_format": "CODE128B",
-        "default_fields": {
-          "value": "HARBOR-CRATE-08"
+          "bwip_bcid": "rationalizedCodabar"
         }
       }
     }

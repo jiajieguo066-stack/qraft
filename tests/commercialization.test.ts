@@ -9,10 +9,15 @@ import { demoBillingAllowed, isProductionRuntime } from "../src/lib/billing";
 import { schemaStatements } from "../src/lib/db/schema";
 import { isPostgresUrl, toPostgresPlaceholders } from "../src/lib/db/sql";
 import { resetDbForTests, queryOne } from "../src/lib/db";
-import { listBarcodePseoPages, listQrPseoPages } from "../src/lib/pseo";
+import { listBarcodePseoPages, listQrPseoPages, getQrPseoPage } from "../src/lib/pseo";
 import { pseoPackSchema } from "../src/data/pseo/schema";
 import qrPack from "../src/data/pseo/qr-pages.json";
 import barcodePack from "../src/data/pseo/barcode-pages.json";
+import { isDynamicType } from "../src/lib/qr/payload";
+import { renderBarcodeSvg, PUBLIC_BARCODE_DEFAULTS } from "../src/lib/barcode";
+import { llmsTxt, llmsFullTxt } from "../src/lib/llms";
+import { renderTrialReminderEmail } from "../src/lib/email";
+import { replaceSiteUrlPlaceholders } from "../src/lib/site-url";
 import { dueReminderDay, reminderStageForDay, runTrialReminders } from "../src/lib/trial-reminders";
 import { handleStripeEvent } from "../src/lib/stripe-events";
 import { registerUser } from "../src/lib/auth";
@@ -68,7 +73,62 @@ describe("pSEO JSON packs", () => {
     expect(listQrPseoPages({ indexableOnly: true }).length).toBe(30);
     expect(listBarcodePseoPages({ indexableOnly: true }).length).toBe(10);
     expect(qrSitemapXml()).toContain("/qr-code-generator/wifi");
+    expect(qrSitemapXml()).toContain("/qr-code-generator/menu");
+    expect(qrSitemapXml()).toContain("/qr-code-generator/google-review");
     expect(sitemapIndexXml()).toContain("/sitemaps/pseo-barcode.xml");
+    expect(listQrPseoPages()[0].unique_sections.length).toBeGreaterThanOrEqual(5);
+    expect(listBarcodePseoPages()[0].faq.length).toBeGreaterThanOrEqual(4);
+    expect(getQrPseoPage("menu")?.h1).toMatch(/menu/i);
+  });
+});
+
+describe("ops content integration", () => {
+  it("replaces {{SITE_URL}} in llms files and keeps production pricing", () => {
+    process.env.NEXT_PUBLIC_SITE_URL = "https://qr.example.com";
+    const short = llmsTxt();
+    const full = llmsFullTxt();
+    expect(short).toContain("https://qr.example.com/pricing");
+    expect(full).toContain("https://qr.example.com/affiliates");
+    expect(short).not.toContain("{{SITE_URL}}");
+    expect(full).not.toContain("getqraft.com");
+    expect(short).toContain("$9.99/month or $79/year");
+    expect(replaceSiteUrlPlaceholders("Go to {{SITE_URL}}/pricing")).toBe("Go to https://qr.example.com/pricing");
+  });
+
+  it("renders isbn, gs1-128, data-matrix, and pdf417 with bwip-js", async () => {
+    const isbn = await renderBarcodeSvg("ISBN", PUBLIC_BARCODE_DEFAULTS.isbn, "isbn");
+    const gs1 = await renderBarcodeSvg("GS1_128", PUBLIC_BARCODE_DEFAULTS["gs1-128"], "gs1-128");
+    const matrix = await renderBarcodeSvg("DATAMATRIX", PUBLIC_BARCODE_DEFAULTS["data-matrix"], "datamatrix");
+    const pdf = await renderBarcodeSvg("PDF417", PUBLIC_BARCODE_DEFAULTS.pdf417, "pdf417");
+    for (const svg of [isbn, gs1, matrix, pdf]) {
+      expect(svg).toContain("<svg");
+    }
+  });
+
+  it("classifies vcard/event as dynamic and whatsapp/location as static", () => {
+    expect(isDynamicType("vcard")).toBe(true);
+    expect(isDynamicType("event")).toBe(true);
+    expect(isDynamicType("whatsapp")).toBe(false);
+    expect(isDynamicType("location")).toBe(false);
+  });
+
+  it("renders Day 0/3/5/6/7 trial email copy", () => {
+    for (const day of [0, 3, 5, 6, 7] as const) {
+      const email = renderTrialReminderEmail({
+        to: "a@example.com",
+        name: "Alex",
+        day,
+        daysLeft: 7 - day,
+        unsubscribeUrl: "https://example.com/unsub",
+        upgradeUrl: "https://example.com/upgrade",
+        scanCount: 12,
+        trialEndDate: "2026-12-31",
+        workspaceName: "Personal",
+      });
+      expect(email.subject.length).toBeGreaterThan(10);
+      expect(email.text).toContain("Alex");
+      expect(email.text).toContain("Unsubscribe");
+    }
   });
 });
 

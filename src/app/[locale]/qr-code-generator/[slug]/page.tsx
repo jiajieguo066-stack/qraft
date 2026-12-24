@@ -24,6 +24,12 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const raw = getUseCase(slug);
   const page = getQrPseoPage(slug);
   if (!useCase || !raw || !page) notFound();
+  const related = page.related_slugs
+    .map((relatedSlug) => {
+      const relatedPage = getQrPseoPage(relatedSlug);
+      return relatedPage ? { slug: relatedSlug, label: relatedPage.h1 } : null;
+    })
+    .filter((item): item is { slug: string; label: string } => Boolean(item));
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }} />
@@ -34,7 +40,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           __html: JSON.stringify(
             breadcrumbJsonLd([
               { name: "Home", path: `/${locale}` },
-              { name: "QR Code Generator", path: `/${locale}/qr-code-generator/${slug}` },
+              { name: "QR Code Generator", path: `/${locale}/qr-code-generator` },
               { name: page.h1, path: `/${locale}/qr-code-generator/${slug}` },
             ]),
           ),
@@ -46,7 +52,17 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           __html: JSON.stringify(productJsonLd({ name: page.h1, description: page.meta_description, path: `/${locale}/qr-code-generator/${slug}` })),
         }}
       />
-      <SeoLanding slug={slug} title={useCase.heading} blurb={useCase.blurb} faqs={raw.faqs} type={useCase.type} sections={page.unique_sections} updatedAt={page.updated_at} />
+      <SeoLanding
+        slug={slug}
+        title={useCase.heading}
+        blurb={useCase.blurb}
+        faqs={raw.faqs}
+        type={useCase.type}
+        sections={page.unique_sections}
+        related={related}
+        updatedAt={page.updated_at}
+        initialFields={page.generator.default_fields}
+      />
     </>
   );
 }

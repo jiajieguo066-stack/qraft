@@ -86,10 +86,24 @@ describe("Qraft HTTP", () => {
     expect(html).toContain("BreadcrumbList");
     expect(html).toContain("Organization");
     expect(html).toContain("Product");
+    expect(html).toContain("A WiFi QR code stores a network name");
+    expect(html).toContain("How to Create");
 
     const barcode = await fetch(`${BASE}/barcode-generator/ean-13`);
     expect(barcode.status).toBe(200);
     expect(await barcode.text()).toContain("EAN-13");
+
+    const isbn = await fetch(`${BASE}/barcode-generator/isbn`);
+    expect(isbn.status).toBe(200);
+    expect(await isbn.text()).toContain("ISBN");
+
+    const preview = await fetch(`${BASE}/api/public/barcode`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ slug: "gs1-128", format: "gs1-128", bcid: "gs1-128", value: "(01)09501101530003(17)271231" }),
+    });
+    expect(preview.status).toBe(200);
+    expect((await preview.json()).svg).toContain("<svg");
 
     const localized = await fetch(`${BASE}/es/qr-code-generator/wifi`);
     expect(localized.status).toBe(200);
@@ -126,7 +140,26 @@ describe("Qraft HTTP", () => {
 
     const llmsFull = await fetch(`${BASE}/llms-full.txt`);
     expect(llmsFull.status).toBe(200);
-    expect(await llmsFull.text()).toContain("Pricing");
+    const llmsFullText = await llmsFull.text();
+    expect(llmsFullText).toContain("Pricing");
+    expect(llmsFullText).toContain("/affiliates");
+    expect(llmsFullText).not.toContain("{{SITE_URL}}");
+
+    const aliasMenu = await fetch(`${BASE}/qr-code-generator/restaurant-menu`, { redirect: "manual" });
+    expect(aliasMenu.status).toBe(301);
+    expect(aliasMenu.headers.get("location")).toMatch(/\/qr-code-generator\/menu$/);
+
+    const aliasReview = await fetch(`${BASE}/qr-code-generator/google-reviews`, { redirect: "manual" });
+    expect(aliasReview.status).toBe(301);
+    expect(aliasReview.headers.get("location")).toMatch(/\/qr-code-generator\/google-review$/);
+
+    const affiliates = await fetch(`${BASE}/affiliates`);
+    expect(affiliates.status).toBe(200);
+    expect(await affiliates.text()).toContain("25%");
+
+    const agencies = await fetch(`${BASE}/agencies`);
+    expect(agencies.status).toBe(200);
+    expect(await agencies.text()).toContain("White-label");
   });
 
   it("rejects keyless demo checkout in production", async () => {

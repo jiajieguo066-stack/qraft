@@ -16,6 +16,8 @@ export function SiteFooter() {
         <Link href="/privacy">{t.footer.privacy}</Link>
         <Link href="/terms">{t.footer.terms}</Link>
         <Link href="/pricing">{t.nav.pricing}</Link>
+        <Link href="/affiliates">Affiliates</Link>
+        <Link href="/agencies">Agencies</Link>
       </div>
       <div className="muted">© {new Date().getFullYear()} {brand.legalName}. {t.footer.rights}</div>
     </footer>

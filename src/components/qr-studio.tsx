@@ -32,16 +32,18 @@ const defaultFields: Record<string, string> = {
 
 export function QrStudio({
   initialType = "url",
+  initialFields,
   compact = false,
 }: {
   initialType?: QrTypeId | string;
+  initialFields?: Record<string, string>;
   compact?: boolean;
 }) {
   const { t } = useI18n();
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [mode, setMode] = useState<Mode>("custom");
   const [type, setType] = useState<string>(initialType);
-  const [fields, setFields] = useState<Record<string, string>>(defaultFields);
+  const [fields, setFields] = useState<Record<string, string>>({ ...defaultFields, ...(initialFields || {}) });
   const [style, setStyle] = useState<QrStyle>({ ...defaultStyle });
   const [prompt, setPrompt] = useState("bright citrus market, coral and lemon paper shapes");
   const [aiStyle, setAiStyle] = useState<AiStyleId>("watercolor");
@@ -60,7 +62,8 @@ export function QrStudio({
 
   useEffect(() => {
     setType(initialType);
-  }, [initialType]);
+    if (initialFields) setFields((prev) => ({ ...prev, ...initialFields }));
+  }, [initialType, initialFields]);
 
   useEffect(() => {
     const canvas = canvasRef.current;

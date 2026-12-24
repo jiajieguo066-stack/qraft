@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { BarcodeLanding } from "@/components/barcode-landing";
-import { barcodeFormatFromSlug, barcodePseoSlugs, getBarcodePseoPage } from "@/lib/pseo";
+import { barcodeBcidFromPage, barcodePseoSlugs, getBarcodePseoPage } from "@/lib/pseo";
+import { PUBLIC_BARCODE_DEFAULTS } from "@/lib/barcode";
 import { breadcrumbJsonLd, faqJsonLd, hreflangMap, organizationJsonLd, productJsonLd, siteUrl } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -23,8 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ format: s
 export default async function Page({ params }: { params: Promise<{ format: string }> }) {
   const { format } = await params;
   const page = getBarcodePseoPage(format);
-  const barcodeFormat = barcodeFormatFromSlug(format);
-  if (!page || !barcodeFormat) notFound();
+  if (!page) notFound();
   const related = page.related_slugs
     .map((slug) => {
       const relatedPage = getBarcodePseoPage(slug);
@@ -58,10 +58,12 @@ export default async function Page({ params }: { params: Promise<{ format: strin
         blurb={page.intro_answer}
         faqs={page.faq}
         sections={page.unique_sections}
-        format={barcodeFormat}
-        defaultValue={page.generator.default_fields?.value || "QRAFT"}
+        format={page.generator.barcode_format || page.slug}
+        defaultValue={page.generator.default_fields?.value || PUBLIC_BARCODE_DEFAULTS[page.slug] || "QRAFT"}
         related={related}
         updatedAt={page.updated_at}
+        slug={page.slug}
+        bcid={barcodeBcidFromPage(page)}
       />
     </>
   );

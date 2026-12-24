@@ -40,9 +40,11 @@ Each page object:
 | `quality_status` | `draft` \| `review` \| `indexable` \| `noindex` | only `indexable` enters the sitemap |
 | `translation_status` | object | optional per-locale review state |
 | `updated_at` | `YYYY-MM-DD` | used as sitemap `lastmod` |
-| `generator.qr_type` | string | QR pages; maps to studio type |
-| `generator.barcode_format` | string | barcode pages; `CODE128`, `EAN13`, `UPC`, ... |
-| `generator.default_fields` | object | optional studio defaults |
+| `generator.qr_type` | string \| null | QR pages; maps to studio type |
+| `generator.barcode_format` | string \| null | barcode pages; `CODE128`, `EAN13`, `UPC`, `gs1-128`, `datamatrix`, `pdf417`, ... |
+| `generator.default_fields` | object | optional studio defaults; barcode pages may include `bwip_bcid` |
+
+Legacy aliases `/qr-code-generator/restaurant-menu` and `/qr-code-generator/google-reviews` 301 to `/menu` and `/google-review`.
 
 Validation lives in `src/data/pseo/schema.ts` (Zod). Invalid packs fail the build/runtime parse instead of rendering a thin page.
 

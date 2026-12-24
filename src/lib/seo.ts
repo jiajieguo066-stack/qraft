@@ -1,8 +1,8 @@
 import { brand, type Locale } from "@/config/brand";
 import { getBarcodePseoPage, getQrPseoPage, listBarcodePseoPages, listQrPseoPages } from "./pseo";
-import { absoluteUrl, siteUrl } from "./site-url";
+import { absoluteUrl, getSiteUrl, siteUrl } from "./site-url";
 
-export { siteUrl, absoluteUrl };
+export { siteUrl, getSiteUrl, absoluteUrl };
 
 export function localizedPath(locale: Locale, path: string) {
   if (locale === "en") return path;

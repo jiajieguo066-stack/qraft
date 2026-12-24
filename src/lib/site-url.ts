@@ -11,8 +11,20 @@ export function siteUrl(): string {
   return value.replace(/\/+$/, "");
 }
 
+export function getSiteUrl(): string {
+  return siteUrl();
+}
+
 export function absoluteUrl(path = "/"): string {
-  const origin = siteUrl();
+  const origin = getSiteUrl();
   if (!path || path === "/") return origin;
   return `${origin}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
+export function replaceSiteUrlPlaceholders(input: string): string {
+  const origin = getSiteUrl();
+  return input
+    .replaceAll("{{SITE_URL}}", origin)
+    .replaceAll("https://getqraft.com", origin)
+    .replaceAll("http://getqraft.com", origin);
 }

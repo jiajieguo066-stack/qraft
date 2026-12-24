@@ -1,6 +1,7 @@
 import { brand } from "@/config/brand";
 import { execute, queryAll } from "./db";
-import { renderTrialReminderEmail, sendTransactionalEmail, trialUnsubscribeUrl, trialUpgradeUrl } from "./email";
+import { renderTrialReminderEmail, sendTransactionalEmail, trialDashboardUrl, trialUnsubscribeUrl, trialUpgradeUrl } from "./email";
+import { queryOne } from "./db";
 import { trackServer } from "./analytics-server";
 import { isPaidPlan } from "./plans";
 
@@ -53,6 +54,16 @@ export async function runTrialReminders(now = Date.now()) {
   const results = [];
   for (const item of due) {
     const daysLeft = Math.max(0, brand.trialDays - item.day);
+    const workspace = await queryOne<{ name: string; trial_ends_at: string | null }>(
+      "SELECT name, trial_ends_at FROM workspaces WHERE owner_id = ? ORDER BY kind = 'personal' DESC LIMIT 1",
+      [item.user.id],
+    );
+    const scans = await queryOne<{ n: number }>(
+      `SELECT COUNT(*) as n FROM scan_events s
+       JOIN workspaces w ON w.id = s.workspace_id
+       WHERE w.owner_id = ?`,
+      [item.user.id],
+    );
     const email = renderTrialReminderEmail({
       to: item.user.email,
       name: item.user.name,
@@ -60,6 +71,10 @@ export async function runTrialReminders(now = Date.now()) {
       daysLeft: item.day === 7 ? 0 : daysLeft,
       unsubscribeUrl: trialUnsubscribeUrl(item.user.id),
       upgradeUrl: trialUpgradeUrl(),
+      dashboardUrl: trialDashboardUrl(),
+      workspaceName: workspace?.name || "Personal",
+      scanCount: scans?.n || 0,
+      trialEndDate: workspace?.trial_ends_at ? workspace.trial_ends_at.slice(0, 10) : undefined,
     });
     const delivery = await sendTransactionalEmail({
       to: item.user.email,

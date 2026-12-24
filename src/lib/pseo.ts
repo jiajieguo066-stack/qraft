@@ -1,10 +1,14 @@
 import qrPack from "@/data/pseo/qr-pages.json";
 import barcodePack from "@/data/pseo/barcode-pages.json";
 import { pseoPackSchema, type PseoPage } from "@/data/pseo/schema";
-import { barcodeFormats, type BarcodeFormat } from "@/config/brand";
 
 const qrParsed = pseoPackSchema.parse(qrPack);
 const barcodeParsed = pseoPackSchema.parse(barcodePack);
+
+export const QR_ALIAS_REDIRECTS = [
+  { from: "/qr-code-generator/restaurant-menu", to: "/qr-code-generator/menu" },
+  { from: "/qr-code-generator/google-reviews", to: "/qr-code-generator/google-review" },
+] as const;
 
 export function listQrPseoPages(opts?: { indexableOnly?: boolean }): PseoPage[] {
   const pages = qrParsed.pages;
@@ -25,11 +29,13 @@ export function getBarcodePseoPage(slug: string): PseoPage | null {
   return barcodeParsed.pages.find((page) => page.slug === normalized) || null;
 }
 
-export function barcodeFormatFromSlug(slug: string): BarcodeFormat | null {
-  const page = getBarcodePseoPage(slug);
-  const format = page?.generator.barcode_format;
-  if (format && (barcodeFormats as readonly string[]).includes(format)) return format as BarcodeFormat;
-  return null;
+export function barcodeBcidFromPage(page: PseoPage): string {
+  const raw = page.generator.default_fields?.bwip_bcid || page.generator.barcode_format || "code128";
+  if (raw.includes("isbn")) return "isbn";
+  if (raw === "gs1-128") return "gs1-128";
+  if (raw === "datamatrix" || raw === "data-matrix") return "datamatrix";
+  if (raw === "pdf417") return "pdf417";
+  return raw;
 }
 
 export function pseoLastmod(pages: PseoPage[]): string {

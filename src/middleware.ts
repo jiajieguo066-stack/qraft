@@ -4,8 +4,22 @@ import { AFFILIATE_COOKIE, AFFILIATE_MAX_AGE, affiliateFromSearch, sanitizeAffil
 
 const locales = ["es", "fr", "de", "ja", "zh"];
 
+const aliasRedirects: Record<string, string> = {
+  "/qr-code-generator/restaurant-menu": "/qr-code-generator/menu",
+  "/qr-code-generator/google-reviews": "/qr-code-generator/google-review",
+};
+
 export function middleware(req: NextRequest) {
-  const maybe = req.nextUrl.pathname.split("/")[1];
+  const pathname = req.nextUrl.pathname;
+  const localePrefix = locales.find((locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`));
+  const unprefixed = localePrefix ? pathname.slice(localePrefix.length + 1) || "/" : pathname;
+  const aliasTarget = aliasRedirects[unprefixed];
+  if (aliasTarget) {
+    const dest = localePrefix ? `/${localePrefix}${aliasTarget}` : aliasTarget;
+    return NextResponse.redirect(new URL(dest, req.url), 301);
+  }
+
+  const maybe = pathname.split("/")[1];
   const res = NextResponse.next();
   if (locales.includes(maybe)) {
     res.cookies.set("qraft_lang", maybe, { path: "/" });

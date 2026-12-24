@@ -1,6 +1,8 @@
 import { brand } from "@/config/brand";
 import { execute, newApiKey, newId, nowUtc, queryAll, queryOne } from "./db";
 import { isPaidPlan } from "./plans";
+import { getUserById } from "./auth";
+import { renderTrialReminderEmail, sendTransactionalEmail, trialDashboardUrl, trialUnsubscribeUrl, trialUpgradeUrl } from "./email";
 
 export type Workspace = {
   id: string;
@@ -86,6 +88,27 @@ export async function startTrialIfNeeded(ws: Workspace) {
     "UPDATE users SET trial_started_at = COALESCE(trial_started_at, ?), trial_reminder_stage = COALESCE(trial_reminder_stage, 0) WHERE id = ?",
     [start, ws.owner_id],
   );
+  const owner = await getUserById(ws.owner_id);
+  if (owner) {
+    const email = renderTrialReminderEmail({
+      to: owner.email,
+      name: owner.name,
+      day: 0,
+      daysLeft: brand.trialDays,
+      unsubscribeUrl: trialUnsubscribeUrl(owner.id),
+      upgradeUrl: trialUpgradeUrl(),
+      dashboardUrl: trialDashboardUrl(),
+      workspaceName: ws.name,
+      trialEndDate: end.slice(0, 10),
+    });
+    void sendTransactionalEmail({
+      to: owner.email,
+      subject: email.subject,
+      text: email.text,
+      html: email.html,
+      from: email.from,
+    });
+  }
   return (await getWorkspaceById(ws.id))!;
 }
 

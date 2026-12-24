@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { SeoLanding } from "@/components/seo-landing";
 import { breadcrumbJsonLd, faqJsonLd, getUseCase, hreflangMap, localizedUseCase, organizationJsonLd, productJsonLd, siteUrl } from "@/lib/seo";
 import { getRequestLocale } from "@/lib/request";
-import { getQrPseoPage, listQrPseoPages, qrPseoSlugs } from "@/lib/pseo";
+import { getQrPseoPage, qrPseoSlugs } from "@/lib/pseo";
 
 export function generateStaticParams() {
   return qrPseoSlugs.map((slug) => ({ slug }));
@@ -67,10 +67,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         sections={page.unique_sections}
         related={related}
         updatedAt={page.updated_at}
+        initialFields={page.generator.default_fields}
       />
     </>
   );
 }
 
 export const dynamicParams = true;
-void listQrPseoPages;

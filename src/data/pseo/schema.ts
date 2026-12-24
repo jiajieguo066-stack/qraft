@@ -27,8 +27,8 @@ export const pseoPageSchema = z.object({
   translation_status: z.record(z.string(), z.string()).optional(),
   updated_at: z.string().min(8),
   generator: z.object({
-    qr_type: z.string().optional(),
-    barcode_format: z.string().optional(),
+    qr_type: z.string().nullable().optional(),
+    barcode_format: z.string().nullable().optional(),
     default_fields: z.record(z.string(), z.string()).optional(),
   }),
 });

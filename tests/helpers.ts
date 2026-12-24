@@ -13,7 +13,12 @@ export async function startServer() {
   try {
     execSync(`fuser -k ${TEST_PORT}/tcp`, { stdio: "ignore" });
   } catch {
-    // Port was already free.
+    // Port was already free, or fuser is unavailable.
+  }
+  try {
+    execSync(`pkill -f "next start --port ${TEST_PORT}"`, { stdio: "ignore" });
+  } catch {
+    // No leftover test server.
   }
   execSync("npx next build", { cwd: process.cwd(), stdio: "inherit" });
   let logs = "";

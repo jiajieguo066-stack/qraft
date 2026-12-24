@@ -11,6 +11,8 @@ export const CORE_PATHS = [
   "/terms",
   "/qr-code-generator",
   "/barcode-generator",
+  "/affiliates",
+  "/agencies",
 ];
 
 export function sitemapIndexXml() {
