@@ -31,7 +31,7 @@ export const fr: Dictionary = {
   },
   pricing: {
     title: "Des offres simples pour chaque studio", subtitle: "Commencez gratuitement. L'essai de 7 jours démarre uniquement à la création du premier QR dynamique ou Smart Link.",
-    free: "Gratuit", trial: "Essai 7 jours", premium: "Premium", monthly: "Mensuel", yearly: "Annuel", api: "Packs de crédits API",
+    free: "Gratuit", trial: "Essai 7 jours", premium: "Premium", pro: "Pro", business: "Business", monthly: "Mensuel", yearly: "Annuel", api: "Packs de crédits API",
     currency: "Devise", taxId: "N° TVA", vat: "Paiement prêt pour Stripe Tax", checkout: "Continuer vers le paiement", demoUpgrade: "Mise à niveau démo",
   },
   footer: { privacy: "Confidentialité", terms: "Conditions", rights: "Tous droits réservés." },

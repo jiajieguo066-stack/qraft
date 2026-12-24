@@ -1,6 +1,7 @@
 import { createMatrix, isFinder, type EccLevel } from "./matrix";
 import type { QrStyle } from "./style";
 import { defaultStyle } from "./style";
+import { siteUrl } from "@/lib/site-url";
 
 export type CanvasStyle = QrStyle & {
   logoImage?: CanvasImageSource | null;
@@ -9,7 +10,7 @@ export type CanvasStyle = QrStyle & {
 
 export function drawQrToCanvas(canvas: HTMLCanvasElement, payload: string, styleInput: Partial<CanvasStyle> = {}, size = 720) {
   const style: CanvasStyle = { ...defaultStyle, ...styleInput };
-  const matrix = createMatrix(payload || "https://qraft.app", style.ecc as EccLevel);
+  const matrix = createMatrix(payload || siteUrl(), style.ecc as EccLevel);
   const quiet = Math.max(style.quietZone, 4);
   const modules = matrix.size + quiet * 2;
   const framePad = style.frame ? Math.round(size * 0.08) : 0;

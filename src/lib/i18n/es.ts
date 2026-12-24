@@ -31,7 +31,7 @@ export const es: Dictionary = {
   },
   pricing: {
     title: "Planes claros para cada estudio", subtitle: "Empieza gratis. La prueba de 7 días comienza solo al crear tu primer QR dinámico o Smart Link.",
-    free: "Gratis", trial: "Prueba de 7 días", premium: "Premium", monthly: "Mensual", yearly: "Anual", api: "Paquetes de créditos API",
+    free: "Gratis", trial: "Prueba de 7 días", premium: "Premium", pro: "Pro", business: "Business", monthly: "Mensual", yearly: "Anual", api: "Paquetes de créditos API",
     currency: "Moneda", taxId: "NIF / IVA", vat: "Checkout preparado para Stripe Tax", checkout: "Continuar al pago", demoUpgrade: "Mejora demo",
   },
   footer: { privacy: "Privacidad", terms: "Términos", rights: "Todos los derechos reservados." },

@@ -1,0 +1,1901 @@
+{
+  "version": 1,
+  "locale": "en",
+  "pages": [
+    {
+      "slug": "url",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "url qr code",
+      "secondary_keywords": [
+        "website qr code",
+        "link qr code"
+      ],
+      "title": "URL QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Turn any website URL into a branded QR code that can stay static or become a dynamic short link you can retarget after print.",
+      "h1": "URL QR Code Generator",
+      "intro_answer": "Turn any website URL into a branded QR code that can stay static or become a dynamic short link you can retarget after print. Static url qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a URL QR Code",
+          "body": "URL QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do url qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "vcard",
+        "pdf",
+        "restaurant-menu"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "wifi",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "wifi qr code",
+      "secondary_keywords": [
+        "wifi qr",
+        "share wifi password"
+      ],
+      "title": "WiFi QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Create a Wi-Fi QR code guests can scan to join a network without typing the password. Credentials stay in the pattern, so the code never expires.",
+      "h1": "WiFi QR Code Generator",
+      "intro_answer": "Create a Wi-Fi QR code guests can scan to join a network without typing the password. Credentials stay in the pattern, so the code never expires. Static wifi qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a WiFi QR Code",
+          "body": "WiFi QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the wifi fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do wifi qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "url",
+        "vcard",
+        "pdf",
+        "restaurant-menu"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "wifi",
+        "default_fields": {
+          "ssid": "HarborGuest",
+          "password": "welcome-guest",
+          "encryption": "WPA"
+        }
+      }
+    },
+    {
+      "slug": "vcard",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "vcard qr code",
+      "secondary_keywords": [
+        "contact qr code",
+        "digital business card qr"
+      ],
+      "title": "vCard QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Put a contact card on packaging or a badge. Scanners can save the vCard or open a hosted profile with a one-tap .vcf download.",
+      "h1": "vCard QR Code Generator",
+      "intro_answer": "Put a contact card on packaging or a badge. Scanners can save the vCard or open a hosted profile with a one-tap .vcf download. Static vcard qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a vCard QR Code",
+          "body": "vCard QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the vcard fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do vcard qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "pdf",
+        "restaurant-menu"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "vcard",
+        "default_fields": {
+          "firstName": "Mira",
+          "lastName": "Chen",
+          "phone": "+14155550148",
+          "email": "hello@example.com"
+        }
+      }
+    },
+    {
+      "slug": "pdf",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "pdf qr code",
+      "secondary_keywords": [
+        "document qr code",
+        "menu pdf qr"
+      ],
+      "title": "PDF QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share menus, lookbooks, and spec sheets with a PDF QR code. Dynamic PDF codes can point at a new file later without reprinting.",
+      "h1": "PDF QR Code Generator",
+      "intro_answer": "Share menus, lookbooks, and spec sheets with a PDF QR code. Dynamic PDF codes can point at a new file later without reprinting. Static pdf qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a PDF QR Code",
+          "body": "PDF QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the pdf fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do pdf qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "restaurant-menu"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "pdf",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "restaurant-menu",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "restaurant menu qr code",
+      "secondary_keywords": [
+        "digital menu qr",
+        "qr menu"
+      ],
+      "title": "Restaurant Menu QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Publish a mobile menu page and print a QR that stays current when specials, prices, or sold-out dishes change.",
+      "h1": "Restaurant Menu QR Code Generator",
+      "intro_answer": "Publish a mobile menu page and print a QR that stays current when specials, prices, or sold-out dishes change. Static restaurant menu qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Restaurant Menu QR Code",
+          "body": "Restaurant Menu QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the restaurant-menu fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do restaurant menu qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "restaurant-menu",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "google-reviews",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "google review qr code",
+      "secondary_keywords": [
+        "review qr code",
+        "google rating qr"
+      ],
+      "title": "Google Reviews QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send happy customers straight to your Google review form with a branded QR code on receipts, tables, and packaging.",
+      "h1": "Google Reviews QR Code Generator",
+      "intro_answer": "Send happy customers straight to your Google review form with a branded QR code on receipts, tables, and packaging. Static google review qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Google Reviews QR Code",
+          "body": "Google Reviews QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the google-reviews fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do google review qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "google-reviews",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "whatsapp",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "whatsapp qr code",
+      "secondary_keywords": [
+        "wa.me qr",
+        "chat qr code"
+      ],
+      "title": "WhatsApp QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Open a WhatsApp chat with a prefilled message from a single scan. Useful for support desks, bookings, and storefronts.",
+      "h1": "WhatsApp QR Code Generator",
+      "intro_answer": "Open a WhatsApp chat with a prefilled message from a single scan. Useful for support desks, bookings, and storefronts. Static whatsapp qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a WhatsApp QR Code",
+          "body": "WhatsApp QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the whatsapp fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do whatsapp qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "whatsapp",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "instagram",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "instagram qr code",
+      "secondary_keywords": [
+        "ig qr code",
+        "social qr"
+      ],
+      "title": "Instagram QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Grow a profile or campaign with a styled Instagram QR code for packaging, events, and storefront windows.",
+      "h1": "Instagram QR Code Generator",
+      "intro_answer": "Grow a profile or campaign with a styled Instagram QR code for packaging, events, and storefront windows. Static instagram qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Instagram QR Code",
+          "body": "Instagram QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the instagram fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do instagram qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "instagram",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "email",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "email qr code",
+      "secondary_keywords": [
+        "mailto qr",
+        "contact email qr"
+      ],
+      "title": "Email QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Let scanners open a prefilled email with subject and body already written, without typing an address.",
+      "h1": "Email QR Code Generator",
+      "intro_answer": "Let scanners open a prefilled email with subject and body already written, without typing an address. Static email qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Email QR Code",
+          "body": "Email QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the email fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do email qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "email",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "sms",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "sms qr code",
+      "secondary_keywords": [
+        "text message qr",
+        "sms link qr"
+      ],
+      "title": "SMS QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Start a text conversation with a prefilled SMS QR code for support, RSVPs, and campaign replies.",
+      "h1": "SMS QR Code Generator",
+      "intro_answer": "Start a text conversation with a prefilled SMS QR code for support, RSVPs, and campaign replies. Static sms qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a SMS QR Code",
+          "body": "SMS QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the sms fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do sms qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "sms",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "event",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "event qr code",
+      "secondary_keywords": [
+        "calendar qr code",
+        "vevent qr"
+      ],
+      "title": "Event QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share a calendar event with title, time, and location so guests can save it in one scan.",
+      "h1": "Event QR Code Generator",
+      "intro_answer": "Share a calendar event with title, time, and location so guests can save it in one scan. Static event qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Event QR Code",
+          "body": "Event QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the event fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do event qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "event",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "coupon",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "coupon qr code",
+      "secondary_keywords": [
+        "promo qr code",
+        "discount qr"
+      ],
+      "title": "Coupon QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Publish a hosted coupon page with a redeemable code, expiry, and scan tracking for in-store offers.",
+      "h1": "Coupon QR Code Generator",
+      "intro_answer": "Publish a hosted coupon page with a redeemable code, expiry, and scan tracking for in-store offers. Static coupon qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Coupon QR Code",
+          "body": "Coupon QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the coupon fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do coupon qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "coupon",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "text",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "text qr code",
+      "secondary_keywords": [
+        "plain text qr",
+        "message qr code"
+      ],
+      "title": "Text QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Encode a short note, serial number, or instruction directly in a static QR code that works offline and never expires.",
+      "h1": "Text QR Code Generator",
+      "intro_answer": "Encode a short note, serial number, or instruction directly in a static QR code that works offline and never expires. Static text qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Text QR Code",
+          "body": "Text QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the text fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do text qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "text",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "phone",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "phone number qr code",
+      "secondary_keywords": [
+        "call qr code",
+        "tel qr"
+      ],
+      "title": "Phone QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Let customers start a phone call from a poster or business card without typing the number.",
+      "h1": "Phone QR Code Generator",
+      "intro_answer": "Let customers start a phone call from a poster or business card without typing the number. Static phone number qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Phone QR Code",
+          "body": "Phone QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the phone fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do phone number qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "phone",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "youtube",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "youtube qr code",
+      "secondary_keywords": [
+        "video qr code",
+        "channel qr"
+      ],
+      "title": "YouTube QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send scanners to a YouTube video, playlist, or channel from packaging, classrooms, and event signage.",
+      "h1": "YouTube QR Code Generator",
+      "intro_answer": "Send scanners to a YouTube video, playlist, or channel from packaging, classrooms, and event signage. Static youtube qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a YouTube QR Code",
+          "body": "YouTube QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the youtube fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do youtube qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "youtube",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "location",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "location qr code",
+      "secondary_keywords": [
+        "google maps qr",
+        "address qr code"
+      ],
+      "title": "Location QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Open a map pin or directions from a printed code on invitations, storefronts, and delivery inserts.",
+      "h1": "Location QR Code Generator",
+      "intro_answer": "Open a map pin or directions from a printed code on invitations, storefronts, and delivery inserts. Static location qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Location QR Code",
+          "body": "Location QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the location fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do location qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "location",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "feedback",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "feedback qr code",
+      "secondary_keywords": [
+        "survey qr",
+        "rating qr code"
+      ],
+      "title": "Feedback QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Collect a rating and comment on a hosted feedback page, then review responses in the workspace.",
+      "h1": "Feedback QR Code Generator",
+      "intro_answer": "Collect a rating and comment on a hosted feedback page, then review responses in the workspace. Static feedback qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Feedback QR Code",
+          "body": "Feedback QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the feedback fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do feedback qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "feedback",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "gallery",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "image gallery qr code",
+      "secondary_keywords": [
+        "photo qr code",
+        "portfolio qr"
+      ],
+      "title": "Image Gallery QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share a hosted image gallery from a single QR code on lookbooks, real-estate flyers, and event recaps.",
+      "h1": "Image Gallery QR Code Generator",
+      "intro_answer": "Share a hosted image gallery from a single QR code on lookbooks, real-estate flyers, and event recaps. Static image gallery qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Image Gallery QR Code",
+          "body": "Image Gallery QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the gallery fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do image gallery qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "gallery",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "smart-link",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "link in bio qr code",
+      "secondary_keywords": [
+        "bio qr code",
+        "smart link qr"
+      ],
+      "title": "Smart Link QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send scanners to a hosted bio page with multiple destinations, then edit the page without reprinting the code.",
+      "h1": "Smart Link QR Code Generator",
+      "intro_answer": "Send scanners to a hosted bio page with multiple destinations, then edit the page without reprinting the code. Static link in bio qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Smart Link QR Code",
+          "body": "Smart Link QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the smart-link fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do link in bio qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "smart-link",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "crypto",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "bitcoin qr code",
+      "secondary_keywords": [
+        "crypto wallet qr",
+        "ethereum qr code"
+      ],
+      "title": "Crypto QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Encode a wallet address and optional amount so payers can scan instead of copying a long string.",
+      "h1": "Crypto QR Code Generator",
+      "intro_answer": "Encode a wallet address and optional amount so payers can scan instead of copying a long string. Static bitcoin qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Crypto QR Code",
+          "body": "Crypto QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the crypto fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do bitcoin qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "crypto",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "facebook",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "facebook qr code",
+      "secondary_keywords": [
+        "fb page qr",
+        "facebook link qr"
+      ],
+      "title": "Facebook QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Point a branded QR code at a Facebook page, group, or campaign URL and update the destination later if the campaign moves.",
+      "h1": "Facebook QR Code Generator",
+      "intro_answer": "Point a branded QR code at a Facebook page, group, or campaign URL and update the destination later if the campaign moves. Static facebook qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Facebook QR Code",
+          "body": "Facebook QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do facebook qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://facebook.com/qraft"
+        }
+      }
+    },
+    {
+      "slug": "linkedin",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "linkedin qr code",
+      "secondary_keywords": [
+        "linkedin profile qr",
+        "resume qr code"
+      ],
+      "title": "LinkedIn QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share a LinkedIn profile or company page from a badge, resume, or conference booth with a scan-friendly QR code.",
+      "h1": "LinkedIn QR Code Generator",
+      "intro_answer": "Share a LinkedIn profile or company page from a badge, resume, or conference booth with a scan-friendly QR code. Static linkedin qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a LinkedIn QR Code",
+          "body": "LinkedIn QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do linkedin qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://linkedin.com/company/qraft"
+        }
+      }
+    },
+    {
+      "slug": "tiktok",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "tiktok qr code",
+      "secondary_keywords": [
+        "tiktok profile qr",
+        "short video qr"
+      ],
+      "title": "TikTok QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send scanners to a TikTok profile or campaign video from packaging and event signage.",
+      "h1": "TikTok QR Code Generator",
+      "intro_answer": "Send scanners to a TikTok profile or campaign video from packaging and event signage. Static tiktok qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a TikTok QR Code",
+          "body": "TikTok QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do tiktok qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://tiktok.com/@qraft"
+        }
+      }
+    },
+    {
+      "slug": "app-download",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "app download qr code",
+      "secondary_keywords": [
+        "app store qr",
+        "play store qr"
+      ],
+      "title": "App Download QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Route scanners to an App Store or Play Store listing, or to a smart link that chooses the right store.",
+      "h1": "App Download QR Code Generator",
+      "intro_answer": "Route scanners to an App Store or Play Store listing, or to a smart link that chooses the right store. Static app download qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a App Download QR Code",
+          "body": "App Download QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do app download qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://example.com/app"
+        }
+      }
+    },
+    {
+      "slug": "google-maps",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "google maps qr code",
+      "secondary_keywords": [
+        "maps qr",
+        "directions qr code"
+      ],
+      "title": "Google Maps QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Open Google Maps directions to a store, venue, or pickup point from a printed QR code.",
+      "h1": "Google Maps QR Code Generator",
+      "intro_answer": "Open Google Maps directions to a store, venue, or pickup point from a printed QR code. Static google maps qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Google Maps QR Code",
+          "body": "Google Maps QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the location fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do google maps qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "location",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "paypal",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "paypal qr code",
+      "secondary_keywords": [
+        "payment qr code",
+        "donate paypal qr"
+      ],
+      "title": "PayPal QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share a PayPal.me or checkout link as a QR code for invoices, tip jars, and donation signs.",
+      "h1": "PayPal QR Code Generator",
+      "intro_answer": "Share a PayPal.me or checkout link as a QR code for invoices, tip jars, and donation signs. Static paypal qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a PayPal QR Code",
+          "body": "PayPal QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do paypal qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://paypal.me/qraft"
+        }
+      }
+    },
+    {
+      "slug": "calendar",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "calendar qr code",
+      "secondary_keywords": [
+        "add to calendar qr",
+        "ics qr code"
+      ],
+      "title": "Calendar QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Let guests add a meeting, class, or launch event to their calendar with one scan.",
+      "h1": "Calendar QR Code Generator",
+      "intro_answer": "Let guests add a meeting, class, or launch event to their calendar with one scan. Static calendar qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Calendar QR Code",
+          "body": "Calendar QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the event fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do calendar qr codes expire?",
+          "a": "No. Static codes store the content in the image and keep working without an account or subscription."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "event",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "file-download",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "file download qr code",
+      "secondary_keywords": [
+        "download qr code",
+        "document download qr"
+      ],
+      "title": "File Download QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Share a hosted file or download URL with a dynamic QR code you can retarget when the asset changes.",
+      "h1": "File Download QR Code Generator",
+      "intro_answer": "Share a hosted file or download URL with a dynamic QR code you can retarget when the asset changes. Static file download qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a File Download QR Code",
+          "body": "File Download QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the pdf fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do file download qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "pdf",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "video",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "video qr code",
+      "secondary_keywords": [
+        "mp4 qr code",
+        "product video qr"
+      ],
+      "title": "Video QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send scanners to a product video, tutorial, or hosted clip from packaging and manuals.",
+      "h1": "Video QR Code Generator",
+      "intro_answer": "Send scanners to a product video, tutorial, or hosted clip from packaging and manuals. Static video qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Video QR Code",
+          "body": "Video QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the youtube fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do video qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "youtube",
+        "default_fields": {
+          "url": "https://example.com"
+        }
+      }
+    },
+    {
+      "slug": "booking",
+      "locale": "en",
+      "page_type": "qr_use_case",
+      "primary_keyword": "booking qr code",
+      "secondary_keywords": [
+        "appointment qr code",
+        "reservation qr"
+      ],
+      "title": "Booking QR Code Generator – Free, No Sign-up | Qraft",
+      "meta_description": "Send scanners to a booking page for appointments, tables, or classes, and keep the printed code stable while the calendar changes.",
+      "h1": "Booking QR Code Generator",
+      "intro_answer": "Send scanners to a booking page for appointments, tables, or classes, and keep the printed code stable while the calendar changes. Static booking qr code patterns store the payload in the image and keep working without a subscription. Dynamic codes add editable destinations, short links, and anonymized scan analytics, with a 7-day trial that starts only when the first dynamic code is created.",
+      "unique_sections": [
+        {
+          "heading": "When to use a Booking QR Code",
+          "body": "Booking QR Codes are useful when someone needs to act quickly from a phone camera: join a network, open a page, save a contact, or start a conversation. Print the code on packaging, table tents, badges, or invoices, then keep the destination current if you chose a dynamic code. Qraft renders a live preview, checks contrast and quiet zone, and lets you download PNG, SVG, or PDF without a watermark on static exports."
+        },
+        {
+          "heading": "How to create the code",
+          "body": "Open the generator on this page, confirm the url fields, and adjust colors, dots, and an optional center logo. Run the scan check before download so low-contrast palettes do not ship. If the use case is dynamic, create a free workspace to save the short link, start the 7-day trial, and edit the destination later without reprinting. Static codes never start a trial and never expire."
+        },
+        {
+          "heading": "Print and placement tips",
+          "body": "Keep a quiet zone of at least four modules, avoid stretching the code, and test the printed piece under the lighting customers will actually use. Dark modules on a light background scan more reliably than inverted palettes. For storefronts and menus, place the code at a comfortable standing height and add a short caption such as “Scan to open.” Dynamic codes should use a high-contrast style because they often appear smaller on receipts and shelf talkers."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do booking qr codes expire?",
+          "a": "The printed pattern does not expire. Dynamic routing stays live during the 7-day trial and on a paid Pro or Business plan."
+        },
+        {
+          "q": "Can I customize colors and add a logo?",
+          "a": "Yes. Custom, AI Art, and Image modes support brand colors, dot styles, corner eyes, and a center logo with high error correction."
+        },
+        {
+          "q": "Is a credit card required to try dynamic codes?",
+          "a": "No. The 7-day dynamic QR trial starts when you create the first dynamic code or Smart Link, and static codes remain free."
+        },
+        {
+          "q": "Which download formats are available?",
+          "a": "You can download PNG, SVG, WebP, and PDF. SVG is the best choice for print because it stays sharp at any size."
+        }
+      ],
+      "related_slugs": [
+        "wifi",
+        "url",
+        "vcard",
+        "pdf"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "qr_type": "url",
+        "default_fields": {
+          "url": "https://example.com/book"
+        }
+      }
+    }
+  ]
+}

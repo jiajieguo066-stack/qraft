@@ -32,7 +32,7 @@ export default function BillingPage() {
         <div>Plan: <strong>{status?.plan}</strong></div>
         <div>Trial days left: {status?.trial?.daysLeft ?? "—"}</div>
         <div>API credits: {status?.credits}</div>
-        <div>Stripe: {status?.stripe ? "configured" : "demo mode"}</div>
+        <div>Stripe: {status?.stripe ? "configured" : status?.demo ? "demo mode" : "checkout required"}</div>
       </div>
       <div style={{ display: "flex", gap: 8, marginBottom: 12 }}>
         {brand.currencies.map((code) => (
@@ -42,8 +42,10 @@ export default function BillingPage() {
       <label className="label">VAT / Tax ID</label>
       <input className="field" style={{ maxWidth: 280, marginBottom: 12 }} value={taxId} onChange={(e) => setTaxId(e.target.value)} />
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-        <button className="btn btn-primary" onClick={() => checkout("premium_month")}>Premium monthly {formatMoney(brand.pricing.premiumMonthlyUsd, currency, locale)}</button>
-        <button className="btn btn-accent" onClick={() => checkout("premium_year")}>Premium yearly {formatMoney(brand.pricing.premiumYearlyUsd, currency, locale)}</button>
+        <button className="btn btn-primary" onClick={() => checkout("pro_month")}>Pro monthly {formatMoney(brand.pricing.proMonthlyUsd, currency, locale)}</button>
+        <button className="btn btn-accent" onClick={() => checkout("pro_year")}>Pro yearly {formatMoney(brand.pricing.proYearlyUsd, currency, locale)}</button>
+        <button className="btn btn-primary" onClick={() => checkout("business_month")}>Business monthly {formatMoney(brand.pricing.businessMonthlyUsd, currency, locale)}</button>
+        <button className="btn btn-accent" onClick={() => checkout("business_year")}>Business yearly {formatMoney(brand.pricing.businessYearlyUsd, currency, locale)}</button>
       </div>
       <h2>API credit packs</h2>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>

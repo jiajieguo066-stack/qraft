@@ -15,14 +15,11 @@ export async function startServer() {
   } catch {
     // Port was already free.
   }
-  const buildId = path.join(process.cwd(), ".next", "BUILD_ID");
-  if (!fs.existsSync(buildId)) {
-    execSync("npx next build", { cwd: process.cwd(), stdio: "inherit" });
-  }
+  execSync("npx next build", { cwd: process.cwd(), stdio: "inherit" });
   let logs = "";
   child = spawn("npx", ["next", "start", "--port", String(TEST_PORT)], {
     cwd: process.cwd(),
-    env: { ...process.env, QRAFT_DB_PATH: DB, NEXT_PUBLIC_SITE_URL: BASE },
+    env: { ...process.env, QRAFT_DB_PATH: DB, NEXT_PUBLIC_SITE_URL: BASE, CRON_SECRET: "test-cron-secret", DATABASE_URL: "" },
     stdio: "pipe",
   });
   child.stdout?.on("data", (chunk) => {

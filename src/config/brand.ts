@@ -27,8 +27,12 @@ export const brand = {
   },
   trialDays: 7,
   pricing: {
-    premiumMonthlyUsd: 12.99,
-    premiumYearlyUsd: 89.99,
+    proMonthlyUsd: 9.99,
+    proYearlyUsd: 79,
+    businessMonthlyUsd: 24.99,
+    businessYearlyUsd: 199,
+    premiumMonthlyUsd: 9.99,
+    premiumYearlyUsd: 79,
     apiPacks: [
       { credits: 6000, usd: 60 },
       { credits: 12000, usd: 120 },

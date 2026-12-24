@@ -1,14 +1,15 @@
 import crypto from "crypto";
-import { getDb, newId, nowUtc } from "./db";
+import { execute, newId, nowUtc, queryAll, queryOne } from "./db";
 
 export function signPayload(secret: string, body: string) {
   return crypto.createHmac("sha256", secret).update(body).digest("hex");
 }
 
 export async function dispatchWebhooks(workspaceId: string, event: string, data: unknown) {
-  const hooks = getDb()
-    .prepare("SELECT * FROM webhooks WHERE workspace_id = ?")
-    .all(workspaceId) as { id: string; url: string; secret: string; events: string }[];
+  const hooks = await queryAll<{ id: string; url: string; secret: string; events: string }>(
+    "SELECT * FROM webhooks WHERE workspace_id = ?",
+    [workspaceId],
+  );
 
   for (const hook of hooks) {
     const events = hook.events.split(",").map((s) => s.trim());
@@ -32,18 +33,18 @@ export async function dispatchWebhooks(workspaceId: string, event: string, data:
     } catch {
       status = "failed";
     }
-    getDb()
-      .prepare(
-        "INSERT INTO webhook_deliveries (id, webhook_id, event, status, response_code, payload, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      )
-      .run(newId("whd_"), hook.id, event, status, code, payload, nowUtc());
+    await execute(
+      "INSERT INTO webhook_deliveries (id, webhook_id, event, status, response_code, payload, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
+      [newId("whd_"), hook.id, event, status, code, payload, nowUtc()],
+    );
   }
 }
 
 export async function testWebhook(webhookId: string) {
-  const hook = getDb().prepare("SELECT * FROM webhooks WHERE id = ?").get(webhookId) as
-    | { id: string; url: string; secret: string; workspace_id: string }
-    | undefined;
+  const hook = await queryOne<{ id: string; url: string; secret: string; workspace_id: string }>(
+    "SELECT * FROM webhooks WHERE id = ?",
+    [webhookId],
+  );
   if (!hook) throw new Error("Webhook not found");
   const payload = JSON.stringify({ event: "webhook.test", createdAt: nowUtc(), data: { ok: true } });
   const signature = signPayload(hook.secret, payload);
@@ -64,10 +65,9 @@ export async function testWebhook(webhookId: string) {
   } catch {
     status = "failed";
   }
-  getDb()
-    .prepare(
-      "INSERT INTO webhook_deliveries (id, webhook_id, event, status, response_code, payload, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-    )
-    .run(newId("whd_"), hook.id, "webhook.test", status, code, payload, nowUtc());
+  await execute(
+    "INSERT INTO webhook_deliveries (id, webhook_id, event, status, response_code, payload, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
+    [newId("whd_"), hook.id, "webhook.test", status, code, payload, nowUtc()],
+  );
   return { status, code };
 }

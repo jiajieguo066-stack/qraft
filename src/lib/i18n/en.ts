@@ -74,6 +74,8 @@ export const en: Dictionary = {
     free: "Free",
     trial: "7-day trial",
     premium: "Premium",
+    pro: "Pro",
+    business: "Business",
     monthly: "Monthly",
     yearly: "Yearly",
     api: "Developer API credit packs",

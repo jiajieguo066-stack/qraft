@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useI18n } from "./providers";
+import { loadAnalyticsScripts } from "@/lib/analytics";
 
 export function CookieBanner() {
   const { t } = useI18n();
@@ -16,6 +17,7 @@ export function CookieBanner() {
   const choose = (value: string) => {
     localStorage.setItem("qraft_cookies", value);
     document.cookie = `qraft_cookies=${value}; path=/; max-age=31536000`;
+    if (value === "all") loadAnalyticsScripts();
     setOpen(false);
   };
 

@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "locale": "en",
+  "pages": [
+    {
+      "slug": "code128",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "code 128 barcode",
+      "secondary_keywords": [
+        "code128 generator",
+        "shipping barcode"
+      ],
+      "title": "CODE 128 Barcode Generator – Free Download | Qraft",
+      "meta_description": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols.",
+      "h1": "CODE 128 Barcode Generator",
+      "intro_answer": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols. Qraft generates a scan-ready CODE128 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What CODE128 is used for",
+          "body": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols. Choose this format when scanners, retailers, or warehouse systems already expect CODE128. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the CODE128 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the CODE128 generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does CODE128 accept?",
+          "a": "CODE128 is a compact linear barcode for inventory, shipping labels, and internal SKUs. It encodes letters, numbers, and symbols."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "ean-13",
+        "upc-a",
+        "code39"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "CODE128",
+        "default_fields": {
+          "value": "HARBOR-CRATE-08"
+        }
+      }
+    },
+    {
+      "slug": "ean-13",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "ean 13 barcode",
+      "secondary_keywords": [
+        "ean13 generator",
+        "retail barcode"
+      ],
+      "title": "EAN-13 Barcode Generator – Free Download | Qraft",
+      "meta_description": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit.",
+      "h1": "EAN-13 Barcode Generator",
+      "intro_answer": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit. Qraft generates a scan-ready EAN-13 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What EAN-13 is used for",
+          "body": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit. Choose this format when scanners, retailers, or warehouse systems already expect EAN-13. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the EAN-13 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the EAN-13 generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does EAN-13 accept?",
+          "a": "EAN-13 is the retail barcode used on most consumer products outside North America. It encodes 12 digits plus a check digit."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "upc-a",
+        "code39"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "EAN13",
+        "default_fields": {
+          "value": "5901234123457"
+        }
+      }
+    },
+    {
+      "slug": "ean-8",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "ean 8 barcode",
+      "secondary_keywords": [
+        "ean8 generator",
+        "small product barcode"
+      ],
+      "title": "EAN-8 Barcode Generator – Free Download | Qraft",
+      "meta_description": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit.",
+      "h1": "EAN-8 Barcode Generator",
+      "intro_answer": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit. Qraft generates a scan-ready EAN-8 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What EAN-8 is used for",
+          "body": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit. Choose this format when scanners, retailers, or warehouse systems already expect EAN-8. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the EAN-8 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the EAN-8 generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does EAN-8 accept?",
+          "a": "EAN-8 is a shorter retail barcode for small packages where a full EAN-13 will not fit."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "EAN8",
+        "default_fields": {
+          "value": "96385074"
+        }
+      }
+    },
+    {
+      "slug": "upc-a",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "upc barcode",
+      "secondary_keywords": [
+        "upc-a generator",
+        "us retail barcode"
+      ],
+      "title": "UPC-A Barcode Generator – Free Download | Qraft",
+      "meta_description": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada.",
+      "h1": "UPC-A Barcode Generator",
+      "intro_answer": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada. Qraft generates a scan-ready UPC-A barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What UPC-A is used for",
+          "body": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada. Choose this format when scanners, retailers, or warehouse systems already expect UPC-A. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the UPC-A rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the UPC-A generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does UPC-A accept?",
+          "a": "UPC-A is the 12-digit retail barcode used on products sold in the United States and Canada."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "code39"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "UPC",
+        "default_fields": {
+          "value": "042100005264"
+        }
+      }
+    },
+    {
+      "slug": "code39",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "code 39 barcode",
+      "secondary_keywords": [
+        "code39 generator",
+        "logistics barcode"
+      ],
+      "title": "CODE39 Barcode Generator – Free Download | Qraft",
+      "meta_description": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels.",
+      "h1": "CODE39 Barcode Generator",
+      "intro_answer": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels. Qraft generates a scan-ready CODE39 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What CODE39 is used for",
+          "body": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels. Choose this format when scanners, retailers, or warehouse systems already expect CODE39. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the CODE39 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the CODE39 generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does CODE39 accept?",
+          "a": "CODE39 is a widely supported industrial barcode for badges, assets, and warehouse labels."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "CODE39",
+        "default_fields": {
+          "value": "QRAFT-39"
+        }
+      }
+    },
+    {
+      "slug": "itf-14",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "itf 14 barcode",
+      "secondary_keywords": [
+        "itf14 generator",
+        "carton barcode"
+      ],
+      "title": "ITF-14 Barcode Generator – Free Download | Qraft",
+      "meta_description": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging.",
+      "h1": "ITF-14 Barcode Generator",
+      "intro_answer": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging. Qraft generates a scan-ready ITF-14 barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What ITF-14 is used for",
+          "body": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging. Choose this format when scanners, retailers, or warehouse systems already expect ITF-14. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the ITF-14 rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the ITF-14 generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does ITF-14 accept?",
+          "a": "ITF-14 marks cartons and cases in logistics. It encodes a 14-digit GTIN for outer packaging."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "ITF14",
+        "default_fields": {
+          "value": "10012345000017"
+        }
+      }
+    },
+    {
+      "slug": "msi",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "msi barcode",
+      "secondary_keywords": [
+        "msi plessey",
+        "inventory msi"
+      ],
+      "title": "MSI Barcode Generator – Free Download | Qraft",
+      "meta_description": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control.",
+      "h1": "MSI Barcode Generator",
+      "intro_answer": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control. Qraft generates a scan-ready MSI barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What MSI is used for",
+          "body": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control. Choose this format when scanners, retailers, or warehouse systems already expect MSI. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the MSI rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the MSI generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does MSI accept?",
+          "a": "MSI, also called Modified Plessey, is used for warehouse shelf labels and inventory control."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "MSI",
+        "default_fields": {
+          "value": "123456"
+        }
+      }
+    },
+    {
+      "slug": "pharmacode",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "pharmacode barcode",
+      "secondary_keywords": [
+        "pharma barcode",
+        "pharmaceutical code"
+      ],
+      "title": "Pharmacode Barcode Generator – Free Download | Qraft",
+      "meta_description": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines.",
+      "h1": "Pharmacode Barcode Generator",
+      "intro_answer": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines. Qraft generates a scan-ready Pharmacode barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What Pharmacode is used for",
+          "body": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines. Choose this format when scanners, retailers, or warehouse systems already expect Pharmacode. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the Pharmacode rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the Pharmacode generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does Pharmacode accept?",
+          "a": "Pharmacode is a pharmaceutical packaging barcode designed for high-speed production lines."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "pharmacode",
+        "default_fields": {
+          "value": "1234"
+        }
+      }
+    },
+    {
+      "slug": "codabar",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "codabar barcode",
+      "secondary_keywords": [
+        "codabar generator",
+        "library barcode"
+      ],
+      "title": "Codabar Barcode Generator – Free Download | Qraft",
+      "meta_description": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan.",
+      "h1": "Codabar Barcode Generator",
+      "intro_answer": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan. Qraft generates a scan-ready Codabar barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What Codabar is used for",
+          "body": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan. Choose this format when scanners, retailers, or warehouse systems already expect Codabar. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the Codabar rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the Codabar generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does Codabar accept?",
+          "a": "Codabar is used in libraries, blood banks, and photo labs because it is simple to print and scan."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "codabar",
+        "default_fields": {
+          "value": "A123456A"
+        }
+      }
+    },
+    {
+      "slug": "code128b",
+      "locale": "en",
+      "page_type": "barcode_format",
+      "primary_keyword": "code 128b barcode",
+      "secondary_keywords": [
+        "code128 subset b",
+        "ascii barcode"
+      ],
+      "title": "CODE128B Barcode Generator – Free Download | Qraft",
+      "meta_description": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation.",
+      "h1": "CODE128B Barcode Generator",
+      "intro_answer": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation. Qraft generates a scan-ready CODE128B barcode in the browser-facing studio, validates the value for that symbology, and lets you download a clean SVG for labels, packaging, and inventory sheets. Static barcodes stay free and do not expire.",
+      "unique_sections": [
+        {
+          "heading": "What CODE128B is used for",
+          "body": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation. Choose this format when scanners, retailers, or warehouse systems already expect CODE128B. Using the wrong symbology is a common reason a printed label fails at checkout or receiving, so match the format your partners require before you print a batch."
+        },
+        {
+          "heading": "How to generate and validate the barcode",
+          "body": "Enter a value that matches the CODE128B rules, preview the bars, and download the SVG. Qraft checks digit length and character set before rendering. For retail codes, include the check digit or let the encoder calculate it from the payload. Print at a size that keeps narrow bars readable, and leave quiet zones on both sides of the symbol."
+        },
+        {
+          "heading": "Print quality checklist",
+          "body": "Use solid black bars on a white background unless a scanner vendor specifies otherwise. Avoid placing barcodes across folds, seams, or glossy glare. After printing, scan a sample with the same hardware your team or retailer uses. If the label will sit next to a QR code, keep the two symbols separated so cameras do not lock onto the wrong target."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the CODE128B generator free?",
+          "a": "Yes. Static barcode generation and SVG download are free. Saving barcodes to a workspace is available after sign-in, with higher limits on paid plans."
+        },
+        {
+          "q": "What values does CODE128B accept?",
+          "a": "CODE128B is the Code 128 subset for mixed-case ASCII text, useful when labels include letters and punctuation."
+        },
+        {
+          "q": "Can I download an SVG for print?",
+          "a": "Yes. The generator returns an SVG that stays sharp on labels, packaging, and spec sheets."
+        },
+        {
+          "q": "Do generated barcodes expire?",
+          "a": "No. A barcode is an image of the encoded value. It keeps scanning as long as the print remains readable."
+        }
+      ],
+      "related_slugs": [
+        "code128",
+        "ean-13",
+        "upc-a"
+      ],
+      "quality_status": "indexable",
+      "translation_status": {
+        "en": "indexable"
+      },
+      "updated_at": "2026-12-24",
+      "generator": {
+        "barcode_format": "CODE128B",
+        "default_fields": {
+          "value": "HARBOR-CRATE-08"
+        }
+      }
+    }
+  ]
+}
